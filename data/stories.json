@@ -1,52 +1,619 @@
 [
   {
-    "headline": "Eisenkott could seek minority government, says former Israeli spokesperson",
-    "headline_fi": "Eisenkott could seek minority government, says former Israeli spokesperson",
-    "link": "https://www.euronews.com/video/2026/11/30/eisenkott-could-seek-minority-government-says-former-israeli-spokesperson",
-    "source": "Euronews",
-    "pub": "2026-11-30 11:54"
-  },
-  {
-    "headline": "Spain’s benchmark stock index rises as right-wing parties win election majority",
-    "headline_fi": "Spain’s benchmark stock index rises as right-wing parties win election majority",
-    "link": "https://www.euronews.com/2026/11/30/spains-benchmark-stock-index-rises-as-right-wing-parties-win-election-majority",
-    "source": "Euronews",
-    "pub": "2026-11-30 11:51"
-  },
-  {
-    "headline": "Europe’s data centre boom faces growing backlash from local communities",
-    "headline_fi": "Europe’s data centre boom faces growing backlash from local communities",
-    "link": "https://www.euronews.com/2026/11/30/europes-data-centre-boom-faces-growing-backlash-from-local-communities",
-    "source": "Euronews",
-    "pub": "2026-11-30 11:40"
-  },
-  {
-    "headline": "Vox populi: PP election victory raises prospect of Spain's first far-right ministers since Franco",
-    "headline_fi": "Vox populi: PP election victory raises prospect of Spain's first far-right ministers since Franco",
-    "link": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco",
+    "headline": "Iranian woman blogger sentenced to death over missile strike photo",
+    "headline_fi": "Iranian woman blogger sentenced to death over missile strike photo",
+    "link": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
     "source": "France 24",
-    "pub": "2026-11-30 11:33"
+    "pub": "2026-12-01 00:47"
   },
   {
-    "headline": "Former Philippines leader Rodrigo Duterte pleads not guilty as ICC crimes against humanity trial opens",
-    "headline_fi": "Former Philippines leader Rodrigo Duterte pleads not guilty as ICC crimes against humanity trial opens",
-    "link": "https://www.euronews.com/2026/11/30/former-philippines-leader-rodrigo-duterte-goes-on-trial-at-the-icc-for-crimes-against-huma",
+    "headline": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+    "headline_fi": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+    "link": "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
+    "source": "France 24",
+    "pub": "2026-12-01 00:40"
+  },
+  {
+    "headline": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+    "headline_fi": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+    "link": "https://www.france24.com/en/vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
+    "source": "France 24",
+    "pub": "2026-12-01 00:38"
+  },
+  {
+    "headline": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
+    "headline_fi": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
+    "link": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
     "source": "Euronews",
-    "pub": "2026-11-30 11:09"
+    "pub": "2026-12-01 00:01"
   },
   {
-    "headline": "World leaders congratulate Spanish conservatives on victory",
-    "headline_fi": "World leaders congratulate Spanish conservatives on victory",
-    "link": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+    "headline": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+    "headline_fi": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+    "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+    "source": "France 24",
+    "pub": "2026-11-30 23:57"
+  },
+  {
+    "headline": "Implementation of Le Pen's Ukraine retreat could create 'domino effect' in Europe, analyst says",
+    "headline_fi": "Implementation of Le Pen's Ukraine retreat could create 'domino effect' in Europe, analyst says",
+    "link": "https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says",
+    "source": "France 24",
+    "pub": "2026-11-30 23:40"
+  },
+  {
+    "headline": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+    "headline_fi": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+    "link": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+    "source": "France 24",
+    "pub": "2026-11-30 23:39"
+  },
+  {
+    "headline": "Ebola deaths in DR Congo top 6,000",
+    "headline_fi": "Ebola deaths in DR Congo top 6,000",
+    "link": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+    "source": "France 24",
+    "pub": "2026-11-30 23:25"
+  },
+  {
+    "headline": "Crete faces surge of migrant arrivals as Greece considers suspending asylum applications",
+    "headline_fi": "Crete faces surge of migrant arrivals as Greece considers suspending asylum applications",
+    "link": "https://www.euronews.com/2026/11/30/crete-faces-surge-of-migrant-arrivals-as-greece-considers-suspending-asylum-applications",
+    "source": "Euronews",
+    "pub": "2026-11-30 23:19"
+  },
+  {
+    "headline": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+    "headline_fi": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+    "link": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+    "source": "France 24",
+    "pub": "2026-11-30 22:59"
+  },
+  {
+    "headline": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+    "headline_fi": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+    "link": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 22:54"
+  },
+  {
+    "headline": "Man, 22, arrested as security scare shuts German Christmas market",
+    "headline_fi": "Man, 22, arrested as security scare shuts German Christmas market",
+    "link": "https://www.euronews.com/2026/11/30/man-22-arrested-as-security-scare-shuts-german-christmas-market",
+    "source": "Euronews",
+    "pub": "2026-11-30 22:40"
+  },
+  {
+    "headline": "European far-right leaders cheer Spain's swing away from socialists",
+    "headline_fi": "European far-right leaders cheer Spain's swing away from socialists",
+    "link": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+    "source": "France 24",
+    "pub": "2026-11-30 22:35"
+  },
+  {
+    "headline": "Spain after Sanchez: How far will Europe swing to the right?",
+    "headline_fi": "Spain after Sanchez: How far will Europe swing to the right?",
+    "link": "https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right",
+    "source": "France 24",
+    "pub": "2026-11-30 22:34"
+  },
+  {
+    "headline": "Caracas parade breaks Guinness record as 13,919 join world’s largest band",
+    "headline_fi": "Caracas parade breaks Guinness record as 13,919 join world’s largest band",
+    "link": "https://www.euronews.com/video/2026/11/30/caracas-parade-breaks-guinness-record-as-13919-join-worlds-largest-band",
+    "source": "Euronews",
+    "pub": "2026-11-30 22:10"
+  },
+  {
+    "headline": "Polish President Nawrocki vetoes liberalising abortion",
+    "headline_fi": "Polish President Nawrocki vetoes liberalising abortion",
+    "link": "https://www.euronews.com/2026/11/30/polish-president-nawrocki-vetoes-liberalising-abortion",
+    "source": "Euronews",
+    "pub": "2026-11-30 22:04"
+  },
+  {
+    "headline": "French mother of five gets 16 years for role as Islamic State propagandist",
+    "headline_fi": "French mother of five gets 16 years for role as Islamic State propagandist",
+    "link": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
+    "source": "France 24",
+    "pub": "2026-11-30 21:57"
+  },
+  {
+    "headline": "Chile arrests 14 French athletes over geoglyph trespassing",
+    "headline_fi": "Chile arrests 14 French athletes over geoglyph trespassing",
+    "link": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
+    "source": "France 24",
+    "pub": "2026-11-30 21:49"
+  },
+  {
+    "headline": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+    "headline_fi": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+    "link": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+    "source": "France 24",
+    "pub": "2026-11-30 21:46"
+  },
+  {
+    "headline": "Skiers flock to Zugspitze as Germany's ski season gets under way",
+    "headline_fi": "Skiers flock to Zugspitze as Germany's ski season gets under way",
+    "link": "https://www.euronews.com/video/2026/11/30/skiers-flock-to-zugspitze-as-germanys-ski-season-gets-under-way",
+    "source": "Euronews",
+    "pub": "2026-11-30 21:09"
+  },
+  {
+    "headline": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+    "headline_fi": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+    "link": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 20:33"
+  },
+  {
+    "headline": "Meloni and Merz meet in Rome to discuss Ukraine and closer defence ties",
+    "headline_fi": "Meloni and Merz meet in Rome to discuss Ukraine and closer defence ties",
+    "link": "https://www.euronews.com/2026/11/30/meloni-and-merz-meet-in-rome-to-discuss-ukraine-and-closer-defence-ties",
+    "source": "Euronews",
+    "pub": "2026-11-30 20:29"
+  },
+  {
+    "headline": "Fact check: Old far-right videos falsely linked to Spain vote",
+    "headline_fi": "Fact check: Old far-right videos falsely linked to Spain vote",
+    "link": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 20:24"
+  },
+  {
+    "headline": "Verdict due in trial of Emilie Konig, one of France’s most prominent female jihadists",
+    "headline_fi": "Verdict due in trial of Emilie Konig, one of France’s most prominent female jihadists",
+    "link": "https://www.france24.com/en/video/20261130-verdict-due-in-trial-of-emilie-konig-one-of-france-s-most-prominent-female-jihadists",
+    "source": "France 24",
+    "pub": "2026-11-30 20:07"
+  },
+  {
+    "headline": "Sarkozy guilty of criminal conspiracy: What does ruling mean for former French president?",
+    "headline_fi": "Sarkozy guilty of criminal conspiracy: What does ruling mean for former French president?",
+    "link": "https://www.france24.com/en/video/20261130-sarkozy-guilty-of-criminal-conspiracy-what-does-ruling-mean-for-former-french-president",
+    "source": "France 24",
+    "pub": "2026-11-30 20:06"
+  },
+  {
+    "headline": "Spaniards in Madrid react to election results with mixed feelings",
+    "headline_fi": "Spaniards in Madrid react to election results with mixed feelings",
+    "link": "https://www.euronews.com/video/2026/11/30/spaniards-in-madrid-react-to-election-results-with-mixed-feelings",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:45"
+  },
+  {
+    "headline": "How likely is it that Russia has a nuclear satellite, and can Europe defend against it?",
+    "headline_fi": "How likely is it that Russia has a nuclear satellite, and can Europe defend against it?",
+    "link": "https://www.euronews.com/2026/11/30/how-likely-is-it-that-russia-has-a-nuclear-satellite-and-can-europe-defend-against-it",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:35"
+  },
+  {
+    "headline": "Outages and digital pandemics: Preventing the next digital crisis",
+    "headline_fi": "Outages and digital pandemics: Preventing the next digital crisis",
+    "link": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:29"
+  },
+  {
+    "headline": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
+    "headline_fi": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
+    "link": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
+    "source": "France 24",
+    "pub": "2026-11-30 19:17"
+  },
+  {
+    "headline": "Why Spain's far right might not be a headache for Brussels – for now",
+    "headline_fi": "Why Spain's far right might not be a headache for Brussels – for now",
+    "link": "https://www.euronews.com/2026/11/30/why-spains-far-right-might-not-be-a-headache-for-brussels-for-now",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:17"
+  },
+  {
+    "headline": "POLITICO Health Care Summit: Live updates",
+    "headline_fi": "POLITICO Health Care Summit: Live updates",
+    "link": "https://www.politico.eu/article/health-summit-live-updates/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 19:08"
+  },
+  {
+    "headline": "Europe Tonight: Political shift in Spain raises questions in EU as security risks grow",
+    "headline_fi": "Europe Tonight: Political shift in Spain raises questions in EU as security risks grow",
+    "link": "https://www.euronews.com/2026/11/30/europe-tonight-political-shift-in-spain-raises-questions-in-eu-as-security-risks-grow",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:02"
+  },
+  {
+    "headline": "AI glasses, green skyscrapers and flying taxis: China's future tech",
+    "headline_fi": "AI glasses, green skyscrapers and flying taxis: China's future tech",
+    "link": "https://www.euronews.com/2026/11/30/ai-glasses-green-skyscrapers-and-flying-taxis-chinas-future-tech",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:00"
+  },
+  {
+    "headline": "Latest news bulletin | November 30th, 2026 – Evening",
+    "headline_fi": "Latest news bulletin | November 30th, 2026 – Evening",
+    "link": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-evening",
+    "source": "Euronews",
+    "pub": "2026-11-30 19:00"
+  },
+  {
+    "headline": "EU tells Washington not to impose its China chip restrictions on Europe",
+    "headline_fi": "EU tells Washington not to impose its China chip restrictions on Europe",
+    "link": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe",
+    "source": "Euronews",
+    "pub": "2026-11-30 18:57"
+  },
+  {
+    "headline": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+    "headline_fi": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+    "link": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
+    "source": "Euronews",
+    "pub": "2026-11-30 18:56"
+  },
+  {
+    "headline": "Paris appeals court sentences Sarkozy to five years in jail",
+    "headline_fi": "Paris appeals court sentences Sarkozy to five years in jail",
+    "link": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
+    "source": "France 24",
+    "pub": "2026-11-30 18:49"
+  },
+  {
+    "headline": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+    "headline_fi": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+    "link": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+    "source": "France 24",
+    "pub": "2026-11-30 18:37"
+  },
+  {
+    "headline": "Andy Burnham says AI at ‘tipping point’ of harm",
+    "headline_fi": "Andy Burnham says AI at ‘tipping point’ of harm",
+    "link": "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 18:18"
+  },
+  {
+    "headline": "France braces for groceries price hike",
+    "headline_fi": "France braces for groceries price hike",
+    "link": "https://www.france24.com/en/video/20261130-france-braces-for-groceries-price-hike",
+    "source": "France 24",
+    "pub": "2026-11-30 17:59"
+  },
+  {
+    "headline": "Ulay: From art heist to performance art",
+    "headline_fi": "Ulay: From art heist to performance art",
+    "link": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:57"
+  },
+  {
+    "headline": "Germany: Trier shuts Christmas market over security threat",
+    "headline_fi": "Germany: Trier shuts Christmas market over security threat",
+    "link": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:51"
+  },
+  {
+    "headline": "Spain's new PM Feijoo: A steady hand with a balancing act",
+    "headline_fi": "Spain's new PM Feijoo: A steady hand with a balancing act",
+    "link": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:51"
+  },
+  {
+    "headline": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+    "headline_fi": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+    "link": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 17:50"
+  },
+  {
+    "headline": "Spain's political survivor Sanchez runs out of road",
+    "headline_fi": "Spain's political survivor Sanchez runs out of road",
+    "link": "https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road",
+    "source": "France 24",
+    "pub": "2026-11-30 17:48"
+  },
+  {
+    "headline": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+    "headline_fi": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+    "link": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
+    "source": "France 24",
+    "pub": "2026-11-30 17:46"
+  },
+  {
+    "headline": "Last pedestrians cross as Estonia prepares to close border with Russia",
+    "headline_fi": "Last pedestrians cross as Estonia prepares to close border with Russia",
+    "link": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+    "source": "France 24",
+    "pub": "2026-11-30 17:44"
+  },
+  {
+    "headline": "Unions draw new battle line for Burnham over state workers’ pay",
+    "headline_fi": "Unions draw new battle line for Burnham over state workers’ pay",
+    "link": "https://www.politico.eu/article/andy-burnham-union-backlash-over-public-sector-pay-cuts/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 17:41"
+  },
+  {
+    "headline": "Sarkozy found guilty but avoids immediate prison time in Gadhafi case",
+    "headline_fi": "Sarkozy found guilty but avoids immediate prison time in Gadhafi case",
+    "link": "https://www.politico.eu/article/nicolas-sarkozy-guilty-again-moammar-gadhafi-case-escapes-immediate-prison-time/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-11-30 17:28"
+  },
+  {
+    "headline": "Abstentions and realignment: Why BSW and FDP are dropping the 'firewall' against the far-right AfD",
+    "headline_fi": "Abstentions and realignment: Why BSW and FDP are dropping the 'firewall' against the far-right AfD",
+    "link": "https://www.dw.com/en/abstentions-and-realignment-why-bsw-and-fdp-are-dropping-the-firewall-against-the-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:22"
+  },
+  {
+    "headline": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+    "headline_fi": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+    "link": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:17"
+  },
+  {
+    "headline": "Kabayel defends title — but wants call from Chancellor",
+    "headline_fi": "Kabayel defends title — but wants call from Chancellor",
+    "link": "https://www.dw.com/en/kabayel-defends-title-but-wants-call-from-chancellor/a-80098784?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:12"
+  },
+  {
+    "headline": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+    "headline_fi": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+    "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 17:07"
+  },
+  {
+    "headline": "Baby boomers flood into retirement –  How to save Germany's pension system",
+    "headline_fi": "Baby boomers flood into retirement –  How to save Germany's pension system",
+    "link": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 16:40"
+  },
+  {
+    "headline": "Heavy snowfall causes travel chaos and power outages across Bulgaria",
+    "headline_fi": "Heavy snowfall causes travel chaos and power outages across Bulgaria",
+    "link": "https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria",
+    "source": "Euronews",
+    "pub": "2026-11-30 16:31"
+  },
+  {
+    "headline": "Russia extends gas supply deal with Türkiye as EU phases out Russian imports",
+    "headline_fi": "Russia extends gas supply deal with Türkiye as EU phases out Russian imports",
+    "link": "https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports",
+    "source": "Euronews",
+    "pub": "2026-11-30 16:19"
+  },
+  {
+    "headline": "Judi Dench and Cate Blanchett among actors urging UK government to take action on ‘malicious’ AI deepfakes",
+    "headline_fi": "Judi Dench and Cate Blanchett among actors urging UK government to take action on ‘malicious’ AI deepfakes",
+    "link": "https://www.euronews.com/2026/11/30/judi-dench-and-cate-blanchett-among-actors-urging-uk-government-to-take-action-on-maliciou",
+    "source": "Euronews",
+    "pub": "2026-11-30 16:17"
+  },
+  {
+    "headline": "Swedish lawmakers elect Ulf Kristersson to second term as prime minister",
+    "headline_fi": "Swedish lawmakers elect Ulf Kristersson to second term as prime minister",
+    "link": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+    "source": "Euronews",
+    "pub": "2026-11-30 16:12"
+  },
+  {
+    "headline": "OSCE seeks to elect its presidency amid war and mistrust",
+    "headline_fi": "OSCE seeks to elect its presidency amid war and mistrust",
+    "link": "https://www.euronews.com/2026/11/30/osce-seeks-to-elect-its-presidency-amid-war-and-mistrust",
+    "source": "Euronews",
+    "pub": "2026-11-30 15:55"
+  },
+  {
+    "headline": "Video emerges of arrested French athletes waving flag on Chile's Atacama Giant hill",
+    "headline_fi": "Video emerges of arrested French athletes waving flag on Chile's Atacama Giant hill",
+    "link": "https://www.euronews.com/video/2026/11/30/video-emerges-of-arrested-french-athletes-waving-flag-on-chiles-atacama-giant-hill",
+    "source": "Euronews",
+    "pub": "2026-11-30 15:55"
+  },
+  {
+    "headline": "Why North Korea expelled Switzerland's diplomats",
+    "headline_fi": "Why North Korea expelled Switzerland's diplomats",
+    "link": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 15:39"
+  },
+  {
+    "headline": "Alberto Núñez Feijóo, the Galician conservative poised to lead Spain after election win",
+    "headline_fi": "Alberto Núñez Feijóo, the Galician conservative poised to lead Spain after election win",
+    "link": "https://www.euronews.com/2026/11/30/alberto-nunez-feijoo-the-galician-conservative-poised-to-lead-spain-after-election-win",
+    "source": "Euronews",
+    "pub": "2026-11-30 15:34"
+  },
+  {
+    "headline": "Uzbekistan offers stakes in state-participated companies to attract investors",
+    "headline_fi": "Uzbekistan offers stakes in state-participated companies to attract investors",
+    "link": "https://www.euronews.com/2026/11/30/uzbekistan-offers-stakes-in-state-participated-companies-to-attract-investors",
+    "source": "Euronews",
+    "pub": "2026-11-30 14:56"
+  },
+  {
+    "headline": "Healthcare and school support staff stage 24-hour strike across Portugal",
+    "headline_fi": "Healthcare and school support staff stage 24-hour strike across Portugal",
+    "link": "https://www.euronews.com/2026/11/30/health-and-school-staff-24-hour-national-strike-sees-80-and-70-turnout",
+    "source": "Euronews",
+    "pub": "2026-11-30 14:51"
+  },
+  {
+    "headline": "Six arrested and mosque closed in counter-terror operation in northern Switzerland",
+    "headline_fi": "Six arrested and mosque closed in counter-terror operation in northern Switzerland",
+    "link": "https://www.euronews.com/2026/11/30/six-arrested-and-mosque-closed-in-counter-terror-operation-in-northern-switzerland",
+    "source": "Euronews",
+    "pub": "2026-11-30 14:46"
+  },
+  {
+    "headline": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
+    "headline_fi": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
+    "link": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 14:35"
+  },
+  {
+    "headline": "Czech nuclear plant begins phasing out Russian fuel in favour of US giant Westinghouse",
+    "headline_fi": "Czech nuclear plant begins phasing out Russian fuel in favour of US giant Westinghouse",
+    "link": "https://www.euronews.com/2026/11/30/czech-nuclear-plant-begins-phasing-out-russian-fuel-in-favour-of-us-giant-westinghouse",
+    "source": "Euronews",
+    "pub": "2026-11-30 14:31"
+  },
+  {
+    "headline": "French MEP Rima Hassan handed six month suspended sentence for glorifying terrorism",
+    "headline_fi": "French MEP Rima Hassan handed six month suspended sentence for glorifying terrorism",
+    "link": "https://www.euronews.com/2026/11/30/french-mep-rima-hassan-handed-six-month-suspended-sentence-for-glorifying-terrorism",
+    "source": "Euronews",
+    "pub": "2026-11-30 13:50"
+  },
+  {
+    "headline": "Europe failing to confront Russian sabotage, former Estonian president tells Euronews",
+    "headline_fi": "Europe failing to confront Russian sabotage, former Estonian president tells Euronews",
+    "link": "https://www.euronews.com/2026/11/30/europe-failing-to-confront-russian-sabotage-former-estonian-president-tells-euronews",
+    "source": "Euronews",
+    "pub": "2026-11-30 13:38"
+  },
+  {
+    "headline": "Spain's far-right Vox sees path into government with the conservative People's Party",
+    "headline_fi": "Spain's far-right Vox sees path into government with the conservative People's Party",
+    "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-11-30 13:38"
+  },
+  {
+    "headline": "Belgian university awards degree to jailed Erdoğan rival Ekrem İmamoğlu",
+    "headline_fi": "Belgian university awards degree to jailed Erdoğan rival Ekrem İmamoğlu",
+    "link": "https://www.euronews.com/2026/11/30/belgian-university-says-awards-degree-to-jailed-erdogan-rival-ekrem-imamoglu",
+    "source": "Euronews",
+    "pub": "2026-11-30 13:32"
+  },
+  {
+    "headline": "Spain's shift to the right opens new front in EU climate battle",
+    "headline_fi": "Spain's shift to the right opens new front in EU climate battle",
+    "link": "https://www.euronews.com/2026/11/30/spains-shift-to-the-right-opens-new-front-in-eu-climate-battle",
+    "source": "Euronews",
+    "pub": "2026-11-30 13:30"
+  },
+  {
+    "headline": "Debate: Spain: right-wing parties win the election",
+    "headline_fi": "Debate: Spain: right-wing parties win the election",
+    "link": "https://www.eurotopics.net/en/368017/spain-right-wing-parties-win-the-election?pk_campaign=rss-en&pk_kwd=2026-11-30",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Bridge the political divides | El Periódico de Catalunya - Spain",
+    "headline_fi": "Bridge the political divides | El Periódico de Catalunya - Spain",
+    "link": "https://www.eurotopics.net/en/368017/spain-right-wing-parties-win-the-election?zitat=368002&pk_campaign=rss-en&pk_kwd=2026-11-30#zitat368002",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Debate: EU budget summit ends without a deal",
+    "headline_fi": "Debate: EU budget summit ends without a deal",
+    "link": "https://www.eurotopics.net/en/368018/eu-budget-summit-ends-without-a-deal?pk_campaign=rss-en&pk_kwd=2026-11-30",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Debate: Switzerland approves new rules on arms exports",
+    "headline_fi": "Debate: Switzerland approves new rules on arms exports",
+    "link": "https://www.eurotopics.net/en/368020/switzerland-approves-new-rules-on-arms-exports?pk_campaign=rss-en&pk_kwd=2026-11-30",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Ukraine comes away empty-handed | Die Zeit - Germany",
+    "headline_fi": "Ukraine comes away empty-handed | Die Zeit - Germany",
+    "link": "https://www.eurotopics.net/en/368020/switzerland-approves-new-rules-on-arms-exports?zitat=367969&pk_campaign=rss-en&pk_kwd=2026-11-30#zitat367969",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Freeloading on security | Le Temps - Switzerland",
+    "headline_fi": "Freeloading on security | Le Temps - Switzerland",
+    "link": "https://www.eurotopics.net/en/368020/switzerland-approves-new-rules-on-arms-exports?zitat=368008&pk_campaign=rss-en&pk_kwd=2026-11-30#zitat368008",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Debate: Russian missiles: how should Poland respond?",
+    "headline_fi": "Debate: Russian missiles: how should Poland respond?",
+    "link": "https://www.eurotopics.net/en/368019/russian-missiles-how-should-poland-respond?pk_campaign=rss-en&pk_kwd=2026-11-30",
+    "source": "Eurotopics",
+    "pub": "2026-11-30 13:13"
+  },
+  {
+    "headline": "Latest news bulletin | November 30th, 2026 – Midday",
+    "headline_fi": "Latest news bulletin | November 30th, 2026 – Midday",
+    "link": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday",
+    "source": "Euronews",
+    "pub": "2026-11-30 13:00"
+  },
+  {
+    "headline": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
+    "headline_fi": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
+    "link": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+    "source": "Euronews",
+    "pub": "2026-11-30 12:59"
+  },
+  {
+    "headline": "The Hunger Games effect: European filming locations set for a tourism boom",
+    "headline_fi": "The Hunger Games effect: European filming locations set for a tourism boom",
+    "link": "https://www.euronews.com/2026/11/30/the-hunger-games-effect-european-filming-locations-set-for-a-tourism-boom",
+    "source": "Euronews",
+    "pub": "2026-11-30 12:57"
+  },
+  {
+    "headline": "US Treasury Secretary likens Iran's record-low rial to Weimar Germany's hyperinflation",
+    "headline_fi": "US Treasury Secretary likens Iran's record-low rial to Weimar Germany's hyperinflation",
+    "link": "https://www.euronews.com/2026/11/30/us-treasury-secretary-likens-irans-record-low-rial-to-weimar-germanys-hyperinflation",
+    "source": "Euronews",
+    "pub": "2026-11-30 12:50"
+  },
+  {
+    "headline": "Lights, camera, woof! Buenos Aires festival puts dogs in the spotlight",
+    "headline_fi": "Lights, camera, woof! Buenos Aires festival puts dogs in the spotlight",
+    "link": "https://www.euronews.com/2026/11/30/lights-camera-woof-buenos-aires-festival-puts-dogs-in-the-spotlight",
+    "source": "Euronews",
+    "pub": "2026-11-30 12:47"
+  },
+  {
+    "headline": "Trump’s Nvidia intervention puts Jensen Huang under scrutiny",
+    "headline_fi": "Trump’s Nvidia intervention puts Jensen Huang under scrutiny",
+    "link": "https://www.euronews.com/2026/11/30/trumps-nvidia-intervention-puts-jensen-huang-under-scrutiny",
+    "source": "Euronews",
+    "pub": "2026-11-30 12:07"
+  },
+  {
+    "headline": "Spain’s far-right Vox set to make ‘big requests’ in post-election talks, says expert",
+    "headline_fi": "Spain’s far-right Vox set to make ‘big requests’ in post-election talks, says expert",
+    "link": "https://www.euronews.com/video/2026/11/30/spains-far-right-vox-set-to-make-big-requests-in-post-election-talks-says-expert",
+    "source": "Euronews",
+    "pub": "2026-11-30 12:05"
+  },
+  {
+    "headline": "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says",
+    "headline_fi": "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says",
+    "link": "https://www.euronews.com/2026/11/30/chinese-spacecraft-with-pakistani-astronaut-returns-to-earth-state-media-says",
+    "source": "Euronews",
+    "pub": "2026-11-30 11:57"
+  },
+  {
+    "headline": "World leaders congratulate conservatives on Spain election victory",
+    "headline_fi": "World leaders congratulate conservatives on Spain election victory",
+    "link": "https://www.dw.com/en/world-leaders-congratulate-conservatives-on-spain-election-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-30 11:00"
-  },
-  {
-    "headline": "Spain's Vox leader Abascal calls for \"profound\" change as supporters react to election result",
-    "headline_fi": "Spain's Vox leader Abascal calls for \"profound\" change as supporters react to election result",
-    "link": "https://www.euronews.com/video/2026/11/30/spains-vox-leader-abascal-calls-for-profound-change-as-supporters-react-to-election-result",
-    "source": "Euronews",
-    "pub": "2026-11-30 10:47"
   },
   {
     "headline": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
@@ -56,347 +623,11 @@
     "pub": "2026-11-30 10:47"
   },
   {
-    "headline": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-    "headline_fi": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-    "link": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
-    "source": "Euronews",
-    "pub": "2026-11-30 10:43"
-  },
-  {
-    "headline": "Why is Europe falling behind in the race for advanced materials?",
-    "headline_fi": "Why is Europe falling behind in the race for advanced materials?",
-    "link": "https://www.euronews.com/2026/11/30/can-europe-produce-enough-advanced-materials-to-win-the-global-race-take-our-poll",
-    "source": "Euronews",
-    "pub": "2026-11-30 10:30"
-  },
-  {
-    "headline": "American artist Dan McCleary turns Marrakech's famous Majorelle garden into an art exhibition",
-    "headline_fi": "American artist Dan McCleary turns Marrakech's famous Majorelle garden into an art exhibition",
-    "link": "https://www.euronews.com/video/2026/11/30/american-artist-dan-mccleary-turns-marrakechs-famous-majorelle-garden-into-an-art-exhibiti",
-    "source": "Euronews",
-    "pub": "2026-11-30 10:24"
-  },
-  {
-    "headline": "Germany news: Merz to meet Pope Leo XIV, Meloni in Rome",
-    "headline_fi": "Germany news: Merz to meet Pope Leo XIV, Meloni in Rome",
-    "link": "https://www.dw.com/en/germany-news-merz-to-meet-pope-leo-xiv-meloni-in-rome/live-80094577?maca=en-rss-en-all-1573-rdf",
+    "headline": "Germany news: Merz meets Meloni, Pope Leo XIV, in Rome",
+    "headline_fi": "Germany news: Merz meets Meloni, Pope Leo XIV, in Rome",
+    "link": "https://www.dw.com/en/germany-news-merz-meets-meloni-pope-leo-xiv-in-rome/live-80094577?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-30 10:02"
-  },
-  {
-    "headline": "\"He deserves to lose\": Trump welcomes Sánchez's defeat in Spain",
-    "headline_fi": "\"He deserves to lose\": Trump welcomes Sánchez's defeat in Spain",
-    "link": "https://www.euronews.com/video/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
-    "source": "Euronews",
-    "pub": "2026-11-30 09:44"
-  },
-  {
-    "headline": "Spain's conservatives celebrate election gains in Madrid",
-    "headline_fi": "Spain's conservatives celebrate election gains in Madrid",
-    "link": "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
-    "source": "Euronews",
-    "pub": "2026-11-30 09:33"
-  },
-  {
-    "headline": "Spain votes: Europe’s most senior socialist, Pedro Sánchez, falls on his sword",
-    "headline_fi": "Spain votes: Europe’s most senior socialist, Pedro Sánchez, falls on his sword",
-    "link": "https://www.euronews.com/2026/11/30/spain-votes-europes-most-senior-socialist-pedro-sanchez-falls-on-his-sword",
-    "source": "Euronews",
-    "pub": "2026-11-30 09:30"
-  },
-  {
-    "headline": "Europe Today: Spain shifts right as far-right Vox eyes a role in government",
-    "headline_fi": "Europe Today: Spain shifts right as far-right Vox eyes a role in government",
-    "link": "https://www.euronews.com/2026/11/30/europe-today-spain-shifts-right-as-far-right-vox-eyes-a-role-in-government",
-    "source": "Euronews",
-    "pub": "2026-11-30 09:02"
-  },
-  {
-    "headline": "Inside Portugal's 'hybrid' solar and hydro power station that can supply electricity to 50,000 homes",
-    "headline_fi": "Inside Portugal's 'hybrid' solar and hydro power station that can supply electricity to 50,000 homes",
-    "link": "https://www.euronews.com/2026/11/30/portugals-pracana-hybrid-hydro-solar-plant-by-edp-becomes-fully-operational",
-    "source": "Euronews",
-    "pub": "2026-11-30 09:00"
-  },
-  {
-    "headline": "World leaders congratulate Spain's Alberto Núñez Feijóo on election win",
-    "headline_fi": "World leaders congratulate Spain's Alberto Núñez Feijóo on election win",
-    "link": "https://www.euronews.com/2026/11/30/world-leaders-congratulate-spains-alberto-nunez-feijoo-on-election-win",
-    "source": "Euronews",
-    "pub": "2026-11-30 08:55"
-  },
-  {
-    "headline": "India news: Parliament to debate introducing a quota for female members",
-    "headline_fi": "India news: Parliament to debate introducing a quota for female members",
-    "link": "https://www.dw.com/en/india-news-parliament-to-debate-introducing-a-quota-for-female-members/live-80094419?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 08:46"
-  },
-  {
-    "headline": "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
-    "headline_fi": "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
-    "link": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
-    "source": "Euronews",
-    "pub": "2026-11-30 08:31"
-  },
-  {
-    "headline": "Europe’s most ‘toxic’ ports revealed. Could electrification clean them up?",
-    "headline_fi": "Europe’s most ‘toxic’ ports revealed. Could electrification clean them up?",
-    "link": "https://www.euronews.com/2026/11/30/europes-most-toxic-ports-revealed-could-electrification-clean-them-up",
-    "source": "Euronews",
-    "pub": "2026-11-30 08:02"
-  },
-  {
-    "headline": "Latest news bulletin | November 30th, 2026 – Morning",
-    "headline_fi": "Latest news bulletin | November 30th, 2026 – Morning",
-    "link": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
-    "source": "Euronews",
-    "pub": "2026-11-30 08:00"
-  },
-  {
-    "headline": "From university to decacorn: Meet the co-founder of one of Europe’s most successful start-ups",
-    "headline_fi": "From university to decacorn: Meet the co-founder of one of Europe’s most successful start-ups",
-    "link": "https://www.euronews.com/2026/11/30/from-university-to-decacorn-meet-the-co-founder-of-one-of-europes-most-successful-start-up",
-    "source": "Euronews",
-    "pub": "2026-11-30 07:47"
-  },
-  {
-    "headline": "Markets extend gains as technology firms build on recovery",
-    "headline_fi": "Markets extend gains as technology firms build on recovery",
-    "link": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
-    "source": "Euronews",
-    "pub": "2026-11-30 07:15"
-  },
-  {
-    "headline": "Nearly half of people with HIV in Europe are diagnosed late, report warns",
-    "headline_fi": "Nearly half of people with HIV in Europe are diagnosed late, report warns",
-    "link": "https://www.euronews.com/2026/11/30/nearly-half-of-people-with-hiv-in-europe-are-diagnosed-late-report-warns",
-    "source": "Euronews",
-    "pub": "2026-11-30 07:00"
-  },
-  {
-    "headline": "Pakistani astronaut returns from China's space station",
-    "headline_fi": "Pakistani astronaut returns from China's space station",
-    "link": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 06:19"
-  },
-  {
-    "headline": "Why investing in rare diseases makes a difference",
-    "headline_fi": "Why investing in rare diseases makes a difference",
-    "link": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-30 06:00"
-  },
-  {
-    "headline": "Building security into the energy transition",
-    "headline_fi": "Building security into the energy transition",
-    "link": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-30 06:00"
-  },
-  {
-    "headline": "Who controls Europe’s satellite future",
-    "headline_fi": "Who controls Europe’s satellite future",
-    "link": "https://www.politico.eu/sponsored-content/who-controls-europes-satellite-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-30 06:00"
-  },
-  {
-    "headline": "Europe’s digital oxygen",
-    "headline_fi": "Europe’s digital oxygen",
-    "link": "https://www.politico.eu/sponsored-content/europes-digital-oxygen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-30 06:00"
-  },
-  {
-    "headline": "Q&A: Inside the fight against AI-powered travel fraud",
-    "headline_fi": "Q&A: Inside the fight against AI-powered travel fraud",
-    "link": "https://www.politico.eu/sponsored-content/qa-inside-the-fight-against-ai-powered-travel-fraud/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-30 06:00"
-  },
-  {
-    "headline": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-    "headline_fi": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-    "link": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-    "source": "France 24",
-    "pub": "2026-11-30 05:51"
-  },
-  {
-    "headline": "Estonia to shut border with Russia over alleged sabotage plot",
-    "headline_fi": "Estonia to shut border with Russia over alleged sabotage plot",
-    "link": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
-    "source": "France 24",
-    "pub": "2026-11-30 05:36"
-  },
-  {
-    "headline": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
-    "headline_fi": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
-    "link": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-    "source": "France 24",
-    "pub": "2026-11-30 05:09"
-  },
-  {
-    "headline": "The biggest winners and losers of Spain’s election night",
-    "headline_fi": "The biggest winners and losers of Spain’s election night",
-    "link": "https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-11-30 05:00"
-  },
-  {
-    "headline": "Paris court to rule on Sarkozy’s appeal in Libyan campaign funding case",
-    "headline_fi": "Paris court to rule on Sarkozy’s appeal in Libyan campaign funding case",
-    "link": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
-    "source": "France 24",
-    "pub": "2026-11-30 04:38"
-  },
-  {
-    "headline": "North Korea’s Kim to meet with Xi on first official state visit to China",
-    "headline_fi": "North Korea’s Kim to meet with Xi on first official state visit to China",
-    "link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-    "source": "France 24",
-    "pub": "2026-11-30 04:28"
-  },
-  {
-    "headline": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-    "headline_fi": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-    "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
-    "source": "France 24",
-    "pub": "2026-11-30 04:13"
-  },
-  {
-    "headline": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
-    "headline_fi": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
-    "link": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
-    "source": "France 24",
-    "pub": "2026-11-30 03:34"
-  },
-  {
-    "headline": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
-    "headline_fi": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
-    "link": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
-    "source": "France 24",
-    "pub": "2026-11-30 02:46"
-  },
-  {
-    "headline": "Who is Alberto Nuñez Feijoo, the 'predictable' conservative set to be Spain's next PM?",
-    "headline_fi": "Who is Alberto Nuñez Feijoo, the 'predictable' conservative set to be Spain's next PM?",
-    "link": "https://www.france24.com/en/europe/20261130-who-is-alberto-nunez-feijoo-the-reserved-conservative-likely-to-be-spain-s-new-pm",
-    "source": "France 24",
-    "pub": "2026-11-30 02:19"
-  },
-  {
-    "headline": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
-    "headline_fi": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
-    "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
-    "source": "France 24",
-    "pub": "2026-11-30 02:02"
-  },
-  {
-    "headline": "Spain's Popular Party wins election, secures majority with far-right Vox",
-    "headline_fi": "Spain's Popular Party wins election, secures majority with far-right Vox",
-    "link": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
-    "source": "Euronews",
-    "pub": "2026-11-30 00:30"
-  },
-  {
-    "headline": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
-    "headline_fi": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
-    "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-    "source": "France 24",
-    "pub": "2026-11-29 23:34"
-  },
-  {
-    "headline": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-    "headline_fi": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-    "link": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-    "source": "Euronews",
-    "pub": "2026-11-29 23:18"
-  },
-  {
-    "headline": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-    "headline_fi": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-    "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-    "source": "France 24",
-    "pub": "2026-11-29 23:15"
-  },
-  {
-    "headline": "Sweden’s outgoing PM moves closer to securing second term",
-    "headline_fi": "Sweden’s outgoing PM moves closer to securing second term",
-    "link": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
-    "source": "France 24",
-    "pub": "2026-11-29 22:50"
-  },
-  {
-    "headline": "Musk's SpaceX denies report Iran used Starlink against US forces",
-    "headline_fi": "Musk's SpaceX denies report Iran used Starlink against US forces",
-    "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 22:33"
-  },
-  {
-    "headline": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
-    "headline_fi": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
-    "link": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
-    "source": "France 24",
-    "pub": "2026-11-29 22:27"
-  },
-  {
-    "headline": "Protests continue in Tirana as violent clashes broke out between police and protesters",
-    "headline_fi": "Protests continue in Tirana as violent clashes broke out between police and protesters",
-    "link": "https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters",
-    "source": "Euronews",
-    "pub": "2026-11-29 22:26"
-  },
-  {
-    "headline": "Spain vote count under way in election that could see right unseat Sanchez",
-    "headline_fi": "Spain vote count under way in election that could see right unseat Sanchez",
-    "link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
-    "source": "France 24",
-    "pub": "2026-11-29 22:23"
-  },
-  {
-    "headline": "Estonia - Closing the Russian Border: Fair or Folly?",
-    "headline_fi": "Estonia - Closing the Russian Border: Fair or Folly?",
-    "link": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
-    "source": "France 24",
-    "pub": "2026-11-29 22:20"
-  },
-  {
-    "headline": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-    "headline_fi": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-    "link": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-    "source": "Euronews",
-    "pub": "2026-11-29 22:19"
-  },
-  {
-    "headline": "Spain holds breath as polls close in vote on Sanchez era",
-    "headline_fi": "Spain holds breath as polls close in vote on Sanchez era",
-    "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
-    "source": "France 24",
-    "pub": "2026-11-29 22:01"
-  },
-  {
-    "headline": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
-    "headline_fi": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
-    "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
-    "source": "France 24",
-    "pub": "2026-11-29 21:56"
-  },
-  {
-    "headline": "Duterte on ICC trial over Philippines drug war killings",
-    "headline_fi": "Duterte on ICC trial over Philippines drug war killings",
-    "link": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-    "source": "Euronews",
-    "pub": "2026-11-29 21:40"
-  },
-  {
-    "headline": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
-    "headline_fi": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
-    "link": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
-    "source": "Euronews",
-    "pub": "2026-11-29 21:29"
   },
   {
     "headline": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
@@ -406,160 +637,6 @@
     "pub": "2026-11-29 21:14"
   },
   {
-    "headline": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
-    "headline_fi": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
-    "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-    "source": "France 24",
-    "pub": "2026-11-29 21:09"
-  },
-  {
-    "headline": "Strongest Southern California quake since 2014 shakes Los Angeles area",
-    "headline_fi": "Strongest Southern California quake since 2014 shakes Los Angeles area",
-    "link": "https://www.euronews.com/video/2026/11/29/strongest-southern-california-quake-since-2014-shakes-los-angeles-area",
-    "source": "Euronews",
-    "pub": "2026-11-29 20:14"
-  },
-  {
-    "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-    "headline_fi": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-    "link": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
-    "source": "France 24",
-    "pub": "2026-11-29 19:46"
-  },
-  {
-    "headline": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-    "headline_fi": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-    "link": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
-    "source": "France 24",
-    "pub": "2026-11-29 19:43"
-  },
-  {
-    "headline": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
-    "headline_fi": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
-    "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 19:06"
-  },
-  {
-    "headline": "Latest news bulletin | November 29th, 2026 – Evening",
-    "headline_fi": "Latest news bulletin | November 29th, 2026 – Evening",
-    "link": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
-    "source": "Euronews",
-    "pub": "2026-11-29 19:00"
-  },
-  {
-    "headline": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
-    "headline_fi": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
-    "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 17:39"
-  },
-  {
-    "headline": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-    "headline_fi": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-    "link": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
-    "source": "Euronews",
-    "pub": "2026-11-29 17:36"
-  },
-  {
-    "headline": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
-    "headline_fi": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
-    "link": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
-    "source": "Euronews",
-    "pub": "2026-11-29 17:34"
-  },
-  {
-    "headline": "New cars to comply with European law regulating brakes, tyres and battery wear",
-    "headline_fi": "New cars to comply with European law regulating brakes, tyres and battery wear",
-    "link": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
-    "source": "Euronews",
-    "pub": "2026-11-29 16:51"
-  },
-  {
-    "headline": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
-    "headline_fi": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
-    "link": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 16:33"
-  },
-  {
-    "headline": "Why are there so many systems for tracking inequality and deprivation?",
-    "headline_fi": "Why are there so many systems for tracking inequality and deprivation?",
-    "link": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 15:51"
-  },
-  {
-    "headline": "Polish weather agency issues frost warnings as temperatures in southern regions drop to -17°C",
-    "headline_fi": "Polish weather agency issues frost warnings as temperatures in southern regions drop to -17°C",
-    "link": "https://www.euronews.com/2026/11/29/polish-weather-agency-issues-frost-warnings-as-temperatures-in-southern-regions-drop-to-17",
-    "source": "Euronews",
-    "pub": "2026-11-29 15:19"
-  },
-  {
-    "headline": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
-    "headline_fi": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
-    "link": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
-    "source": "Euronews",
-    "pub": "2026-11-29 15:11"
-  },
-  {
-    "headline": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-    "headline_fi": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-    "link": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-    "source": "Euronews",
-    "pub": "2026-11-29 13:34"
-  },
-  {
-    "headline": "Spanish election: A sharp shift to the right? It depends, writes our Europe Editor",
-    "headline_fi": "Spanish election: A sharp shift to the right? It depends, writes our Europe Editor",
-    "link": "https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor",
-    "source": "Euronews",
-    "pub": "2026-11-29 13:34"
-  },
-  {
-    "headline": "Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout",
-    "headline_fi": "Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout",
-    "link": "https://www.euronews.com/2026/11/29/spains-sanchez-and-feijoo-vote-in-madrid-urge-massive-election-turnout",
-    "source": "Euronews",
-    "pub": "2026-11-29 13:14"
-  },
-  {
-    "headline": "Latest news bulletin | November 29th, 2026 – Midday",
-    "headline_fi": "Latest news bulletin | November 29th, 2026 – Midday",
-    "link": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday",
-    "source": "Euronews",
-    "pub": "2026-11-29 13:00"
-  },
-  {
-    "headline": "South Sudan registers voters for its first-ever election",
-    "headline_fi": "South Sudan registers voters for its first-ever election",
-    "link": "https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election",
-    "source": "Euronews",
-    "pub": "2026-11-29 12:44"
-  },
-  {
-    "headline": "Spain starts to vote in an election focused on housing issues and potential conservative gains",
-    "headline_fi": "Spain starts to vote in an election focused on housing issues and potential conservative gains",
-    "link": "https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain",
-    "source": "Euronews",
-    "pub": "2026-11-29 11:47"
-  },
-  {
-    "headline": "Germany news: Christmas tree fires prompt safety warning",
-    "headline_fi": "Germany news: Christmas tree fires prompt safety warning",
-    "link": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 10:34"
-  },
-  {
-    "headline": "India, Denmark adopt five-year action plan to boost ties",
-    "headline_fi": "India, Denmark adopt five-year action plan to boost ties",
-    "link": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 08:15"
-  },
-  {
     "headline": "How East Germany boosted Vietnam's coffee industry",
     "headline_fi": "How East Germany boosted Vietnam's coffee industry",
     "link": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
@@ -567,18 +644,11 @@
     "pub": "2026-11-29 07:16"
   },
   {
-    "headline": "Bondi beach attack hero receives Australia's civilian bravery award",
-    "headline_fi": "Bondi beach attack hero receives Australia's civilian bravery award",
-    "link": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+    "headline": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
+    "headline_fi": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
+    "link": "https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
-    "pub": "2026-11-29 06:00"
-  },
-  {
-    "headline": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
-    "headline_fi": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
-    "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 03:15"
+    "pub": "2026-11-29 07:15"
   },
   {
     "headline": "AI-generated lawsuits flood German courts",
@@ -656,48 +726,6 @@
     "link": "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-27 14:37"
-  },
-  {
-    "headline": "Analytical, reformist, independent | El Mundo - Spain",
-    "headline_fi": "Analytical, reformist, independent | El Mundo - Spain",
-    "link": "https://www.eurotopics.net/en/367941/spanish-economist-to-succeed-lagarde-at-the-ecb?zitat=367929&pk_campaign=rss-en&pk_kwd=2026-11-27#zitat367929",
-    "source": "Eurotopics",
-    "pub": "2026-11-27 13:23"
-  },
-  {
-    "headline": "Do more for the energy transition | Le Monde - France",
-    "headline_fi": "Do more for the energy transition | Le Monde - France",
-    "link": "https://www.eurotopics.net/en/367941/spanish-economist-to-succeed-lagarde-at-the-ecb?zitat=367927&pk_campaign=rss-en&pk_kwd=2026-11-27#zitat367927",
-    "source": "Eurotopics",
-    "pub": "2026-11-27 13:23"
-  },
-  {
-    "headline": "Debate: Iceye and Avio: a new space giant for Europe?",
-    "headline_fi": "Debate: Iceye and Avio: a new space giant for Europe?",
-    "link": "https://www.eurotopics.net/en/367942/iceye-and-avio-a-new-space-giant-for-europe?pk_campaign=rss-en&pk_kwd=2026-11-27",
-    "source": "Eurotopics",
-    "pub": "2026-11-27 13:23"
-  },
-  {
-    "headline": "Uniting all sectors of the space industry | Puls Biznesu - Poland",
-    "headline_fi": "Uniting all sectors of the space industry | Puls Biznesu - Poland",
-    "link": "https://www.eurotopics.net/en/367942/iceye-and-avio-a-new-space-giant-for-europe?zitat=367885&pk_campaign=rss-en&pk_kwd=2026-11-27#zitat367885",
-    "source": "Eurotopics",
-    "pub": "2026-11-27 13:23"
-  },
-  {
-    "headline": "Debate: Black Week: a seven-day shopping spree",
-    "headline_fi": "Debate: Black Week: a seven-day shopping spree",
-    "link": "https://www.eurotopics.net/en/367943/black-week-a-seven-day-shopping-spree?pk_campaign=rss-en&pk_kwd=2026-11-27",
-    "source": "Eurotopics",
-    "pub": "2026-11-27 13:23"
-  },
-  {
-    "headline": "Debate: Election in Spain: what's at stake?",
-    "headline_fi": "Debate: Election in Spain: what's at stake?",
-    "link": "https://www.eurotopics.net/en/367723/election-in-spain-what-s-at-stake?pk_campaign=rss-en&pk_kwd=2026-11-27",
-    "source": "Eurotopics",
-    "pub": "2026-11-27 13:23"
   },
   {
     "headline": "Albania's youth are protesting, no longer leaving the country",
@@ -978,13 +1006,6 @@
     "link": "https://www.dw.com/en/germany-s-religious-freedom-report-authoritarian-regimes-holy-wars-and-spies-abroad/a-79995216?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-21 14:31"
-  },
-  {
-    "headline": "Russian ornithologist jailed over small donations to Navalny's foundation",
-    "headline_fi": "Russian ornithologist jailed over small donations to Navalny's foundation",
-    "link": "https://www.dw.com/en/russian-ornithologist-jailed-over-small-donations-to-navalny-s-foundation/a-80005505?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-20 22:45"
   },
   {
     "headline": "COP31: No agreement on climate science, disinformation spreading",
