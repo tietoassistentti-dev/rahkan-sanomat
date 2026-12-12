@@ -1,10 +1,262 @@
 [
   {
-    "headline": "Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office",
-    "headline_fi": "Milwaukee Islamic Centerissä tapahtuneella ammuskelulla näyttää olevan \"useita uhreja\", pormestari sanoo",
+    "headline": "Latest news bulletin | December 12th, 2026 – Midday",
+    "headline_fi": "Uusin uutistiedote |12. joulukuuta 2026 – keskipäivä",
+    "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday",
+    "source": "Euronews",
+    "pub": "2026-12-12 13:00"
+  },
+  {
+    "headline": "Exclusive interview: Low-profile Ukrainian drone company produces weapons in Germany",
+    "headline_fi": "Eksklusiivinen haastattelu: Matalaprofiilinen ukrainalainen droneyhtiö valmistaa aseita Saksassa",
+    "link": "https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany",
+    "source": "Euronews",
+    "pub": "2026-12-12 12:15"
+  },
+  {
+    "headline": "Off the Record: The bloody December summit that never was",
+    "headline_fi": "Off the Record: Verinen joulukuun huippukokous, jota ei koskaan ollut",
+    "link": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was",
+    "source": "Euronews",
+    "pub": "2026-12-12 12:00"
+  },
+  {
+    "headline": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+    "headline_fi": "Katalonian separatistijohtaja Puigdemont saapuu Espanjaan itsemääräämän maanpaon jälkeen",
+    "link": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+    "source": "France 24",
+    "pub": "2026-12-12 11:48"
+  },
+  {
+    "headline": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+    "headline_fi": "Katalonian separatistijohtaja Carles Puigdemont palaa Espanjaan lähes vuosikymmenen maanpaossa",
+    "link": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+    "source": "France 24",
+    "pub": "2026-12-12 11:27"
+  },
+  {
+    "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+    "headline_fi": "EU sopi 22. Venäjän vastaisesta pakotepaketista, joka kohdistuu urheilijoihin ja merenkulkuun",
+    "link": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+    "source": "France 24",
+    "pub": "2026-12-12 11:25"
+  },
+  {
+    "headline": "Narendra Modi to meet Carney on Saturday",
+    "headline_fi": "Narendra Modi tapaa Carneyn lauantaina",
+    "link": "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday",
+    "source": "France 24",
+    "pub": "2026-12-12 11:23"
+  },
+  {
+    "headline": "Putin agrees to holiday ceasefire",
+    "headline_fi": "Putin suostui lomatulitaukoon",
+    "link": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+    "source": "France 24",
+    "pub": "2026-12-12 11:21"
+  },
+  {
+    "headline": "Gadi Eisenkot moves to rein in settlers",
+    "headline_fi": "Gadi Eisenkot siirtyy hillitsemään uudisasukkaita",
+    "link": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers",
+    "source": "France 24",
+    "pub": "2026-12-12 11:18"
+  },
+  {
+    "headline": "Germany news: Anti-AfD protests expected nationwide",
+    "headline_fi": "Saksan uutiset: AfD:n vastaisia ​​mielenosoituksia odotetaan valtakunnallisesti",
+    "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-12 10:34"
+  },
+  {
+    "headline": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+    "headline_fi": "Puigdemont palaa Barcelonaan vapaana miehenä Katalonian itsenäisyysliikkeen menettäessä vauhtiaan",
+    "link": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+    "source": "Euronews",
+    "pub": "2026-12-12 10:31"
+  },
+  {
+    "headline": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+    "headline_fi": "Nationalistien saavutukset Saksassa ja Espanjassa rohkaisevat Ranskan Le Peniä ja RN:tä",
+    "link": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-12 10:17"
+  },
+  {
+    "headline": "Who is Maria Neira? Spain's candidate to lead the World Health Organization",
+    "headline_fi": "Kuka on Maria Neira?Espanjan ehdokas Maailman terveysjärjestön johtoon",
+    "link": "https://www.euronews.com/2026/12/12/who-is-maria-neira-spains-candidate-to-lead-the-world-health-organization",
+    "source": "Euronews",
+    "pub": "2026-12-12 10:05"
+  },
+  {
+    "headline": "'Stop being obsessed' with the two AI Superpowers, says former Google China President",
+    "headline_fi": "\"Lopeta olemasta pakkomielle\" kahdessa tekoälyn supervallassa, sanoo Googlen entinen Kiinan presidentti",
+    "link": "https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president",
+    "source": "Euronews",
+    "pub": "2026-12-12 10:00"
+  },
+  {
+    "headline": "Meet Grogneur, the AI bear attacking all French politicians but one: David Lisnard",
+    "headline_fi": "Tapaa Grogneur, tekoälykarhu, joka hyökkää kaikkia ranskalaisia ​​poliitikkoja vastaan ​​yhtä lukuun ottamatta: David Lisnard",
+    "link": "https://www.euronews.com/2026/12/12/meet-grogneur-the-ai-bear-attacking-all-french-politicians-but-one-david-lisnard",
+    "source": "Euronews",
+    "pub": "2026-12-12 10:00"
+  },
+  {
+    "headline": "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+    "headline_fi": "Massiivinen räjähdys Serbian räjähdetehtaalla aiheuttaa kuolonuhreja, satoja loukkaantui",
+    "link": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+    "source": "France 24",
+    "pub": "2026-12-12 09:26"
+  },
+  {
+    "headline": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new government",
+    "headline_fi": "Marokon, Tunisian ja Libyan juutalainen perintö Israelin uudessa hallituksessa",
+    "link": "https://www.euronews.com/2026/12/12/moroccan-tunisian-and-libyan-jewish-heritage-in-israels-new-government",
+    "source": "Euronews",
+    "pub": "2026-12-12 09:02"
+  },
+  {
+    "headline": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+    "headline_fi": "Hakaristi asemies tekee tappavan \"kohdennettua hyökkäystä\" Yhdysvaltain moskeijaan",
+    "link": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+    "source": "France 24",
+    "pub": "2026-12-12 08:28"
+  },
+  {
+    "headline": "Steve Jobs’ widow is putting billions towards climate action. How far will the money go?",
+    "headline_fi": "Steve Jobsin leski sijoittaa miljardeja ilmastotoimiin.Kuinka pitkälle rahat menevät?",
+    "link": "https://www.euronews.com/2026/12/12/steve-jobs-widow-is-putting-billions-towards-climate-action-how-far-will-the-money-go",
+    "source": "Euronews",
+    "pub": "2026-12-12 08:02"
+  },
+  {
+    "headline": "Latest news bulletin | December 12th, 2026 – Morning",
+    "headline_fi": "Uusin uutistiedote |12. joulukuuta 2026 – Aamu",
+    "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-12 08:00"
+  },
+  {
+    "headline": "Winter getaways in Kazakhstan: Five destinations to visit this holiday season",
+    "headline_fi": "Winter getaways in Kazakhstan: Five destinations to visit this holiday season",
+    "link": "https://www.euronews.com/2026/12/12/winter-getaways-in-kazakhstan-five-destinations-to-visit-this-holiday-season",
+    "source": "Euronews",
+    "pub": "2026-12-12 08:00"
+  },
+  {
+    "headline": "EU to test Israel's new government over potential reset",
+    "headline_fi": "EU to test Israel's new government over potential reset",
+    "link": "https://www.euronews.com/2026/12/12/eu-to-test-israels-new-government-over-potential-reset",
+    "source": "Euronews",
+    "pub": "2026-12-12 08:00"
+  },
+  {
+    "headline": "Why young Europeans want to start their own businesses",
+    "headline_fi": "Why young Europeans want to start their own businesses",
+    "link": "https://www.euronews.com/2026/12/12/why-young-europeans-want-to-start-their-own-businesses",
+    "source": "Euronews",
+    "pub": "2026-12-12 07:57"
+  },
+  {
+    "headline": "India news: Modi's Toronto rally draws thousands, also protesters",
+    "headline_fi": "India news: Modi's Toronto rally draws thousands, also protesters",
+    "link": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-12 07:29"
+  },
+  {
+    "headline": "Ryanair data breach exposes personal details of 500,000 passengers",
+    "headline_fi": "Ryanair data breach exposes personal details of 500,000 passengers",
+    "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-12 05:45"
+  },
+  {
+    "headline": "Man held over suspected Cologne Christmas market attack plot",
+    "headline_fi": "Man held over suspected Cologne Christmas market attack plot",
+    "link": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-12 05:30"
+  },
+  {
+    "headline": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+    "headline_fi": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+    "link": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+    "source": "France 24",
+    "pub": "2026-12-12 04:07"
+  },
+  {
+    "headline": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+    "headline_fi": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+    "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-12 02:14"
+  },
+  {
+    "headline": "EU fails to clinch carbon market deal as Italy digs in",
+    "headline_fi": "EU fails to clinch carbon market deal as Italy digs in",
+    "link": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in",
+    "source": "Euronews",
+    "pub": "2026-12-12 01:51"
+  },
+  {
+    "headline": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+    "headline_fi": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+    "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+    "source": "France 24",
+    "pub": "2026-12-11 23:50"
+  },
+  {
+    "headline": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+    "headline_fi": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+    "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-11 23:22"
+  },
+  {
+    "headline": "HRW urges probe into alleged war crimes in Tigray",
+    "headline_fi": "HRW urges probe into alleged war crimes in Tigray",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
+    "source": "France 24",
+    "pub": "2026-12-11 23:21"
+  },
+  {
+    "headline": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+    "headline_fi": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+    "link": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes",
+    "source": "Euronews",
+    "pub": "2026-12-11 23:14"
+  },
+  {
+    "headline": "France’s Mélenchon still eyes quick NATO exit despite deal with Greens",
+    "headline_fi": "France’s Mélenchon still eyes quick NATO exit despite deal with Greens",
+    "link": "https://www.politico.eu/article/natos-withdrawal-remains-melenchons-priority-despite-his-alliance-with-the-greens/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-11 23:08"
+  },
+  {
+    "headline": "US winter traditions are on thin ice",
+    "headline_fi": "US winter traditions are on thin ice",
+    "link": "https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-11 23:08"
+  },
+  {
+    "headline": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+    "headline_fi": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
     "link": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
     "source": "France 24",
     "pub": "2026-12-11 22:37"
+  },
+  {
+    "headline": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
+    "headline_fi": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
+    "link": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+    "source": "Euronews",
+    "pub": "2026-12-11 22:32"
   },
   {
     "headline": "Norway’s FM speaks with Lavrov amid Russian sabotage warnings",
@@ -26,13 +278,6 @@
     "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 20:36"
-  },
-  {
-    "headline": "Trump says Putin agreed to two short ceasefires with Ukraine",
-    "headline_fi": "Trump sanoi, että Putin sopi kahdesta lyhyestä tulitauosta Ukrainan kanssa",
-    "link": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 20:14"
   },
   {
     "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
@@ -63,8 +308,8 @@
     "pub": "2026-12-11 19:40"
   },
   {
-    "headline": "Trump says Putin has agreed to festive truces in Ukraine and a prisoner swap",
-    "headline_fi": "Trump sanoo, että Putin on sopinut juhlarauhasta Ukrainassa ja vankien vaihdosta",
+    "headline": "Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire",
+    "headline_fi": "Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire",
     "link": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
     "source": "Euronews",
     "pub": "2026-12-11 19:40"
@@ -133,25 +378,11 @@
     "pub": "2026-12-11 18:58"
   },
   {
-    "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-    "headline_fi": "Sota Ukrainassa: Venäjän \"hulluja, rajuja\" iskuja Zaporizhzhian busseihin tappoi ainakin 25",
-    "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-    "source": "France 24",
-    "pub": "2026-12-11 18:56"
-  },
-  {
     "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
     "headline_fi": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
     "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 18:56"
-  },
-  {
-    "headline": "Punch the adorable monkey has died",
-    "headline_fi": "Punch the adorable monkey has died",
-    "link": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
-    "source": "France 24",
-    "pub": "2026-12-11 18:54"
   },
   {
     "headline": "Ukrainian general among 4 dead in central Kyiv car blast",
@@ -166,13 +397,6 @@
     "link": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 18:41"
-  },
-  {
-    "headline": "In Moldova, unequal access to water is exacerbated by climate change",
-    "headline_fi": "In Moldova, unequal access to water is exacerbated by climate change",
-    "link": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
-    "source": "France 24",
-    "pub": "2026-12-11 18:39"
   },
   {
     "headline": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
@@ -196,74 +420,11 @@
     "pub": "2026-12-11 17:56"
   },
   {
-    "headline": "More than a landmark: Guggenheim opens in Abu Dhabi",
-    "headline_fi": "More than a landmark: Guggenheim opens in Abu Dhabi",
-    "link": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
-    "source": "France 24",
-    "pub": "2026-12-11 17:55"
-  },
-  {
     "headline": "EU sanctions Russian banks, soldiers and athletes as Bulgaria lifts veto",
     "headline_fi": "EU sanctions Russian banks, soldiers and athletes as Bulgaria lifts veto",
     "link": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
     "source": "Euronews",
     "pub": "2026-12-11 17:54"
-  },
-  {
-    "headline": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
-    "headline_fi": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
-    "link": "https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9",
-    "source": "France 24",
-    "pub": "2026-12-11 17:54"
-  },
-  {
-    "headline": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
-    "headline_fi": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
-    "link": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
-    "source": "France 24",
-    "pub": "2026-12-11 17:49"
-  },
-  {
-    "headline": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
-    "headline_fi": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
-    "link": "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall",
-    "source": "France 24",
-    "pub": "2026-12-11 17:37"
-  },
-  {
-    "headline": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
-    "headline_fi": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
-    "link": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
-    "source": "France 24",
-    "pub": "2026-12-11 17:37"
-  },
-  {
-    "headline": "Fight against Haitian gangs causes hundreds to flee their homes",
-    "headline_fi": "Fight against Haitian gangs causes hundreds to flee their homes",
-    "link": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
-    "source": "France 24",
-    "pub": "2026-12-11 17:36"
-  },
-  {
-    "headline": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
-    "headline_fi": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
-    "link": "https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time",
-    "source": "France 24",
-    "pub": "2026-12-11 17:32"
-  },
-  {
-    "headline": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
-    "headline_fi": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
-    "link": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
-    "source": "France 24",
-    "pub": "2026-12-11 17:30"
-  },
-  {
-    "headline": "Sword Napoleon carried into battle on his path to emperor sells for $3.4 million in Paris",
-    "headline_fi": "Sword Napoleon carried into battle on his path to emperor sells for $3.4 million in Paris",
-    "link": "https://www.france24.com/en/video/20261211-sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris",
-    "source": "France 24",
-    "pub": "2026-12-11 17:29"
   },
   {
     "headline": "Spain back in EU migration spotlight as Canary Islands crossings hit record high",
@@ -308,32 +469,11 @@
     "pub": "2026-12-11 15:57"
   },
   {
-    "headline": "How strong is Hamas in Gaza after years of war?",
-    "headline_fi": "How strong is Hamas in Gaza after years of war?",
-    "link": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 15:57"
-  },
-  {
     "headline": "EU countries agree to tax vapes and heated tobacco for the first time, but critics say the impact may wear off",
     "headline_fi": "EU countries agree to tax vapes and heated tobacco for the first time, but critics say the impact may wear off",
     "link": "https://www.euronews.com/2026/12/11/eu-countries-agree-to-tax-vapes-and-heated-tobacco-for-the-first-time-but-critics-say-the-",
     "source": "Euronews",
     "pub": "2026-12-11 15:49"
-  },
-  {
-    "headline": "Myanmar genocide ruling exposes limits of international law",
-    "headline_fi": "Myanmar genocide ruling exposes limits of international law",
-    "link": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 15:37"
-  },
-  {
-    "headline": "What does China want to achieve at Trump's G20 summit?",
-    "headline_fi": "What does China want to achieve at Trump's G20 summit?",
-    "link": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 15:29"
   },
   {
     "headline": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
@@ -364,13 +504,6 @@
     "pub": "2026-12-11 15:02"
   },
   {
-    "headline": "Ukrainian general among those killed in car blast in Kyiv",
-    "headline_fi": "Ukrainian general among those killed in car blast in Kyiv",
-    "link": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 14:55"
-  },
-  {
     "headline": "Ebola outbreak in Congo worsens as cases top 13,000",
     "headline_fi": "Ebola outbreak in Congo worsens as cases top 13,000",
     "link": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000",
@@ -397,34 +530,6 @@
     "link": "https://www.euronews.com/2026/12/11/eu-budget-us-lawmakers-demand-brussels-drop-big-tech-digital-tax",
     "source": "Euronews",
     "pub": "2026-12-11 14:36"
-  },
-  {
-    "headline": "Global oil demand to stay 'well below' 2025 levels in 2027, IEA says",
-    "headline_fi": "Global oil demand to stay 'well below' 2025 levels in 2027, IEA says",
-    "link": "https://www.euronews.com/2026/12/11/global-oil-demand-to-stay-well-below-2025-levels-in-2027-iea-says",
-    "source": "Euronews",
-    "pub": "2026-12-11 14:14"
-  },
-  {
-    "headline": "Beyond the beaches: discovering the Philippines through its people, culture and cuisine",
-    "headline_fi": "Beyond the beaches: discovering the Philippines through its people, culture and cuisine",
-    "link": "https://www.euronews.com/2026/12/11/beyond-the-beaches-discovering-the-philippines-through-its-people-culture-and-cuisine",
-    "source": "Euronews",
-    "pub": "2026-12-11 14:07"
-  },
-  {
-    "headline": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
-    "headline_fi": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
-    "link": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
-    "source": "Euronews",
-    "pub": "2026-12-11 13:32"
-  },
-  {
-    "headline": "Why Germany's new power line matters for its neighbours",
-    "headline_fi": "Why Germany's new power line matters for its neighbours",
-    "link": "https://www.euronews.com/2026/12/11/why-germanys-new-power-line-matters-for-its-neighbours",
-    "source": "Euronews",
-    "pub": "2026-12-11 13:30"
   },
   {
     "headline": "Debate: Israel: Eisenkot replaces Netanyahu as PM",
@@ -476,83 +581,6 @@
     "pub": "2026-12-11 13:28"
   },
   {
-    "headline": "DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases",
-    "headline_fi": "DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases",
-    "link": "https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 13:24"
-  },
-  {
-    "headline": "Ukrainian general among four killed after car explodes in Kyiv city centre, reports say",
-    "headline_fi": "Ukrainian general among four killed after car explodes in Kyiv city centre, reports say",
-    "link": "https://www.euronews.com/2026/12/11/four-killed-after-car-explodes-in-kyiv-city-centre-authorities-say",
-    "source": "Euronews",
-    "pub": "2026-12-11 13:20"
-  },
-  {
-    "headline": "Latest news bulletin | December 11th, 2026 – Midday",
-    "headline_fi": "Latest news bulletin | December 11th, 2026 – Midday",
-    "link": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-midday",
-    "source": "Euronews",
-    "pub": "2026-12-11 13:00"
-  },
-  {
-    "headline": "India news: New H-1B visa salary requirements could hit Indian workers",
-    "headline_fi": "India news: New H-1B visa salary requirements could hit Indian workers",
-    "link": "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 12:54"
-  },
-  {
-    "headline": "Immigration systems breach exposes high-profile travel documents",
-    "headline_fi": "Immigration systems breach exposes high-profile travel documents",
-    "link": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 12:33"
-  },
-  {
-    "headline": "‘They are not your doctor’ – GP warns against relying on AI for medical advice",
-    "headline_fi": "‘They are not your doctor’ – GP warns against relying on AI for medical advice",
-    "link": "https://www.euronews.com/video/2026/12/11/they-are-not-your-doctor-gp-warns-against-relying-on-ai-for-medical-advice",
-    "source": "Euronews",
-    "pub": "2026-12-11 12:30"
-  },
-  {
-    "headline": "Von der Leyen and Costa to meet Xi in Miami amid trade tensions between Brussels and Beijing",
-    "headline_fi": "Von der Leyen and Costa to meet Xi in Miami amid trade tensions between Brussels and Beijing",
-    "link": "https://www.euronews.com/2026/12/11/von-der-leyen-and-costa-to-meet-xi-in-miami-amid-trade-tensions-between-brussels-and-beiji",
-    "source": "Euronews",
-    "pub": "2026-12-11 12:23"
-  },
-  {
-    "headline": "Hacker claims to have breached immigration systems in six countries",
-    "headline_fi": "Hacker claims to have breached immigration systems in six countries",
-    "link": "https://www.euronews.com/2026/12/11/hacker-claims-to-have-breached-immigration-systems-in-six-countries",
-    "source": "Euronews",
-    "pub": "2026-12-11 12:10"
-  },
-  {
-    "headline": "Goodbye Punch, the monkey who stole the world's heart dies at Ichikawa zoo",
-    "headline_fi": "Goodbye Punch, the monkey who stole the world's heart dies at Ichikawa zoo",
-    "link": "https://www.euronews.com/2026/12/11/goodbye-punch-the-monkey-who-stole-the-worlds-heart-dies-at-ichikawa-zoo",
-    "source": "Euronews",
-    "pub": "2026-12-11 12:10"
-  },
-  {
-    "headline": "What is a US government shutdown?",
-    "headline_fi": "What is a US government shutdown?",
-    "link": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 12:09"
-  },
-  {
-    "headline": "This EU country is changing its mind about heat pumps – and it could help cut energy bills by €5,000",
-    "headline_fi": "This EU country is changing its mind about heat pumps – and it could help cut energy bills by €5,000",
-    "link": "https://www.euronews.com/2026/12/11/germanys-attitudes-towards-heat-pumps-are-changing-and-it-could-help-cut-energy-bills-by-5",
-    "source": "Euronews",
-    "pub": "2026-12-11 12:05"
-  },
-  {
     "headline": "US lawmakers push back against proposed EU tech tax",
     "headline_fi": "US lawmakers push back against proposed EU tech tax",
     "link": "https://www.politico.eu/article/us-lawmakers-push-back-against-proposed-eu-tech-tax/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -560,39 +588,11 @@
     "pub": "2026-12-11 12:02"
   },
   {
-    "headline": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-    "headline_fi": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-    "link": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-    "source": "Euronews",
-    "pub": "2026-12-11 11:58"
-  },
-  {
-    "headline": "UN Tourism unveils the best tourism villages for 2026 – with 18 in Europe",
-    "headline_fi": "UN Tourism unveils the best tourism villages for 2026 – with 18 in Europe",
-    "link": "https://www.euronews.com/2026/12/11/un-tourism-unveils-the-best-tourism-villages-for-2026-with-18-in-europe",
-    "source": "Euronews",
-    "pub": "2026-12-11 11:57"
-  },
-  {
-    "headline": "Israel's new foreign minister Lapid says he will meet Kallas after months of diplomatic freeze",
-    "headline_fi": "Israel's new foreign minister Lapid says he will meet Kallas after months of diplomatic freeze",
-    "link": "https://www.euronews.com/2026/12/11/israels-new-foreign-minister-lapid-says-he-will-meet-kallas-after-months-of-diplomatic-fre",
-    "source": "Euronews",
-    "pub": "2026-12-11 11:53"
-  },
-  {
     "headline": "Can humans have babies on Mars? Why science isn't ready yet",
     "headline_fi": "Can humans have babies on Mars? Why science isn't ready yet",
     "link": "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 08:57"
-  },
-  {
-    "headline": "Europe can put time on the patient’s side",
-    "headline_fi": "Europe can put time on the patient’s side",
-    "link": "https://www.politico.eu/sponsored-content/europe-can-put-time-on-the-patients-side/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-11 06:00"
   },
   {
     "headline": "Guggenheim Abu Dhabi opens after two decades in the making",
@@ -1216,12 +1216,5 @@
     "link": "https://www.dw.com/en/could-lack-of-money-sink-tfff-rainforest-fund-before-it-even-launches/a-79878673?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-13 10:12"
-  },
-  {
-    "headline": "What are fossil fuels?",
-    "headline_fi": "Mitä ovat fossiiliset polttoaineet?",
-    "link": "https://www.dw.com/en/what-are-fossil-fuels/a-67970540?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-12 14:04"
   }
 ]
