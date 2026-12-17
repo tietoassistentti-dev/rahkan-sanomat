@@ -1,5 +1,82 @@
 [
   {
+    "headline": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
+    "headline_fi": "Hauraat koralliriutat kohtaavat massavalkaisua, kun El Nino ruokkii valtamerten lämpenemistä",
+    "link": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
+    "source": "France 24",
+    "pub": "2026-12-17 04:00"
+  },
+  {
+    "headline": "EU’s summit-lite leaves all the tough stuff for next year",
+    "headline_fi": "EU:n huippukokous jättää kaikki vaikeat asiat ensi vuodelle",
+    "link": "https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-17 03:47"
+  },
+  {
+    "headline": "EU appoints de Cos new head of European Central Bank",
+    "headline_fi": "EU on nimittänyt de Cosin Euroopan keskuspankin uudeksi johtajaksi",
+    "link": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-17 02:38"
+  },
+  {
+    "headline": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+    "headline_fi": "Ukraina ja Moldova pyrkivät avaamaan kaikki EU:n neuvotteluklusterit",
+    "link": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+    "source": "Euronews",
+    "pub": "2026-12-17 01:12"
+  },
+  {
+    "headline": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+    "headline_fi": "Kanada syyttää Irania osallisuudesta Yhdysvaltain konsulaatin ja juutalaisten kohteisiin kohdistuviin hyökkäyksiin",
+    "link": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+    "source": "France 24",
+    "pub": "2026-12-17 01:03"
+  },
+  {
+    "headline": "Clean Tokyo Was Not Built in a Dayㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+    "headline_fi": "Puhdasta Tokiota ei rakennettu päivässäㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+    "link": "https://www.euronews.com/2026/12/17/clean-tokyo-was-not-built-in-a-day",
+    "source": "Euronews",
+    "pub": "2026-12-17 01:01"
+  },
+  {
+    "headline": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
+    "headline_fi": "Brasilian alkuperäiskansojen johtaja päällikkö Raoni haudattiin Amazonin sademetsään",
+    "link": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+    "source": "France 24",
+    "pub": "2026-12-17 00:45"
+  },
+  {
+    "headline": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+    "headline_fi": "Ranskan korkein oikeus hylkäsi Marine Le Penin valituksen kavalluksesta",
+    "link": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-17 00:42"
+  },
+  {
+    "headline": "Google agrees to $1 billion children's privacy settlement over AI search",
+    "headline_fi": "Google hyväksyy 1 miljardin dollarin lasten tietosuojaratkaisun tekoälyhaun vuoksi",
+    "link": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+    "source": "France 24",
+    "pub": "2026-12-17 00:37"
+  },
+  {
+    "headline": "EU leaders talk India and Ukraine as they swerve tough budget questions",
+    "headline_fi": "EU-johtajat puhuvat Intiasta ja Ukrainasta, kun he poikkeavat vaikeista budjettikysymyksistä",
+    "link": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-17 00:08"
+  },
+  {
+    "headline": "EU, India sign 'mother of all trade deals'",
+    "headline_fi": "EU ja Intia allekirjoittivat \"kaikkien kauppasopimusten äidin\"",
+    "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+    "source": "France 24",
+    "pub": "2026-12-16 23:56"
+  },
+  {
     "headline": "UK: Banksy confirms new mural on the side of a shop in Wales",
     "headline_fi": "UK: Banksy vahvistaa uuden seinämaalauksen Walesissa sijaitsevan liikkeen kyljessä",
     "link": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
@@ -141,98 +218,63 @@
   },
   {
     "headline": "Could US President Trump push for military intervention in Cuba?",
-    "headline_fi": "Could US President Trump push for military intervention in Cuba?",
+    "headline_fi": "Voisiko Yhdysvaltain presidentti Trump vaatia sotilaallista väliintuloa Kuubassa?",
     "link": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-16 19:22"
   },
   {
     "headline": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
-    "headline_fi": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
+    "headline_fi": "\"Mediamme ovat hyökkäyksen kohteena, varsinkin kun tuotemerkkejämme matkivat väärennetyt identiteetit\"",
     "link": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
     "source": "France 24",
     "pub": "2026-12-16 19:19"
   },
   {
     "headline": "\"We can never be complacent about the risk of interference in our elections\"",
-    "headline_fi": "\"We can never be complacent about the risk of interference in our elections\"",
+    "headline_fi": "\"Emme voi koskaan olla tyytyväisiä vaaleihimme sekaantumisen riskiin\"",
     "link": "https://www.france24.com/en/europe/20261216-we-can-never-be-complacent-about-the-risk-of-interference-in-our-elections",
     "source": "France 24",
     "pub": "2026-12-16 19:18"
   },
   {
     "headline": "Shocking video of farmed Norwegian salmon prompts call for ban",
-    "headline_fi": "Shocking video of farmed Norwegian salmon prompts call for ban",
+    "headline_fi": "Järkyttävä video viljellystä norjalaisesta lohesta kehottaa kieltämään",
     "link": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
     "source": "France 24",
     "pub": "2026-12-16 19:16"
   },
   {
     "headline": "Europe Tonight: EU seals landmark India trade deal as Zelenskyy offers to step down",
-    "headline_fi": "Europe Tonight: EU seals landmark India trade deal as Zelenskyy offers to step down",
+    "headline_fi": "Europe Tonight: EU sinetöi maamerkin Intian kauppasopimuksen, kun Zelenskyy tarjoutuu eroamaan",
     "link": "https://www.euronews.com/2026/12/16/europe-tonight-eu-seals-landmark-india-trade-deal-as-zelenskyy-offers-to-step-down",
     "source": "Euronews",
     "pub": "2026-12-16 19:04"
   },
   {
     "headline": "Latest news bulletin | December 16th, 2026 – Evening",
-    "headline_fi": "Latest news bulletin | December 16th, 2026 – Evening",
+    "headline_fi": "Uusin uutistiedote |16. joulukuuta 2026 – ilta",
     "link": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening",
     "source": "Euronews",
     "pub": "2026-12-16 19:00"
   },
   {
-    "headline": "EU summit: Leaders slam Putin's 'ridiculous' G20 speech",
-    "headline_fi": "EU summit: Leaders slam Putin's 'ridiculous' G20 speech",
+    "headline": "'Nobody wants more peace than Ukraine': EU leaders reply to Trump",
+    "headline_fi": "\"Kukaan ei halua enempää rauhaa kuin Ukraina\", EU-johtajat vastaavat Trumpille",
     "link": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
     "source": "Euronews",
     "pub": "2026-12-16 18:58"
   },
   {
-    "headline": "\"The media must be free, especially from the power of big companies\"",
-    "headline_fi": "\"The media must be free, especially from the power of big companies\"",
-    "link": "https://www.france24.com/en/europe/20261216-the-media-must-be-free-especially-from-the-power-of-big-companies",
-    "source": "France 24",
-    "pub": "2026-12-16 18:46"
-  },
-  {
-    "headline": "\"There are a lot of attacks and disinformation against gender equality\"",
-    "headline_fi": "\"There are a lot of attacks and disinformation against gender equality\"",
-    "link": "https://www.france24.com/en/europe/20261216-there-are-a-lot-of-attacks-and-disinformation-against-gender-equality",
-    "source": "France 24",
-    "pub": "2026-12-16 18:45"
-  },
-  {
-    "headline": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\"",
-    "headline_fi": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\"",
-    "link": "https://www.france24.com/en/europe/20261216-democracy-is-under-attack-both-from-outside-and-from-inside-the-eu-we-need-to-defend-it",
-    "source": "France 24",
-    "pub": "2026-12-16 18:41"
-  },
-  {
-    "headline": "\"China, the U.S and Russia are attacking the freedom of our minds\"",
-    "headline_fi": "\"China, the U.S and Russia are attacking the freedom of our minds\"",
-    "link": "https://www.france24.com/en/europe/20261216-china-the-u-s-and-russia-are-attacking-the-freedom-of-our-minds",
-    "source": "France 24",
-    "pub": "2026-12-16 18:40"
-  },
-  {
-    "headline": "\"The Democracy Shield is very important to fight disinformation\"",
-    "headline_fi": "\"The Democracy Shield is very important to fight disinformation\"",
-    "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-very-important-to-fight-disinformation",
-    "source": "France 24",
-    "pub": "2026-12-16 18:38"
-  },
-  {
     "headline": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
-    "headline_fi": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+    "headline_fi": "Useita nepalilaisia ​​YK:n rauhanturvaajia kuoli Israelin iskussa Syyriassa",
     "link": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-16 18:30"
   },
   {
     "headline": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
-    "headline_fi": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
+    "headline_fi": "Saksi-Anhalt aloittaa vetäytymisen osavaltioiden välisistä yleisradiosopimuksista",
     "link": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
     "source": "Euronews",
     "pub": "2026-12-16 18:16"
@@ -357,25 +399,11 @@
     "pub": "2026-12-16 15:45"
   },
   {
-    "headline": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
-    "headline_fi": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
-    "link": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-16 15:45"
-  },
-  {
     "headline": "Ukraine carrying out reforms 'in the trenches and under bombs,' EU ambassador says",
     "headline_fi": "Ukraine carrying out reforms 'in the trenches and under bombs,' EU ambassador says",
     "link": "https://www.euronews.com/2026/12/16/ukraine-carrying-out-eu-reforms-in-the-trenches-and-under-bombs-eu-ambassador-says",
     "source": "Euronews",
     "pub": "2026-12-16 15:37"
-  },
-  {
-    "headline": "Projekt Selbstverharmlosung",
-    "headline_fi": "Projekt Selbstverharmlosung",
-    "link": "https://www.politico.eu/podcast/inside-afd/projekt-selbstverharmlosung/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-16 15:35"
   },
   {
     "headline": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
@@ -572,20 +600,6 @@
     "link": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-16 09:08"
-  },
-  {
-    "headline": "US: ICE agent who killed Alex Pretti charged with murder",
-    "headline_fi": "US: ICE agent who killed Alex Pretti charged with murder",
-    "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-16 07:47"
-  },
-  {
-    "headline": "Cuba to grant presidential pardon to more than 700 prisoners",
-    "headline_fi": "Cuba to grant presidential pardon to more than 700 prisoners",
-    "link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-16 06:25"
   },
   {
     "headline": "How Germany wants to attract more people to voluntary service",
