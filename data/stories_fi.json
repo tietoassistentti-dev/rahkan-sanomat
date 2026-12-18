@@ -1,5 +1,68 @@
 [
   {
+    "headline": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+    "headline_fi": "Yhdysvaltain kauppajohtaja Howard Lutnick kiistää kritiikin Nvidia-skandaalista",
+    "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-18 01:36"
+  },
+  {
+    "headline": "Members of Cuba’s government seek US help to leave country, official says",
+    "headline_fi": "Kuuban hallituksen jäsenet hakevat Yhdysvalloista apua lähteäkseen maasta, virkamies sanoo",
+    "link": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+    "source": "France 24",
+    "pub": "2026-12-18 00:46"
+  },
+  {
+    "headline": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+    "headline_fi": "Trump tukee hypoteettista Vance-Rubio yhteistä lippua vuoden 2028 presidentinvaaleihin",
+    "link": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
+    "source": "France 24",
+    "pub": "2026-12-18 00:35"
+  },
+  {
+    "headline": "Spanish police raid Vox headquarters in EU fraud investigation",
+    "headline_fi": "Espanjan poliisi teki ratsian Voxin päämajaan EU:n petostutkinnassa",
+    "link": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+    "source": "France 24",
+    "pub": "2026-12-18 00:24"
+  },
+  {
+    "headline": "Lutnick grilled in US Senate over Nvidia scandal",
+    "headline_fi": "Lutnick grilli Yhdysvaltain senaatissa Nvidia-skandaalin takia",
+    "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+    "source": "France 24",
+    "pub": "2026-12-18 00:15"
+  },
+  {
+    "headline": "US Congress override veto of Epstein bill",
+    "headline_fi": "Yhdysvaltain kongressi ohitti Epsteinin lakiehdotuksen veto-oikeuden",
+    "link": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+    "source": "France 24",
+    "pub": "2026-12-17 23:59"
+  },
+  {
+    "headline": "Romania uncovers alleged Russian plots targeting military and energy sites",
+    "headline_fi": "Romania paljastaa väitetyt venäläiset juonit, jotka kohdistuvat sotilas- ja energiakohteisiin",
+    "link": "https://www.euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites",
+    "source": "Euronews",
+    "pub": "2026-12-17 23:29"
+  },
+  {
+    "headline": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+    "headline_fi": "Tunisialaiset juhlivat kansannousun vuosipäivää olosuhteiden heikkenemisestä johtuvalla mielenosoituksella",
+    "link": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+    "source": "France 24",
+    "pub": "2026-12-17 23:24"
+  },
+  {
+    "headline": "US population grows at slowest rate on record as immigration numbers turn negative",
+    "headline_fi": "Yhdysvaltain väkiluku kasvaa ennätysten hitaammin, kun maahanmuuttoluvut kääntyvät negatiivisiksi",
+    "link": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+    "source": "Euronews",
+    "pub": "2026-12-17 23:18"
+  },
+  {
     "headline": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
     "headline_fi": "Zelenskyy on luopunut Trumpista – ja Ukrainan liittolaiset ovat huolissaan",
     "link": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -141,14 +204,14 @@
   },
   {
     "headline": "Latest news bulletin | December 17th, 2026 – Evening",
-    "headline_fi": "Latest news bulletin | December 17th, 2026 – Evening",
+    "headline_fi": "Uusin uutistiedote |17. joulukuuta 2026 – ilta",
     "link": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
     "source": "Euronews",
     "pub": "2026-12-17 19:00"
   },
   {
     "headline": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
-    "headline_fi": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
+    "headline_fi": "Espanjan poliisi etsi äärioikeistolaisen Vox-puolueen päämajaa epäiltyjen EU-varojen petoksista",
     "link": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud",
     "source": "Euronews",
     "pub": "2026-12-17 18:43"
@@ -162,7 +225,7 @@
   },
   {
     "headline": "France scraps legal obligation for married couples to have sex",
-    "headline_fi": "France scraps legal obligation for married couples to have sex",
+    "headline_fi": "Ranska kumoaa avioparien lakisääteisen velvoitteen harrastaa seksiä",
     "link": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
     "source": "France 24",
     "pub": "2026-12-17 18:37"
@@ -274,17 +337,10 @@
   },
   {
     "headline": "Trump says he has nothing to hide as Congress overrides veto of Epstein bill",
-    "headline_fi": "Trump says he has nothing to hide as Congress overrides veto of Epstein bill",
+    "headline_fi": "Trump sanoo, ettei hänellä ole mitään salattavaa, sillä kongressi ohittaa Epsteinin lakiehdotuksen veto-oikeudella",
     "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
     "source": "France 24",
     "pub": "2026-12-17 17:46"
-  },
-  {
-    "headline": "Vincent Bolloré corruption trial: French billionaire's defence denies \"all allegations\"",
-    "headline_fi": "Vincent Bollorén korruptiooikeudenkäynti: Ranskan miljardöörin puolustus kiistää \"kaikki syytökset\"",
-    "link": "https://www.france24.com/en/video/20261217-vincent-bollor%C3%A9-corruption-trial-french-billionaire-s-defence-denies-all-allegations",
-    "source": "France 24",
-    "pub": "2026-12-17 17:44"
   },
   {
     "headline": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
@@ -295,80 +351,52 @@
   },
   {
     "headline": "When banks, insurers and hospitals join forces: A blind spot in EU competition law",
-    "headline_fi": "When banks, insurers and hospitals join forces: A blind spot in EU competition law",
+    "headline_fi": "Kun pankit, vakuutusyhtiöt ja sairaalat yhdistävät voimansa: sokea piste EU:n kilpailulainsäädännössä",
     "link": "https://www.euronews.com/2026/12/17/when-banks-insurers-and-hospitals-join-forces-a-blind-spot-in-eu-competition-law",
     "source": "Euronews",
     "pub": "2026-12-17 17:36"
   },
   {
     "headline": "Burnham puts rejoining the EU on the table in 10-year plan for Britain",
-    "headline_fi": "Burnham puts rejoining the EU on the table in 10-year plan for Britain",
+    "headline_fi": "Burnham esittää Britannian 10-vuotissuunnitelmassa EU:hun liittymisen",
     "link": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain",
     "source": "Euronews",
     "pub": "2026-12-17 17:34"
   },
   {
     "headline": "Zelenskyy calls out Russia over stalled Black Sea food exports after talks with Modi",
-    "headline_fi": "Zelenskyy calls out Russia over stalled Black Sea food exports after talks with Modi",
+    "headline_fi": "Zelenskyy huutaa Venäjää Mustanmeren ruokaviennin pysähtymisestä Modin kanssa käytyjen neuvottelujen jälkeen",
     "link": "https://www.euronews.com/2026/12/17/zelenskyy-calls-out-russia-over-stalled-black-sea-food-exports-after-talks-with-modi",
     "source": "Euronews",
     "pub": "2026-12-17 17:34"
   },
   {
     "headline": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
-    "headline_fi": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
+    "headline_fi": "Lagarde puolustaa EKP:n koronnostoa, mutta varoittaa \"epävarmuuden pilvestä\"",
     "link": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
     "source": "Euronews",
     "pub": "2026-12-17 17:27"
   },
   {
     "headline": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-    "headline_fi": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
+    "headline_fi": "Mitä Trumpin TRIPP-kauppakäytävä tarkoittaa Venäjälle, Turkille ja Iranille",
     "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-17 17:24"
   },
   {
     "headline": "Peruvians target German energy giant in new climate lawsuit",
-    "headline_fi": "Peruvians target German energy giant in new climate lawsuit",
+    "headline_fi": "Perulaiset vastustavat saksalaista energiajättiä uudessa ilmastooikeudessa",
     "link": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-17 17:14"
   },
   {
-    "headline": "‘Sickening’: Trump vetoes release of more Epstein files",
-    "headline_fi": "‘Sickening’: Trump vetoes release of more Epstein files",
-    "link": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
-    "source": "France 24",
-    "pub": "2026-12-17 17:10"
-  },
-  {
     "headline": "ECB raises interest rates again amid Iran war energy inflation",
-    "headline_fi": "ECB raises interest rates again amid Iran war energy inflation",
+    "headline_fi": "EKP nostaa korkoja jälleen Iranin sodan energiainflaation vuoksi",
     "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-17 16:54"
-  },
-  {
-    "headline": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
-    "headline_fi": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
-    "link": "https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell",
-    "source": "France 24",
-    "pub": "2026-12-17 16:45"
-  },
-  {
-    "headline": "The art of the invisible by French pastry chef Pierre Hermé",
-    "headline_fi": "The art of the invisible by French pastry chef Pierre Hermé",
-    "link": "https://www.france24.com/en/tv-shows/entre-nous/20261217-the-art-of-the-invisible-by-french-pastry-chef-pierre-herm%C3%A9",
-    "source": "France 24",
-    "pub": "2026-12-17 16:36"
-  },
-  {
-    "headline": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-    "headline_fi": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-    "link": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-    "source": "France 24",
-    "pub": "2026-12-17 16:28"
   },
   {
     "headline": "India's energy security faces major test amid Middle East conflict",
@@ -490,34 +518,6 @@
     "pub": "2026-12-17 13:50"
   },
   {
-    "headline": "Debate: UN: Guterres says farewell, who comes next?",
-    "headline_fi": "Debate: UN: Guterres says farewell, who comes next?",
-    "link": "https://www.eurotopics.net/en/368917/un-guterres-says-farewell-who-comes-next?pk_campaign=rss-en&pk_kwd=2026-12-17",
-    "source": "Eurotopics",
-    "pub": "2026-12-17 13:17"
-  },
-  {
-    "headline": "Debate: Ukraine: are elections realistic?",
-    "headline_fi": "Debate: Ukraine: are elections realistic?",
-    "link": "https://www.eurotopics.net/en/368918/ukraine-are-elections-realistic?pk_campaign=rss-en&pk_kwd=2026-12-17",
-    "source": "Eurotopics",
-    "pub": "2026-12-17 13:17"
-  },
-  {
-    "headline": "Lawful or legitimate? | Echo - Russia",
-    "headline_fi": "Lawful or legitimate? | Echo - Russia",
-    "link": "https://www.eurotopics.net/en/368918/ukraine-are-elections-realistic?zitat=368883&pk_campaign=rss-en&pk_kwd=2026-12-17#zitat368883",
-    "source": "Eurotopics",
-    "pub": "2026-12-17 13:17"
-  },
-  {
-    "headline": "Debate: Dutch debate on sugar tax",
-    "headline_fi": "Debate: Dutch debate on sugar tax",
-    "link": "https://www.eurotopics.net/en/368921/dutch-debate-on-sugar-tax?pk_campaign=rss-en&pk_kwd=2026-12-17",
-    "source": "Eurotopics",
-    "pub": "2026-12-17 13:17"
-  },
-  {
     "headline": "EU prosecutors raid Vox’s Madrid HQ after seeking to lift immunity of party heavyweight",
     "headline_fi": "EU prosecutors raid Vox’s Madrid HQ after seeking to lift immunity of party heavyweight",
     "link": "https://www.politico.eu/article/eu-prosecutors-raid-vox-madrid-hq-after-seeking-lift-immunity-party-heavyweight/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -560,32 +560,11 @@
     "pub": "2026-12-17 13:00"
   },
   {
-    "headline": "EU will struggle to compete on cars, India’s Trade Minister says",
-    "headline_fi": "EU will struggle to compete on cars, India’s Trade Minister says",
-    "link": "https://www.euronews.com/2026/12/17/eu-will-struggle-to-compete-on-cars-indias-trade-minister-says",
-    "source": "Euronews",
-    "pub": "2026-12-17 13:00"
-  },
-  {
-    "headline": "Russian schools teach hundreds of girls 'traditional upbringing'",
-    "headline_fi": "Russian schools teach hundreds of girls 'traditional upbringing'",
-    "link": "https://www.euronews.com/2026/12/17/russian-schools-teach-hundreds-of-girls-traditional-upbringing",
-    "source": "Euronews",
-    "pub": "2026-12-17 12:33"
-  },
-  {
     "headline": "Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others",
     "headline_fi": "Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others",
     "link": "https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-17 10:19"
-  },
-  {
-    "headline": "India: Delhi wakes to first fog of winter as cold grips north India",
-    "headline_fi": "Intia: Delhi herää talven ensimmäiseen sumuun, kun kylmä tarttuu Pohjois-Intiaan",
-    "link": "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-17 09:59"
   },
   {
     "headline": "Ukraine wants to boost mobilization despite war fatigue",
@@ -1209,12 +1188,5 @@
     "link": "https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-19 18:03"
-  },
-  {
-    "headline": "How a green economy could help reverse climate change",
-    "headline_fi": "How a green economy could help reverse climate change",
-    "link": "https://www.dw.com/en/how-a-green-economy-could-help-reverse-climate-change/a-79874576?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-18 11:02"
   }
 ]
