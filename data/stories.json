@@ -1,5 +1,12 @@
 [
   {
+    "headline": "Trump calls Taiwan-made chips 'made in China'",
+    "headline_fi": "Trump calls Taiwan-made chips 'made in China'",
+    "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-19 02:08"
+  },
+  {
     "headline": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
     "headline_fi": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
     "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
@@ -7,9 +14,9 @@
     "pub": "2026-12-18 23:37"
   },
   {
-    "headline": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
-    "headline_fi": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
-    "link": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+    "headline": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+    "headline_fi": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+    "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 23:30"
   },
@@ -61,6 +68,13 @@
     "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 21:17"
+  },
+  {
+    "headline": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+    "headline_fi": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+    "link": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-18 19:42"
   },
   {
     "headline": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
@@ -327,13 +341,6 @@
     "link": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
     "source": "France 24",
     "pub": "2026-12-18 14:30"
-  },
-  {
-    "headline": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
-    "headline_fi": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
-    "link": "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid",
-    "source": "France 24",
-    "pub": "2026-12-18 14:28"
   },
   {
     "headline": "German states approve step toward possible ban of far-right AfD",
@@ -637,20 +644,6 @@
     "pub": "2026-12-18 10:31"
   },
   {
-    "headline": "Why UN's search for a new leader has proven to be so difficult",
-    "headline_fi": "Why UN's search for a new leader has proven to be so difficult",
-    "link": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-18 10:29"
-  },
-  {
-    "headline": "India news: West Bengal coal mine blast toll rises to 42",
-    "headline_fi": "India news: West Bengal coal mine blast toll rises to 42",
-    "link": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-18 10:20"
-  },
-  {
     "headline": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
     "headline_fi": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
     "link": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -670,13 +663,6 @@
     "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-18 05:05"
-  },
-  {
-    "headline": "2027: The year ahead in 45 minutes",
-    "headline_fi": "2027: The year ahead in 45 minutes",
-    "link": "https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-18 05:01"
   },
   {
     "headline": "How much power does Germany's first AfD state premier have?",
@@ -1293,12 +1279,5 @@
     "link": "https://www.dw.com/en/have-we-missed-our-chance-to-stop-climate-change/a-79986199?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-20 11:08"
-  },
-  {
-    "headline": "No mention of fossil fuels in latest COP31 draft deal",
-    "headline_fi": "No mention of fossil fuels in latest COP31 draft deal",
-    "link": "https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-19 18:03"
   }
 ]

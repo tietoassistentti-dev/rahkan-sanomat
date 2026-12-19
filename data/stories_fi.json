@@ -1,5 +1,12 @@
 [
   {
+    "headline": "Trump calls Taiwan-made chips 'made in China'",
+    "headline_fi": "Trump kutsuu Taiwanissa valmistettuja siruja \"valmistetuiksi Kiinassa\"",
+    "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-19 02:08"
+  },
+  {
     "headline": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
     "headline_fi": "Luigi Mangione tuomittiin 35 vuodeksi vankeuteen terveydenhuollon toimitusjohtajan murhasta",
     "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
@@ -7,9 +14,9 @@
     "pub": "2026-12-18 23:37"
   },
   {
-    "headline": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
-    "headline_fi": "Luigi Mangione sai 35 vuoden vankeusrangaistuksen terveydenhuollon toimitusjohtajan murhasta",
-    "link": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+    "headline": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+    "headline_fi": "Luigi Mangione tuomittiin 35 vuodeksi terveydenhuollon toimitusjohtajan murhasta",
+    "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 23:30"
   },
@@ -61,6 +68,13 @@
     "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 21:17"
+  },
+  {
+    "headline": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+    "headline_fi": "EU:ta ei voida \"pitää pimeässä\" tekoälyriskeistä, varoittaa uusi talousvalvojan pomo",
+    "link": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-18 19:42"
   },
   {
     "headline": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
@@ -329,13 +343,6 @@
     "pub": "2026-12-18 14:30"
   },
   {
-    "headline": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
-    "headline_fi": "Kulttuurikävely Pariisissa räppäri Oli ja mentalisti Charlie Haidin kanssa",
-    "link": "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid",
-    "source": "France 24",
-    "pub": "2026-12-18 14:28"
-  },
-  {
     "headline": "German states approve step toward possible ban of far-right AfD",
     "headline_fi": "Saksan osavaltiot hyväksyvät askeleen kohti mahdollista äärioikeistolaisen AfD:n kieltämistä",
     "link": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -414,119 +421,119 @@
   },
   {
     "headline": "Ermine-clad peers under attack | Corriere della Sera - Italy",
-    "headline_fi": "Ermine-clad peers under attack | Corriere della Sera - Italy",
+    "headline_fi": "Hermiinipukuiset ikäisensä hyökkäyksen kohteena |Corriere della Sera - Italia",
     "link": "https://www.eurotopics.net/en/368986/burnham-presents-ten-year-plan-for-the-uk?zitat=368968&pk_campaign=rss-en&pk_kwd=2026-12-18#zitat368968",
     "source": "Eurotopics",
     "pub": "2026-12-18 13:26"
   },
   {
     "headline": "Debate: Epstein transparency: US Congress overrides Trump's veto",
-    "headline_fi": "Debate: Epstein transparency: US Congress overrides Trump's veto",
+    "headline_fi": "Keskustelu: Epsteinin läpinäkyvyys: Yhdysvaltain kongressi ohittaa Trumpin veto-oikeuden",
     "link": "https://www.eurotopics.net/en/368987/epstein-transparency-us-congress-overrides-trump-s-veto?pk_campaign=rss-en&pk_kwd=2026-12-18",
     "source": "Eurotopics",
     "pub": "2026-12-18 13:26"
   },
   {
     "headline": "Moving in the right direction at last | Carina Cockrell-Ferre - Russia",
-    "headline_fi": "Moving in the right direction at last | Carina Cockrell-Ferre - Russia",
+    "headline_fi": "Oikeaan suuntaan vihdoinkin |Carina Cockrell-Ferre - Venäjä",
     "link": "https://www.eurotopics.net/en/368987/epstein-transparency-us-congress-overrides-trump-s-veto?zitat=368954&pk_campaign=rss-en&pk_kwd=2026-12-18#zitat368954",
     "source": "Eurotopics",
     "pub": "2026-12-18 13:26"
   },
   {
     "headline": "Debate: France: row over RN's attendance at memorial service",
-    "headline_fi": "Debate: France: row over RN's attendance at memorial service",
+    "headline_fi": "Keskustelu: Ranska: riitaa RN:n osallistumisesta muistotilaisuuteen",
     "link": "https://www.eurotopics.net/en/368988/france-row-over-rn-s-attendance-at-memorial-service?pk_campaign=rss-en&pk_kwd=2026-12-18",
     "source": "Eurotopics",
     "pub": "2026-12-18 13:26"
   },
   {
     "headline": "Political cynicism instead of respect | Libération - France",
-    "headline_fi": "Political cynicism instead of respect | Libération - France",
+    "headline_fi": "Poliittista kyynisyyttä kunnioituksen sijaan |Liberation - Ranska",
     "link": "https://www.eurotopics.net/en/368988/france-row-over-rn-s-attendance-at-memorial-service?zitat=368975&pk_campaign=rss-en&pk_kwd=2026-12-18#zitat368975",
     "source": "Eurotopics",
     "pub": "2026-12-18 13:26"
   },
   {
     "headline": "Spotlight on the party's past | Le Point - France",
-    "headline_fi": "Spotlight on the party's past | Le Point - France",
+    "headline_fi": "Valokeilassa puolueen menneisyydessä |Le Point - Ranska",
     "link": "https://www.eurotopics.net/en/368988/france-row-over-rn-s-attendance-at-memorial-service?zitat=368981&pk_campaign=rss-en&pk_kwd=2026-12-18#zitat368981",
     "source": "Eurotopics",
     "pub": "2026-12-18 13:26"
   },
   {
     "headline": "Possible Russian link emerges in Hungary's raid on Ukrainian cash convoy",
-    "headline_fi": "Possible Russian link emerges in Hungary's raid on Ukrainian cash convoy",
+    "headline_fi": "Mahdollinen Venäjä-yhteys paljastuu Unkarin hyökkäyksessä Ukrainan käteissaattueeseen",
     "link": "https://www.euronews.com/2026/12/18/possible-russian-link-emerges-in-hungarys-raid-on-ukrainian-cash-convoy",
     "source": "Euronews",
     "pub": "2026-12-18 13:22"
   },
   {
     "headline": "EU member states step up Mediterranean maritime security with joint military operations",
-    "headline_fi": "EU member states step up Mediterranean maritime security with joint military operations",
+    "headline_fi": "EU:n jäsenvaltiot tehostavat Välimeren merenkulun turvallisuutta yhteisillä sotilasoperaatioilla",
     "link": "https://www.euronews.com/2026/12/18/eu-member-states-step-up-mediterranean-maritime-security-with-joint-military-operations",
     "source": "Euronews",
     "pub": "2026-12-18 13:22"
   },
   {
     "headline": "Storm Diane puts Portuguese west coast on red alert, waves up to 18m",
-    "headline_fi": "Storm Diane puts Portuguese west coast on red alert, waves up to 18m",
+    "headline_fi": "Myrsky Diane asettaa Portugalin länsirannikon punaiseen hälytystilaan, aallot ovat jopa 18 metriä korkeat",
     "link": "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m",
     "source": "Euronews",
     "pub": "2026-12-18 13:20"
   },
   {
     "headline": "German states approve commission to explore banning far-right AfD",
-    "headline_fi": "German states approve commission to explore banning far-right AfD",
+    "headline_fi": "Saksan osavaltiot hyväksyvät komission tutkimaan äärioikeistolaisen AfD:n kieltämistä",
     "link": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 13:19"
   },
   {
     "headline": "Disney and Marvel face further 'Avengers: Doomsday' backlash over monetisation of post-credits scene",
-    "headline_fi": "Disney and Marvel face further 'Avengers: Doomsday' backlash over monetisation of post-credits scene",
+    "headline_fi": "Disney ja Marvel kohtaavat lisää \"Avengers: Doomsday\" -vastavaikutusta luottojen jälkeisten kohtausten kaupallistamiseen",
     "link": "https://www.euronews.com/2026/12/18/disney-and-marvel-face-further-avengers-doomsday-backlash-over-monetisation-of-post-credit",
     "source": "Euronews",
     "pub": "2026-12-18 13:04"
   },
   {
     "headline": "Are Serbia and the EU turning a new page?",
-    "headline_fi": "Are Serbia and the EU turning a new page?",
+    "headline_fi": "Ovatko Serbia ja EU kääntämässä uuden sivun?",
     "link": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 13:03"
   },
   {
     "headline": "Latest news bulletin | December 18th, 2026 – Midday",
-    "headline_fi": "Latest news bulletin | December 18th, 2026 – Midday",
+    "headline_fi": "Uusin uutistiedote |18. joulukuuta 2026 – keskipäivä",
     "link": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-midday",
     "source": "Euronews",
     "pub": "2026-12-18 13:00"
   },
   {
     "headline": "'We could feel that change is coming in Serbia', EU Enlargement Commissioner says",
-    "headline_fi": "'We could feel that change is coming in Serbia', EU Enlargement Commissioner says",
+    "headline_fi": "\"Voimme tuntea, että Serbiassa on tulossa muutos\", EU:n laajentumiskomissaari sanoo",
     "link": "https://www.euronews.com/video/2026/12/18/we-could-feel-that-change-is-coming-in-serbia-eu-enlargement-commissioner-says",
     "source": "Euronews",
     "pub": "2026-12-18 12:55"
   },
   {
     "headline": "UK PM Burnham says half-size senate to replace House of Lords",
-    "headline_fi": "UK PM Burnham says half-size senate to replace House of Lords",
+    "headline_fi": "Ison-Britannian pääministeri Burnham sanoo, että senaatti korvaa House of Lordsin puolet",
     "link": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-18 12:53"
   },
   {
     "headline": "How France is helping Kazakhstan to kick its fossil fuel addiction for good",
-    "headline_fi": "How France is helping Kazakhstan to kick its fossil fuel addiction for good",
+    "headline_fi": "Kuinka Ranska auttaa Kazakstania lopettamaan fossiilisten polttoaineiden riippuvuuden lopullisesti",
     "link": "https://www.euronews.com/2026/12/18/how-france-is-helping-kazakhstan-to-kick-its-fossil-fuel-addiction-for-good",
     "source": "Euronews",
     "pub": "2026-12-18 12:52"
   },
   {
     "headline": "Ukraine aims to complete EU accession talks by 2028, ambassador says",
-    "headline_fi": "Ukraine aims to complete EU accession talks by 2028, ambassador says",
+    "headline_fi": "Ukrainan tavoitteena on saada EU-jäsenyysneuvottelut päätökseen vuoteen 2028 mennessä, suurlähettiläs sanoo",
     "link": "https://www.euronews.com/2026/12/18/ukraine-aims-to-complete-eu-accession-talks-by-2028-ambassador-says",
     "source": "Euronews",
     "pub": "2026-12-18 12:48"
@@ -637,20 +644,6 @@
     "pub": "2026-12-18 10:31"
   },
   {
-    "headline": "Why UN's search for a new leader has proven to be so difficult",
-    "headline_fi": "Why UN's search for a new leader has proven to be so difficult",
-    "link": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-18 10:29"
-  },
-  {
-    "headline": "India news: West Bengal coal mine blast toll rises to 42",
-    "headline_fi": "India news: West Bengal coal mine blast toll rises to 42",
-    "link": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-18 10:20"
-  },
-  {
     "headline": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
     "headline_fi": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
     "link": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -670,13 +663,6 @@
     "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-18 05:05"
-  },
-  {
-    "headline": "2027: The year ahead in 45 minutes",
-    "headline_fi": "2027: Tuleva vuosi 45 minuutissa",
-    "link": "https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-18 05:01"
   },
   {
     "headline": "How much power does Germany's first AfD state premier have?",
@@ -1293,12 +1279,5 @@
     "link": "https://www.dw.com/en/have-we-missed-our-chance-to-stop-climate-change/a-79986199?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-20 11:08"
-  },
-  {
-    "headline": "No mention of fossil fuels in latest COP31 draft deal",
-    "headline_fi": "No mention of fossil fuels in latest COP31 draft deal",
-    "link": "https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-19 18:03"
   }
 ]
