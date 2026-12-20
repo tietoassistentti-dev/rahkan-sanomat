@@ -1,10 +1,66 @@
 [
   {
+    "headline": "António Guterres is leaving the UN. Is the planet any better off than it was 10 years ago?",
+    "headline_fi": "António Guterres is leaving the UN. Is the planet any better off than it was 10 years ago?",
+    "link": "https://www.euronews.com/2026/12/20/antonio-guterres-is-leaving-the-un-is-the-planet-any-better-off-than-it-was-10-years-ago",
+    "source": "Euronews",
+    "pub": "2026-12-20 08:02"
+  },
+  {
+    "headline": "Latest news bulletin | December 20th, 2026 – Morning",
+    "headline_fi": "Latest news bulletin | December 20th, 2026 – Morning",
+    "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-20 08:00"
+  },
+  {
+    "headline": "In Kharkiv, Some People collective keeps culture alive despite war",
+    "headline_fi": "In Kharkiv, Some People collective keeps culture alive despite war",
+    "link": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+    "source": "France 24",
+    "pub": "2026-12-20 07:43"
+  },
+  {
+    "headline": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+    "headline_fi": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+    "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+    "source": "France 24",
+    "pub": "2026-12-20 07:19"
+  },
+  {
+    "headline": "Navarre startup designs 3D organ replicas so surgeons can practise operations",
+    "headline_fi": "Navarre startup designs 3D organ replicas so surgeons can practise operations",
+    "link": "https://www.euronews.com/2026/12/20/navarre-startup-designs-3d-organ-replicas-so-surgeons-can-practise-operations",
+    "source": "Euronews",
+    "pub": "2026-12-20 07:00"
+  },
+  {
+    "headline": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "headline_fi": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-20 05:30"
+  },
+  {
     "headline": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
     "headline_fi": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-20 02:26"
+  },
+  {
+    "headline": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+    "headline_fi": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+    "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
+    "source": "France 24",
+    "pub": "2026-12-20 00:59"
+  },
+  {
+    "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+    "headline_fi": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+    "link": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+    "source": "France 24",
+    "pub": "2026-12-20 00:56"
   },
   {
     "headline": "Chile suspends Anglo American copper mine after pollution spill",
@@ -273,13 +329,6 @@
     "pub": "2026-12-19 13:10"
   },
   {
-    "headline": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-    "headline_fi": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-    "link": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
-    "source": "France 24",
-    "pub": "2026-12-19 13:04"
-  },
-  {
     "headline": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
     "headline_fi": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
     "link": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
@@ -292,13 +341,6 @@
     "link": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-midday",
     "source": "Euronews",
     "pub": "2026-12-19 13:00"
-  },
-  {
-    "headline": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-    "headline_fi": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-    "link": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
-    "source": "France 24",
-    "pub": "2026-12-19 12:54"
   },
   {
     "headline": "Germany news: Berlin marks 10 years since Christmas market attack",
@@ -434,13 +476,6 @@
     "pub": "2026-12-19 05:57"
   },
   {
-    "headline": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-    "headline_fi": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-    "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-19 05:22"
-  },
-  {
     "headline": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
     "headline_fi": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
     "link": "https://www.euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r",
@@ -567,32 +602,11 @@
     "pub": "2026-12-18 15:48"
   },
   {
-    "headline": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-    "headline_fi": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-    "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-    "source": "Euronews",
-    "pub": "2026-12-18 15:29"
-  },
-  {
     "headline": "German states approve step toward possible ban of far-right AfD",
     "headline_fi": "German states approve step toward possible ban of far-right AfD",
     "link": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-18 14:25"
-  },
-  {
-    "headline": "Deathclean: Inside the company that cleans up after death",
-    "headline_fi": "Deathclean: Inside the company that cleans up after death",
-    "link": "https://www.euronews.com/2026/12/18/deathclean-inside-the-company-that-cleans-up-after-death",
-    "source": "Euronews",
-    "pub": "2026-12-18 14:09"
-  },
-  {
-    "headline": "Hacks in 'days instead of months': Cybersecurity researcher gives insight to his celebrity passports hack",
-    "headline_fi": "Hacks in 'days instead of months': Cybersecurity researcher gives insight to his celebrity passports hack",
-    "link": "https://www.euronews.com/video/2026/12/18/hacks-in-days-instead-of-months-cybersecurity-researcher-gives-insight-to-his-celebrity-pa",
-    "source": "Euronews",
-    "pub": "2026-12-18 13:57"
   },
   {
     "headline": "Debate: Russia vs Europe: is the confrontation escalating?",

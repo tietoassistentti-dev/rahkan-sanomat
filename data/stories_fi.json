@@ -1,10 +1,66 @@
 [
   {
+    "headline": "António Guterres is leaving the UN. Is the planet any better off than it was 10 years ago?",
+    "headline_fi": "António Guterres jättää YK:n.Onko planeetalla parempi tilanne kuin 10 vuotta sitten?",
+    "link": "https://www.euronews.com/2026/12/20/antonio-guterres-is-leaving-the-un-is-the-planet-any-better-off-than-it-was-10-years-ago",
+    "source": "Euronews",
+    "pub": "2026-12-20 08:02"
+  },
+  {
+    "headline": "Latest news bulletin | December 20th, 2026 – Morning",
+    "headline_fi": "Uusin uutistiedote |20. joulukuuta 2026 – Aamu",
+    "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-20 08:00"
+  },
+  {
+    "headline": "In Kharkiv, Some People collective keeps culture alive despite war",
+    "headline_fi": "Harkovassa Some People -kollektiivi pitää kulttuurin elossa sodasta huolimatta",
+    "link": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+    "source": "France 24",
+    "pub": "2026-12-20 07:43"
+  },
+  {
+    "headline": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+    "headline_fi": "USA epäilee Venäjän olevan Serbian tappavan tehdasräjähdyksen takana, NYT raportoi",
+    "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+    "source": "France 24",
+    "pub": "2026-12-20 07:19"
+  },
+  {
+    "headline": "Navarre startup designs 3D organ replicas so surgeons can practise operations",
+    "headline_fi": "Navarren startup suunnittelee 3D-elinten jäljennöksiä, jotta kirurgit voivat harjoitella leikkauksia",
+    "link": "https://www.euronews.com/2026/12/20/navarre-startup-designs-3d-organ-replicas-so-surgeons-can-practise-operations",
+    "source": "Euronews",
+    "pub": "2026-12-20 07:00"
+  },
+  {
+    "headline": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+    "headline_fi": "Israelin mielenosoitukset muuttuvat väkivaltaisiksi Netanjahun pyrkiessä syrjäyttämään Eisenkotin",
+    "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-20 05:30"
+  },
+  {
     "headline": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
     "headline_fi": "Melania Trump syyttää lainsäätäjää \"valheista\" Epsteinin asiakirjoista",
     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-20 02:26"
+  },
+  {
+    "headline": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+    "headline_fi": "Miksi jalkapalloilijat \"putoavat alas pysyäkseen edellä\"?Uusi tutkimus yrittää selvittää...",
+    "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
+    "source": "France 24",
+    "pub": "2026-12-20 00:59"
+  },
+  {
+    "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+    "headline_fi": "Raivo sodan edessä: Ukrainan sodanajan tekno-skenessä",
+    "link": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+    "source": "France 24",
+    "pub": "2026-12-20 00:56"
   },
   {
     "headline": "Chile suspends Anglo American copper mine after pollution spill",
@@ -273,13 +329,6 @@
     "pub": "2026-12-19 13:10"
   },
   {
-    "headline": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-    "headline_fi": "Sota Ukrainassa: Harhaanjohtavat työpaikat houkuttelevat kaakkois-aasialaisia ​​Venäjän etulinjoille",
-    "link": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
-    "source": "France 24",
-    "pub": "2026-12-19 13:04"
-  },
-  {
     "headline": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
     "headline_fi": "Trump uhkaa vetää Yhdysvaltain joukkoja Etelä-Koreasta kauppa- ja puolustuskulujen vuoksi",
     "link": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
@@ -292,13 +341,6 @@
     "link": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-midday",
     "source": "Euronews",
     "pub": "2026-12-19 13:00"
-  },
-  {
-    "headline": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-    "headline_fi": "YK:n turvallisuusneuvosto tukee UNIFILin vaiheittaista eroa Libanonista",
-    "link": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
-    "source": "France 24",
-    "pub": "2026-12-19 12:54"
   },
   {
     "headline": "Germany news: Berlin marks 10 years since Christmas market attack",
@@ -434,13 +476,6 @@
     "pub": "2026-12-19 05:57"
   },
   {
-    "headline": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-    "headline_fi": "NYC:n metromurha: Jacky Liangin perhe vaatii tiukempia nuorisolaeja",
-    "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-19 05:22"
-  },
-  {
     "headline": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
     "headline_fi": "Portugali julkisti kansallisen kotouttamissuunnitelman maahanmuuttajille, joilla on lääketieteelliset testit ja vapaaehtoinen paluu",
     "link": "https://www.euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r",
@@ -567,32 +602,11 @@
     "pub": "2026-12-18 15:48"
   },
   {
-    "headline": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-    "headline_fi": "Intian hiilikaivoksen räjähdyksen uhriluku on noussut 42:een, kun pelastustoimet keskeytyvät väliaikaisesti",
-    "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-    "source": "Euronews",
-    "pub": "2026-12-18 15:29"
-  },
-  {
     "headline": "German states approve step toward possible ban of far-right AfD",
     "headline_fi": "Saksan osavaltiot hyväksyvät askeleen kohti mahdollista äärioikeistolaisen AfD:n kieltämistä",
     "link": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-18 14:25"
-  },
-  {
-    "headline": "Deathclean: Inside the company that cleans up after death",
-    "headline_fi": "Deathclean: Yrityksen sisällä, joka siivoaa kuoleman jälkeen",
-    "link": "https://www.euronews.com/2026/12/18/deathclean-inside-the-company-that-cleans-up-after-death",
-    "source": "Euronews",
-    "pub": "2026-12-18 14:09"
-  },
-  {
-    "headline": "Hacks in 'days instead of months': Cybersecurity researcher gives insight to his celebrity passports hack",
-    "headline_fi": "Hakkerointi \"päivissä kuukausien sijaan\": Kyberturvallisuustutkija antaa käsityksen julkkispassien hakkerointiin",
-    "link": "https://www.euronews.com/video/2026/12/18/hacks-in-days-instead-of-months-cybersecurity-researcher-gives-insight-to-his-celebrity-pa",
-    "source": "Euronews",
-    "pub": "2026-12-18 13:57"
   },
   {
     "headline": "Debate: Russia vs Europe: is the confrontation escalating?",
@@ -806,28 +820,28 @@
   },
   {
     "headline": "International Criminal Court receives EU's Sakharov Prize",
-    "headline_fi": "International Criminal Court receives EU's Sakharov Prize",
+    "headline_fi": "Kansainvälinen rikostuomioistuin saa EU:n Saharov-palkinnon",
     "link": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 15:14"
   },
   {
     "headline": "EU sanctions bar Russia's flag and anthem at sports events",
-    "headline_fi": "EU sanctions bar Russia's flag and anthem at sports events",
+    "headline_fi": "EU:n pakotteet kieltävät Venäjän lipun ja hymnin urheilutapahtumissa",
     "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 12:52"
   },
   {
     "headline": "Is green flying a myth or a real possibility",
-    "headline_fi": "Is green flying a myth or a real possibility",
+    "headline_fi": "Onko vihreä lentäminen myytti vai todellinen mahdollisuus",
     "link": "https://www.dw.com/en/is-green-flying-a-myth-or-a-real-possibility/a-79876959?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 12:51"
   },
   {
     "headline": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
-    "headline_fi": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
+    "headline_fi": "Saksi-Anhaltin AfD:n hallitus aikoo vapauttaa yleisradioyhtiön rahoituksen",
     "link": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 11:34"
@@ -841,14 +855,14 @@
   },
   {
     "headline": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
-    "headline_fi": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
+    "headline_fi": "Saksi-Anhalt: AfD:n pääministeri perustaa \"maahanmuuttotoimiston\"",
     "link": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 11:11"
   },
   {
     "headline": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
-    "headline_fi": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
+    "headline_fi": "Manuela Schwesig: Voiko hän rakentaa uudelleen Saksan kolhitun SPD:n?",
     "link": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-14 19:35"
@@ -862,42 +876,42 @@
   },
   {
     "headline": "Serbian prosecutors probe deadly blast at explosives factory",
-    "headline_fi": "Serbian prosecutors probe deadly blast at explosives factory",
+    "headline_fi": "Serbian syyttäjät tutkivat tappavaa räjähdystä räjähdetehtaalla",
     "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 21:29"
   },
   {
     "headline": "Germany news: Anti-AfD protests take place nationwide",
-    "headline_fi": "Germany news: Anti-AfD protests take place nationwide",
+    "headline_fi": "Saksan uutiset: AfD:n vastaisia ​​mielenosoituksia järjestetään valtakunnallisesti",
     "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 10:27"
   },
   {
     "headline": "Friedrich Merz has low expectations for Trump's G20 summit in Miami",
-    "headline_fi": "Friedrich Merz has low expectations for Trump's G20 summit in Miami",
+    "headline_fi": "Friedrich Merzillä on alhaiset odotukset Trumpin G20-huippukokouksesta Miamissa",
     "link": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 09:25"
   },
   {
     "headline": "Eastern Europe can teach Germany to adapt in times of crisis",
-    "headline_fi": "Eastern Europe can teach Germany to adapt in times of crisis",
+    "headline_fi": "Itä-Eurooppa voi opettaa Saksan sopeutumaan kriisiaikoina",
     "link": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 09:24"
   },
   {
     "headline": "HAYI terror group, active in Europe, believed to be linked to Iran",
-    "headline_fi": "HAYI terror group, active in Europe, believed to be linked to Iran",
+    "headline_fi": "Euroopassa toimiva HAYI-terroriryhmä, jonka uskotaan olevan yhteydessä Iraniin",
     "link": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 09:24"
   },
   {
     "headline": "Ukrainian steel town in dire straits as Russia's war grinds on",
-    "headline_fi": "Ukrainian steel town in dire straits as Russia's war grinds on",
+    "headline_fi": "Ukrainan teräskaupunki ahdingossa Venäjän sodan jatkuessa",
     "link": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 08:48"
