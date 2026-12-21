@@ -21,6 +21,13 @@
     "pub": "2026-12-20 22:55"
   },
   {
+    "headline": "Investigation reveals French students sent to help Israeli army",
+    "headline_fi": "Tutkinta paljastaa ranskalaisia ​​opiskelijoita auttamaan Israelin armeijaa",
+    "link": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+    "source": "France 24",
+    "pub": "2026-12-20 22:53"
+  },
+  {
     "headline": "France: Two teenagers charged over alleged plot to attack LFI HQ",
     "headline_fi": "Ranska: Kahta teini-ikäistä syytetään väitetystä suunnitelmasta hyökätä LFI:n pääkonttoriin",
     "link": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq",
@@ -315,13 +322,6 @@
     "pub": "2026-12-20 12:02"
   },
   {
-    "headline": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-    "headline_fi": "Ecuador etsii kadonneita El Niñon turboahdettuina rankkasateiden jälkeen",
-    "link": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
-    "source": "France 24",
-    "pub": "2026-12-20 11:54"
-  },
-  {
     "headline": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
     "headline_fi": "Ukraina käynnisti uuden hyökkäyksen Krimin sillalle Kiovan raportoitujen Venäjän iskujen jatkumisesta",
     "link": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
@@ -481,13 +481,6 @@
     "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-19 18:48"
-  },
-  {
-    "headline": "US retailers pull sex-talking AI toys before Christmas",
-    "headline_fi": "Yhdysvalloissa vähittäiskauppiaat ostavat seksiä puhuvia tekoälyleluja ennen joulua",
-    "link": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-19 18:43"
   },
   {
     "headline": "The EU as we know it gone by 2040? A 'plausible' scenario, says Parliament report",
@@ -953,42 +946,42 @@
   },
   {
     "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-    "headline_fi": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+    "headline_fi": "EU:n viivästynyt budjetin välienselvittely asettaa Ukrainan tuen epävarmuuteen",
     "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 18:56"
   },
   {
     "headline": "New AfD state premier shakes Berlin's political establishment",
-    "headline_fi": "New AfD state premier shakes Berlin's political establishment",
+    "headline_fi": "Uusi AfD:n pääministeri ravistelee Berliinin poliittista hallintoa",
     "link": "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 17:56"
   },
   {
     "headline": "Can humans have babies on Mars? Why science isn't ready yet",
-    "headline_fi": "Can humans have babies on Mars? Why science isn't ready yet",
+    "headline_fi": "Voivatko ihmiset saada vauvoja Marsissa?Miksi tiede ei ole vielä valmis",
     "link": "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 08:57"
   },
   {
     "headline": "Guggenheim Abu Dhabi opens after two decades in the making",
-    "headline_fi": "Guggenheim Abu Dhabi opens after two decades in the making",
+    "headline_fi": "Guggenheim Abu Dhabi avautuu kahden vuosikymmenen jälkeen",
     "link": "https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-10 15:41"
   },
   {
     "headline": "Women's football: Study finds 1 in 5 players unpaid for country",
-    "headline_fi": "Women's football: Study finds 1 in 5 players unpaid for country",
+    "headline_fi": "Naisten jalkapallo: Tutkimuksessa havaitaan, että joka viides pelaaja on palkaton maasta",
     "link": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-10 14:23"
   },
   {
     "headline": "How China's WTO membership changed global trade forever",
-    "headline_fi": "How China's WTO membership changed global trade forever",
+    "headline_fi": "Kuinka Kiinan WTO-jäsenyys muutti maailmanlaajuista kauppaa ikuisesti",
     "link": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-10 12:25"
@@ -1002,28 +995,28 @@
   },
   {
     "headline": "AfD in Saxony-Anhalt: How far-right is the new government?",
-    "headline_fi": "AfD in Saxony-Anhalt: How far-right is the new government?",
+    "headline_fi": "AfD Saksi-Anhaltissa: Kuinka äärioikeistolainen uusi hallitus on?",
     "link": "https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-09 18:42"
   },
   {
     "headline": "G20 summit: Can it overcome growing geopolitical divisions?",
-    "headline_fi": "G20 summit: Can it overcome growing geopolitical divisions?",
+    "headline_fi": "G20-huippukokous: Voiko se voittaa kasvavat geopoliittiset jakautumat?",
     "link": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-09 13:26"
   },
   {
     "headline": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
-    "headline_fi": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
+    "headline_fi": "Äärioikeistolainen AfD uhkaa leikata \"modernin ajattelun\" kulttuurin rahoitusta",
     "link": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-09 11:22"
   },
   {
     "headline": "Why music is good for the brain",
-    "headline_fi": "Why music is good for the brain",
+    "headline_fi": "Miksi musiikki on hyväksi aivoille",
     "link": "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-07 17:49"
@@ -1065,56 +1058,56 @@
   },
   {
     "headline": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-    "headline_fi": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+    "headline_fi": "Bitcoin, kryptoosakkeet romahtivat tekoälyjättiläisten salausvaroituksen jälkeen",
     "link": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-03 15:45"
   },
   {
     "headline": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
-    "headline_fi": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
+    "headline_fi": "Israelilainen historioitsija ja Netanjahu-kriitikko Moshe Zimmermann kuoli 82-vuotiaana",
     "link": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-03 15:15"
   },
   {
     "headline": "Gündogan, Götze and Özil lead push for player voice at FIFA",
-    "headline_fi": "Gündogan, Götze and Özil lead push for player voice at FIFA",
+    "headline_fi": "Gündogan, Götze ja Özil johtavat pelaajien ääneen hakemiseen FIFA:ssa",
     "link": "https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-03 13:54"
   },
   {
     "headline": "Stressed? Depressed? Watching a puppy live stream could help",
-    "headline_fi": "Stressed? Depressed? Watching a puppy live stream could help",
+    "headline_fi": "Stressaantunut?Masentunut?Pentujen livelähetyksen katsominen voi auttaa",
     "link": "https://www.dw.com/en/stressed-depressed-watching-a-puppy-live-stream-could-help/a-80120376?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-03 12:52"
   },
   {
     "headline": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-    "headline_fi": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
+    "headline_fi": "Voiko SpaceX-Teslan fuusio auttaa Elon Muskia saavuttamaan mahdoton?",
     "link": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-03 12:49"
   },
   {
     "headline": "Women's Bundesliga struggles ahead of World Cup",
-    "headline_fi": "Women's Bundesliga struggles ahead of World Cup",
+    "headline_fi": "Naisten Bundesliiga kamppailee ennen MM-kisoja",
     "link": "https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-03 10:08"
   },
   {
     "headline": "Russia threatens Munich Olympic bid over hockey ban",
-    "headline_fi": "Russia threatens Munich Olympic bid over hockey ban",
+    "headline_fi": "Venäjä uhkaa Münchenin olympiakilpailua jääkiekkokiellosta",
     "link": "https://www.dw.com/en/russia-threatens-munich-olympic-bid-over-hockey-ban/a-80119550?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-02 17:31"
   },
   {
     "headline": "What is looksmaxxing? Risks, bonesmashing and warning signs",
-    "headline_fi": "What is looksmaxxing? Risks, bonesmashing and warning signs",
+    "headline_fi": "Mikä on lookmaxxing?Riskit, luunmurskaus ja varoitusmerkit",
     "link": "https://www.dw.com/en/what-is-looksmaxxing-risks-bonesmashing-and-warning-signs/a-80059034?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-02 14:59"
@@ -1128,7 +1121,7 @@
   },
   {
     "headline": "Warren Buffett: Oracle of Omaha dies",
-    "headline_fi": "Warren Buffett: Oracle of Omaha dies",
+    "headline_fi": "Warren Buffett: Oracle of Omaha kuolee",
     "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-02 02:26"
