@@ -1,5 +1,96 @@
 [
   {
+    "headline": "US lawmakers pass bill tightening AI chip exports to China",
+    "headline_fi": "US lawmakers pass bill tightening AI chip exports to China",
+    "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+    "source": "France 24",
+    "pub": "2026-12-22 02:22"
+  },
+  {
+    "headline": "US: House approves restrictions on chip exports",
+    "headline_fi": "US: House approves restrictions on chip exports",
+    "link": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-22 01:49"
+  },
+  {
+    "headline": "Security Council picks top official Pollard as interim UN chief",
+    "headline_fi": "Security Council picks top official Pollard as interim UN chief",
+    "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+    "source": "France 24",
+    "pub": "2026-12-22 00:46"
+  },
+  {
+    "headline": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+    "headline_fi": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+    "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+    "source": "Euronews",
+    "pub": "2026-12-22 00:07"
+  },
+  {
+    "headline": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+    "headline_fi": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+    "link": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+    "source": "France 24",
+    "pub": "2026-12-21 23:46"
+  },
+  {
+    "headline": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+    "headline_fi": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+    "link": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-21 23:39"
+  },
+  {
+    "headline": "South Africa border plans take shape",
+    "headline_fi": "South Africa border plans take shape",
+    "link": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+    "source": "France 24",
+    "pub": "2026-12-21 23:20"
+  },
+  {
+    "headline": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+    "headline_fi": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+    "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "source": "France 24",
+    "pub": "2026-12-21 23:18"
+  },
+  {
+    "headline": "Security Council picks top official Catherine Pollard as interim UN chief",
+    "headline_fi": "Security Council picks top official Catherine Pollard as interim UN chief",
+    "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "source": "France 24",
+    "pub": "2026-12-21 23:08"
+  },
+  {
+    "headline": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+    "headline_fi": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+    "link": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "pub": "2026-12-21 23:00"
+  },
+  {
+    "headline": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+    "headline_fi": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+    "link": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+    "source": "Euronews",
+    "pub": "2026-12-21 22:55"
+  },
+  {
+    "headline": "UN food agency scales up efforts to prevent famine in South Sudan",
+    "headline_fi": "UN food agency scales up efforts to prevent famine in South Sudan",
+    "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-21 22:46"
+  },
+  {
+    "headline": "Germany: Resistance is mounting against the far-right AfD's measures",
+    "headline_fi": "Germany: Resistance is mounting against the far-right AfD's measures",
+    "link": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-21 22:00"
+  },
+  {
     "headline": "Iraq car attack kills Kata'ib Hezbollah commander: report",
     "headline_fi": "Iraq car attack kills Kata'ib Hezbollah commander: report",
     "link": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
@@ -70,11 +161,25 @@
     "pub": "2026-12-21 18:46"
   },
   {
+    "headline": "Benin footballers duck for cover as bees swarm pitch",
+    "headline_fi": "Benin footballers duck for cover as bees swarm pitch",
+    "link": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
+    "source": "France 24",
+    "pub": "2026-12-21 18:25"
+  },
+  {
     "headline": "Czech government fires cyber chief following interior ministry hack",
     "headline_fi": "Czech government fires cyber chief following interior ministry hack",
     "link": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "source": "Politico Europe",
     "pub": "2026-12-21 18:24"
+  },
+  {
+    "headline": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+    "headline_fi": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+    "link": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+    "source": "France 24",
+    "pub": "2026-12-21 18:13"
   },
   {
     "headline": "US Farm Bill lets American producers use Italian DOP names as generic brands",
@@ -259,13 +364,6 @@
     "pub": "2026-12-21 13:59"
   },
   {
-    "headline": "Germany: Resistance is mounting against the far-right AfD's measures",
-    "headline_fi": "Germany: Resistance is mounting against the far-right AfD's measures",
-    "link": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-21 13:51"
-  },
-  {
     "headline": "This will only strengthen the party | Deutschlandfunk - Germany",
     "headline_fi": "This will only strengthen the party | Deutschlandfunk - Germany",
     "link": "https://www.eurotopics.net/en/369049/bundesrat-votes-to-examine-afd-ban-proposal?zitat=369013&pk_campaign=rss-en&pk_kwd=2026-12-21#zitat369013",
@@ -343,25 +441,11 @@
     "pub": "2026-12-21 13:20"
   },
   {
-    "headline": "France's Barrot first FM to enter Gaza since war",
-    "headline_fi": "France's Barrot first FM to enter Gaza since war",
-    "link": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
-    "source": "France 24",
-    "pub": "2026-12-21 13:18"
-  },
-  {
     "headline": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
     "headline_fi": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
     "link": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
     "source": "Euronews",
     "pub": "2026-12-21 13:11"
-  },
-  {
-    "headline": "OpenAI halts experiment after AI agents go rogue, host group wedding",
-    "headline_fi": "OpenAI halts experiment after AI agents go rogue, host group wedding",
-    "link": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
-    "source": "France 24",
-    "pub": "2026-12-21 13:07"
   },
   {
     "headline": "More EU countries in talks to join UK defense procurement scheme",
@@ -420,53 +504,11 @@
     "pub": "2026-12-21 12:05"
   },
   {
-    "headline": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
-    "headline_fi": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
-    "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-    "source": "France 24",
-    "pub": "2026-12-21 11:50"
-  },
-  {
-    "headline": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-    "headline_fi": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-    "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-    "source": "France 24",
-    "pub": "2026-12-21 11:50"
-  },
-  {
-    "headline": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-    "headline_fi": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-    "link": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
-    "source": "France 24",
-    "pub": "2026-12-21 11:45"
-  },
-  {
-    "headline": "Ukraine strikes Crimea bridge again",
-    "headline_fi": "Ukraine strikes Crimea bridge again",
-    "link": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-    "source": "France 24",
-    "pub": "2026-12-21 11:26"
-  },
-  {
     "headline": "Lance Henriksen, celebrated actor known for 'Aliens', 'The Terminator' and cult show Millennium, dies aged 86",
     "headline_fi": "Lance Henriksen, celebrated actor known for 'Aliens', 'The Terminator' and cult show Millennium, dies aged 86",
     "link": "https://www.euronews.com/2026/12/21/lance-henriksen-celebrated-actor-known-for-aliens-the-terminator-and-cult-show-millennium-",
     "source": "Euronews",
     "pub": "2026-12-21 11:25"
-  },
-  {
-    "headline": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
-    "headline_fi": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
-    "link": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
-    "source": "France 24",
-    "pub": "2026-12-21 11:25"
-  },
-  {
-    "headline": "French school pupils volunteering on Israeli military bases, investigation finds",
-    "headline_fi": "French school pupils volunteering on Israeli military bases, investigation finds",
-    "link": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
-    "source": "France 24",
-    "pub": "2026-12-21 11:23"
   },
   {
     "headline": "Families demand answers week after deadly coal mine blast in east India killed 42",
@@ -504,13 +546,6 @@
     "pub": "2026-12-21 10:35"
   },
   {
-    "headline": "Belgian tax authority hit by cyberattack affecting 600,000 people",
-    "headline_fi": "Belgian tax authority hit by cyberattack affecting 600,000 people",
-    "link": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
-    "source": "Euronews",
-    "pub": "2026-12-21 10:25"
-  },
-  {
     "headline": "India news: Opposition demands debate on SIR in Parliament",
     "headline_fi": "India news: Opposition demands debate on SIR in Parliament",
     "link": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
@@ -525,20 +560,6 @@
     "pub": "2026-12-21 07:40"
   },
   {
-    "headline": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
-    "headline_fi": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
-    "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-21 06:30"
-  },
-  {
-    "headline": "Serbia to seek international help over arms factory blast",
-    "headline_fi": "Serbia to seek international help over arms factory blast",
-    "link": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-20 23:28"
-  },
-  {
     "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
     "headline_fi": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
     "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
@@ -551,13 +572,6 @@
     "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-20 21:04"
-  },
-  {
-    "headline": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-    "headline_fi": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-    "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-20 17:40"
   },
   {
     "headline": "Austrian aid group supports Romania's poorest children",
@@ -840,25 +854,11 @@
     "pub": "2026-12-12 16:56"
   },
   {
-    "headline": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-    "headline_fi": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-    "link": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-12 10:17"
-  },
-  {
     "headline": "FIFA Women's World Cup draw: USA face Sweden rematch",
     "headline_fi": "FIFA Women's World Cup draw: USA face Sweden rematch",
     "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-11 20:36"
-  },
-  {
-    "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-    "headline_fi": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-    "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-11 18:56"
   },
   {
     "headline": "New AfD state premier shakes Berlin's political establishment",
@@ -1153,12 +1153,5 @@
     "link": "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-23 08:33"
-  },
-  {
-    "headline": "COP31 climate talks end without consensus on how to fund vulnerable countries or move the world away from coal, oil and gas use",
-    "headline_fi": "COP31 climate talks end without consensus on how to fund vulnerable countries or move the world away from coal, oil and gas use",
-    "link": "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-22 15:18"
   }
 ]
