@@ -1,5 +1,271 @@
 [
   {
+    "headline": "Lebanon: Hezbollah supporters block roads, light fires",
+    "headline_fi": "Libanon: Hizbollahin kannattajat tukkivat teitä, sytyttävät tulipaloja",
+    "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 12:02"
+  },
+  {
+    "headline": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
+    "headline_fi": "Iran yrittää pitää Hormuzin hallussaan \"hyvin pitkään\", entinen Yhdysvaltain diplomaatti kertoo Euronewsille",
+    "link": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
+    "source": "Euronews",
+    "pub": "2026-12-23 11:56"
+  },
+  {
+    "headline": "Trump and Eisenkot meet at Mar-a-Lago",
+    "headline_fi": "Trump ja Eisenkot tapaavat Mar-a-Lagossa",
+    "link": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+    "source": "France 24",
+    "pub": "2026-12-23 11:42"
+  },
+  {
+    "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+    "headline_fi": "Ukraina: Venäläisten ohjusten aallot laukaisivat tunteja ennen tulitaukoa",
+    "link": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+    "source": "France 24",
+    "pub": "2026-12-23 11:39"
+  },
+  {
+    "headline": "Spain's El Gordo lottery awards €2.9 billion",
+    "headline_fi": "Espanjan El Gordo -arpajaiset palkitsevat 2,9 miljardia euroa",
+    "link": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
+    "source": "France 24",
+    "pub": "2026-12-23 11:38"
+  },
+  {
+    "headline": "Clint Eastwood: From Hollywood to politics",
+    "headline_fi": "Clint Eastwood: Hollywoodista politiikkaan",
+    "link": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+    "source": "France 24",
+    "pub": "2026-12-23 11:36"
+  },
+  {
+    "headline": "Russia strikes Ukraine ahead of truce",
+    "headline_fi": "Venäjä iskee Ukrainaan ennen aselepoa",
+    "link": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+    "source": "France 24",
+    "pub": "2026-12-23 11:22"
+  },
+  {
+    "headline": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
+    "headline_fi": "Neljän Israelin tykistön Syyriassa surmaaman YK:n rauhanturvaajan ruumiit saapuvat Nepaliin",
+    "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
+    "source": "Euronews",
+    "pub": "2026-12-23 11:17"
+  },
+  {
+    "headline": "EU must prevent 'Trojan horses' from harming the bloc, enlargement chief tells Euronews",
+    "headline_fi": "EU:n on estettävä \"Troijan hevosten\" vahingoittaminen blokille, laajentumispäällikkö sanoo Euronewsille",
+    "link": "https://www.euronews.com/2026/12/23/eu-must-prevent-trojan-horses-from-harming-the-bloc-enlargement-chief-tells-euronews",
+    "source": "Euronews",
+    "pub": "2026-12-23 11:15"
+  },
+  {
+    "headline": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
+    "headline_fi": "Jotkut thaimaalaisista liittyivät Venäjän armeijaan \"vapaaehtoisesti\", toiset petettiin, sanoo ulkoministeri",
+    "link": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
+    "source": "Euronews",
+    "pub": "2026-12-23 11:11"
+  },
+  {
+    "headline": "Christmas 2026: Where inflation is hitting Europe's festive budgets hardest",
+    "headline_fi": "Joulu 2026: Missä inflaatio iskee eniten Euroopan juhlabudjetteihin",
+    "link": "https://www.euronews.com/2026/12/23/christmas-2026-where-inflation-is-hitting-europes-festive-budgets-hardest",
+    "source": "Euronews",
+    "pub": "2026-12-23 10:45"
+  },
+  {
+    "headline": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
+    "headline_fi": "Saksa: AfD palkkaa entisen rikollisen osavaltion oikeusministeriöön – raportoi",
+    "link": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 10:45"
+  },
+  {
+    "headline": "India-Bangladesh ties turn icy as  ​Sheikh Hasina plans return",
+    "headline_fi": "Intian ja Bangladeshin suhteet jäätyvät, kun Sheikh Hasina suunnittelee paluuta",
+    "link": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 10:25"
+  },
+  {
+    "headline": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+    "headline_fi": "Pohjois-Korea uhkaa hyökätä Japaniin \"holtittoman\" armeijan lisäämisen vuoksi, KCNA sanoo",
+    "link": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+    "source": "Euronews",
+    "pub": "2026-12-23 10:12"
+  },
+  {
+    "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+    "headline_fi": "Hizbollahin kannattajat tukkivat teitä kiihtyneissä hallituksen vastaisissa mielenosoituksissa Beirutissa",
+    "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+    "source": "France 24",
+    "pub": "2026-12-23 10:10"
+  },
+  {
+    "headline": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
+    "headline_fi": "Menneisyyden valvonta: Röntgenkuvat paljastavat muinaisen Egyptin papyrustodistuksen muuttuneen todistajanlausunnon",
+    "link": "https://www.euronews.com/2026/12/23/policing-the-past-x-rays-reveal-altered-witness-statement-from-ancient-egyptian-papyrus-te",
+    "source": "Euronews",
+    "pub": "2026-12-23 10:07"
+  },
+  {
+    "headline": "Reusable rockets: The key to a more sustainable space industry? | Euronews Tech Talks",
+    "headline_fi": "Uudelleenkäytettävät raketit: avain kestävämpään avaruusteollisuuteen?|Euronews Tech Talks",
+    "link": "https://www.euronews.com/2026/12/23/reusable-rockets-the-key-to-a-more-sustainable-space-industry-euronews-tech-talks",
+    "source": "Euronews",
+    "pub": "2026-12-23 10:00"
+  },
+  {
+    "headline": "Working across borders: What is labour mobility worth to Europe’s economy?",
+    "headline_fi": "Työskentely yli rajojen: mitä hyötyä työvoiman liikkuvuudesta on Euroopan taloudelle?",
+    "link": "https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy",
+    "source": "Euronews",
+    "pub": "2026-12-23 10:00"
+  },
+  {
+    "headline": "Hollywood monument Clint Eastwood has died",
+    "headline_fi": "Hollywood-monumentti Clint Eastwood on kuollut",
+    "link": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 09:57"
+  },
+  {
+    "headline": "Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson",
+    "headline_fi": "Kuvamateriaalilla näkyy ukrainalaisen droonin isku sillalle Venäjän miehittämässä Khersonissa",
+    "link": "https://www.euronews.com/video/2026/12/23/footage-shows-ukrainian-drone-strike-on-bridge-in-russian-occupied-kherson",
+    "source": "Euronews",
+    "pub": "2026-12-23 09:50"
+  },
+  {
+    "headline": "Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger lead tributes for Clint Eastwood",
+    "headline_fi": "Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger lead tributes for Clint Eastwood",
+    "link": "https://www.euronews.com/2026/12/23/steven-spielberg-morgan-freeman-and-arnold-schwarzenegger-lead-tributes-for-clint-eastwood",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:56"
+  },
+  {
+    "headline": "A magical 'Super-Supermoon' rises tonight: Where and when to see the biggest full moon in 9 years in Europe",
+    "headline_fi": "A magical 'Super-Supermoon' rises tonight: Where and when to see the biggest full moon in 9 years in Europe",
+    "link": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:40"
+  },
+  {
+    "headline": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce",
+    "headline_fi": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce",
+    "link": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:38"
+  },
+  {
+    "headline": "Kenya: Ebola outbreak over, says Health Ministry",
+    "headline_fi": "Kenya: Ebola outbreak over, says Health Ministry",
+    "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 08:32"
+  },
+  {
+    "headline": "Drones launched on Russia's orders caused Serbia explosives factory blast, report says",
+    "headline_fi": "Drones launched on Russia's orders caused Serbia explosives factory blast, report says",
+    "link": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:22"
+  },
+  {
+    "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+    "headline_fi": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+    "link": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+    "source": "France 24",
+    "pub": "2026-12-23 08:21"
+  },
+  {
+    "headline": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+    "headline_fi": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+    "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 08:21"
+  },
+  {
+    "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+    "headline_fi": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+    "link": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+    "source": "France 24",
+    "pub": "2026-12-23 08:18"
+  },
+  {
+    "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+    "headline_fi": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+    "link": "https://www.france24.com/en/video/20261223-sports",
+    "source": "France 24",
+    "pub": "2026-12-23 08:17"
+  },
+  {
+    "headline": "Where in the world are people ageing the healthiest?",
+    "headline_fi": "Where in the world are people ageing the healthiest?",
+    "link": "https://www.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:15"
+  },
+  {
+    "headline": "You don’t need a rooftop to go solar: Four ways to generate your own electricity in 2027",
+    "headline_fi": "You don’t need a rooftop to go solar: Four ways to generate your own electricity in 2027",
+    "link": "https://www.euronews.com/2026/12/23/you-dont-need-a-rooftop-to-go-solar-four-ways-to-generate-your-own-electricity-in-2027",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:02"
+  },
+  {
+    "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+    "headline_fi": "Voisiko Venäjän ja Ukrainan joulutauko johtaa pidempään tulitaukoon?",
+    "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 08:02"
+  },
+  {
+    "headline": "Latest news bulletin | December 23rd, 2026 – Morning",
+    "headline_fi": "Latest news bulletin | December 23rd, 2026 – Morning",
+    "link": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-23 08:00"
+  },
+  {
+    "headline": "Europe’s economic outlook for 2027: Which industries will thrive and will consumers feel better off?",
+    "headline_fi": "Europe’s economic outlook for 2027: Which industries will thrive and will consumers feel better off?",
+    "link": "https://www.euronews.com/2026/12/23/europes-economic-outlook-for-2027-which-industries-will-thrive-and-will-consumers-feel-bet",
+    "source": "Euronews",
+    "pub": "2026-12-23 07:47"
+  },
+  {
+    "headline": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+    "headline_fi": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+    "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+    "source": "Euronews",
+    "pub": "2026-12-23 06:27"
+  },
+  {
+    "headline": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+    "headline_fi": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+    "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 06:04"
+  },
+  {
+    "headline": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+    "headline_fi": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+    "link": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
+    "source": "Euronews",
+    "pub": "2026-12-23 05:41"
+  },
+  {
+    "headline": "Clint Eastwood, a compassionate conservative who ditched Trump",
+    "headline_fi": "Clint Eastwood, a compassionate conservative who ditched Trump",
+    "link": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+    "source": "France 24",
+    "pub": "2026-12-23 04:41"
+  },
+  {
     "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
     "headline_fi": "Yhdysvaltain joukot järjestävät sotaharjoituksia Kuuban lähellä, kun paine Havannassa kasvaa",
     "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
@@ -21,22 +287,22 @@
     "pub": "2026-12-23 03:54"
   },
   {
-    "headline": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-    "headline_fi": "Suorana lähetyksenä: Venäjän ballistiset ohjukset iskevät Kiovaan ja Zaporizhzhiaan ennen lomataukoa",
+    "headline": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
+    "headline_fi": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
     "link": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
     "source": "France 24",
     "pub": "2026-12-23 02:52"
   },
   {
-    "headline": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-    "headline_fi": "Trump sanoi \"ei välitöntä suunnitelmaa\" uusille iskuille Iraniin tapaamisen jälkeen Eisenkotin",
+    "headline": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+    "headline_fi": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
     "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
     "source": "France 24",
     "pub": "2026-12-23 02:39"
   },
   {
-    "headline": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
-    "headline_fi": "Yhdysvallat varoittaa vihamielisyydet Irania kohtaan \"eskaloitua nopeasti\", kun Iranin hyökkäykset ja Hormuzin yhteenotot kiihtyvät",
+    "headline": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
+    "headline_fi": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
     "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
     "source": "Euronews",
     "pub": "2026-12-23 01:21"
@@ -49,18 +315,11 @@
     "pub": "2026-12-23 00:24"
   },
   {
-    "headline": "Trump meets new Israeli PM Eisenkot for first time",
-    "headline_fi": "Trump tapasi Israelin uuden pääministerin Eisenkotin ensimmäistä kertaa",
-    "link": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+    "headline": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+    "headline_fi": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+    "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-23 00:22"
-  },
-  {
-    "headline": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
-    "headline_fi": "Venäjä iskee Kiovaan ennen joulutaukoa – pormestari",
-    "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 23:59"
   },
   {
     "headline": "Nigeria partially shuts Niger border over refugee influx",
@@ -77,8 +336,8 @@
     "pub": "2026-12-22 23:25"
   },
   {
-    "headline": "New Peru mudslide linked to El Niño leaves at least 23 dead",
-    "headline_fi": "Perun uudessa mutavyöryssä, joka liittyy El Niñoon, kuoli ainakin 23",
+    "headline": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+    "headline_fi": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
     "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
     "source": "Euronews",
     "pub": "2026-12-22 23:21"
@@ -89,13 +348,6 @@
     "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-22 22:41"
-  },
-  {
-    "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-    "headline_fi": "Voisiko Venäjän ja Ukrainan joulutauko johtaa pidempään tulitaukoon?",
-    "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 22:38"
   },
   {
     "headline": "France faces drug 'crisis' amid record cocaine seizures",
@@ -119,25 +371,11 @@
     "pub": "2026-12-22 21:35"
   },
   {
-    "headline": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
-    "headline_fi": "Eroaminen kutsuu koiran Mitsotakisiksi kreikkalaisten vakoiluohjelmien tapauksen kuumeneessa",
-    "link": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 21:28"
-  },
-  {
     "headline": "How the Nvidia scandal rattled the US in the AI race with China",
     "headline_fi": "Kuinka Nvidia-skandaali järkytti Yhdysvaltoja tekoälykilpailussa Kiinan kanssa",
     "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
     "source": "France 24",
     "pub": "2026-12-22 21:25"
-  },
-  {
-    "headline": "EU runs short of options to fend off US chip export curbs",
-    "headline_fi": "EU:lla ei ole mahdollisuuksia torjua Yhdysvaltojen hakevientiä",
-    "link": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 21:09"
   },
   {
     "headline": "Lebanon: Ex-president Michel Aoun slams port blast indictment",
@@ -175,13 +413,6 @@
     "pub": "2026-12-22 19:31"
   },
   {
-    "headline": "Cybersécurité : les autorités alertent sur un Noël à risque",
-    "headline_fi": "Kyberturvallisuus: viranomaiset varoittavat vaarallisesta joulusta",
-    "link": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 19:27"
-  },
-  {
     "headline": "Lebanon: French president has vowed to support government",
     "headline_fi": "Libanon: Ranskan presidentti on vannonut tukevansa hallitusta",
     "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
@@ -210,13 +441,6 @@
     "pub": "2026-12-22 19:00"
   },
   {
-    "headline": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-    "headline_fi": "Eurooppa kumoaa Kushnerin Ukrainan uhkavaatimuksen \"kuumalla ilmalla\"",
-    "link": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 18:55"
-  },
-  {
     "headline": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
     "headline_fi": "Sudan ja Etiopia: Onko laajempi sota uhkaamassa Afrikan sarvea?",
     "link": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf",
@@ -224,53 +448,11 @@
     "pub": "2026-12-22 18:42"
   },
   {
-    "headline": "UN Security Council taps first interim secretary-general in 65 years",
-    "headline_fi": "YK:n turvallisuusneuvosto valitsee ensimmäisen väliaikaisen pääsihteerin 65 vuoteen",
-    "link": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 18:16"
-  },
-  {
-    "headline": "Knesset to probe claims of Iran strike",
-    "headline_fi": "Knesset tutkii väitteitä Iranin iskusta",
-    "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-    "source": "France 24",
-    "pub": "2026-12-22 18:10"
-  },
-  {
     "headline": "Two Latvian men arrested in Germany on suspicion of plotting arson attack",
     "headline_fi": "Kaksi latvialaista miestä pidätettiin Saksassa epäiltynä tuhopoltto-iskun suunnittelusta",
     "link": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack",
     "source": "Euronews",
     "pub": "2026-12-22 18:09"
-  },
-  {
-    "headline": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-    "headline_fi": "\"He haluavat tuhota muistimme\": Venäjä pommittaa 1700-luvun laivoja Ukrainassa",
-    "link": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-    "source": "France 24",
-    "pub": "2026-12-22 17:48"
-  },
-  {
-    "headline": "French families brace for heated holiday debates as election looms",
-    "headline_fi": "Ranskalaiset perheet valmistautuvat kiihkeisiin lomakeskusteluihin vaalien lähestyessä",
-    "link": "https://www.france24.com/en/france/20261222-french-families-brace-for-holiday-debates-as-election-looms",
-    "source": "France 24",
-    "pub": "2026-12-22 17:33"
-  },
-  {
-    "headline": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
-    "headline_fi": "Syyrialainen äiti ja tytär jumissa Münchenin lentokentällä turvapaikkakiistan keskellä",
-    "link": "https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 17:24"
-  },
-  {
-    "headline": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
-    "headline_fi": "Kauppa, tekoäly, Ukraina… Euroopan parlamentin jäsenet haluavat houkutella amerikkalaisia ​​kollegojaan",
-    "link": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 17:16"
   },
   {
     "headline": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
@@ -292,13 +474,6 @@
     "link": "https://www.euronews.com/2026/12/22/melania-trumps-santa-mouse-reading-sparks-tiktok-trend",
     "source": "Euronews",
     "pub": "2026-12-22 17:02"
-  },
-  {
-    "headline": "Iran-US conflict: Will tensions escalate again in 2027?",
-    "headline_fi": "Iranin ja Yhdysvaltojen välinen konflikti: kärjistyvätkö jännitteet uudelleen vuonna 2027?",
-    "link": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 16:39"
   },
   {
     "headline": "Inside the race for breakthroughs to protect our planet",
@@ -329,60 +504,11 @@
     "pub": "2026-12-22 15:44"
   },
   {
-    "headline": "US pacific northwest hit by snowstorm",
-    "headline_fi": "Lumimyrsky iski Yhdysvaltain Tyynenmeren luoteeseen",
-    "link": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
-    "source": "France 24",
-    "pub": "2026-12-22 15:18"
-  },
-  {
     "headline": "From gallery walls to giant billboards: Nan Goldin goes nationwide across UK in open-air art exhibition",
     "headline_fi": "Gallerian seinistä jättimäisiin mainostauluihin: Nan Goldin vierailee valtakunnallisesti ympäri Iso-Britanniaa ulkoilmataidenäyttelyssä",
     "link": "https://www.euronews.com/2026/12/22/from-gallery-walls-to-giant-billboards-nan-goldin-goes-nationwide-across-uk-in-open-air-ar",
     "source": "Euronews",
     "pub": "2026-12-22 15:16"
-  },
-  {
-    "headline": "Brussels completes €45B payout to cash-strapped Ukraine",
-    "headline_fi": "Bryssel suoritti 45 miljardin euron maksun rahapulassa olevalle Ukrainalle",
-    "link": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 15:03"
-  },
-  {
-    "headline": "Increasing data breaches in France",
-    "headline_fi": "Tietomurtojen määrä lisääntyy Ranskassa",
-    "link": "https://www.france24.com/en/increasing-data-breaches-in-france",
-    "source": "France 24",
-    "pub": "2026-12-22 15:02"
-  },
-  {
-    "headline": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
-    "headline_fi": "Puolan presidentti vetoaa Orwellin vuoden 1984 sopimukseen estääkseen venäläiseen disinformaatioon kohdistuvan lain",
-    "link": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 14:56"
-  },
-  {
-    "headline": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-    "headline_fi": "Ukraina osui ensimmäiseen venäläiseen kohteeseen kotimaisella ballistisella ohjuksella, Zelenskyy sanoo",
-    "link": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "pub": "2026-12-22 14:52"
-  },
-  {
-    "headline": "Zelenskyy claims first strike on Russian target using domestically-produced missile",
-    "headline_fi": "Zelensky väittää, että hän iskee ensimmäisen kerran venäläiseen kohteeseen kotimaassa tuotetulla ohjuksella",
-    "link": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
-    "source": "Euronews",
-    "pub": "2026-12-22 13:54"
-  },
-  {
-    "headline": "Ageing population and shrinking workforce pose growing threat to Greek economy",
-    "headline_fi": "Väestön ikääntyminen ja kutistuva työvoima ovat kasvava uhka Kreikan taloudelle",
-    "link": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
-    "source": "Euronews",
-    "pub": "2026-12-22 13:40"
   },
   {
     "headline": "Debate: Netanyahu leads protests against Israel’s new government",
@@ -448,90 +574,6 @@
     "pub": "2026-12-22 13:38"
   },
   {
-    "headline": "Record-breaking El Nino to peak in January and continue driving 'extreme weather'",
-    "headline_fi": "Record-breaking El Nino to peak in January and continue driving 'extreme weather'",
-    "link": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months",
-    "source": "France 24",
-    "pub": "2026-12-22 13:37"
-  },
-  {
-    "headline": "The world's weirdest race: Run until only one remains",
-    "headline_fi": "The world's weirdest race: Run until only one remains",
-    "link": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
-    "source": "France 24",
-    "pub": "2026-12-22 13:28"
-  },
-  {
-    "headline": "'I didn't expect anything this dangerous, so soon': Ex-Google AI researcher sounds alarm",
-    "headline_fi": "'I didn't expect anything this dangerous, so soon': Ex-Google AI researcher sounds alarm",
-    "link": "https://www.euronews.com/video/2026/12/22/i-didnt-expect-anything-this-dangerous-so-soon-ex-google-ai-researcher-sounds-alarm",
-    "source": "Euronews",
-    "pub": "2026-12-22 13:18"
-  },
-  {
-    "headline": "Victims' group urges Pope Leo XIV to drop appointment of Paris archbishop as cardinal",
-    "headline_fi": "Victims' group urges Pope Leo XIV to drop appointment of Paris archbishop as cardinal",
-    "link": "https://www.euronews.com/2026/12/22/victims-group-urges-pope-leo-xiv-to-drop-appointment-of-paris-archbishop-as-cardinal",
-    "source": "Euronews",
-    "pub": "2026-12-22 13:11"
-  },
-  {
-    "headline": "Latest news bulletin | December 22nd, 2026 – Midday",
-    "headline_fi": "Latest news bulletin | December 22nd, 2026 – Midday",
-    "link": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday",
-    "source": "Euronews",
-    "pub": "2026-12-22 13:00"
-  },
-  {
-    "headline": "Where to go for a digital detox in 2027 – Europe dominates new global ranking",
-    "headline_fi": "Where to go for a digital detox in 2027 – Europe dominates new global ranking",
-    "link": "https://www.euronews.com/2026/12/22/where-to-go-for-a-digital-detox-in-2027-europe-dominates-new-global-ranking",
-    "source": "Euronews",
-    "pub": "2026-12-22 12:55"
-  },
-  {
-    "headline": "Can AI detect when a pilot is too tired to fly? Czech researchers want to find out",
-    "headline_fi": "Can AI detect when a pilot is too tired to fly? Czech researchers want to find out",
-    "link": "https://www.euronews.com/2026/12/22/can-ai-detect-when-a-pilot-is-too-tired-to-fly-czech-researchers-want-to-find-out",
-    "source": "Euronews",
-    "pub": "2026-12-22 12:55"
-  },
-  {
-    "headline": "Germany: Two arrested over plot to attack weapons factory",
-    "headline_fi": "Germany: Two arrested over plot to attack weapons factory",
-    "link": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 12:55"
-  },
-  {
-    "headline": "Iran vows revenge over 'assassinations' in Iraq",
-    "headline_fi": "Iran vows revenge over 'assassinations' in Iraq",
-    "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 12:48"
-  },
-  {
-    "headline": "People could feel textures through a robotic thumb even when it was switched off, study finds",
-    "headline_fi": "People could feel textures through a robotic thumb even when it was switched off, study finds",
-    "link": "https://www.euronews.com/2026/12/22/people-could-feel-textures-through-a-robotic-thumb-even-when-it-was-switched-off-study-fin",
-    "source": "Euronews",
-    "pub": "2026-12-22 12:40"
-  },
-  {
-    "headline": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-    "headline_fi": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-    "link": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
-    "source": "Euronews",
-    "pub": "2026-12-22 12:40"
-  },
-  {
-    "headline": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-    "headline_fi": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-    "link": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-    "source": "Euronews",
-    "pub": "2026-12-22 12:10"
-  },
-  {
     "headline": "Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream",
     "headline_fi": "Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream",
     "link": "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf",
@@ -539,60 +581,11 @@
     "pub": "2026-12-22 11:55"
   },
   {
-    "headline": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-    "headline_fi": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-    "link": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
-    "source": "Euronews",
-    "pub": "2026-12-22 11:51"
-  },
-  {
-    "headline": "Dubai has nurtured 16 unicorns worth a combined $66.6 billion",
-    "headline_fi": "Dubai has nurtured 16 unicorns worth a combined $66.6 billion",
-    "link": "https://www.euronews.com/2026/12/22/dubai-has-nurtured-16-unicorns-worth-a-combined-666-billion",
-    "source": "Euronews",
-    "pub": "2026-12-22 11:38"
-  },
-  {
-    "headline": "'Unique' ancient mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "headline_fi": "'Unique' ancient mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "link": "https://www.euronews.com/2026/12/22/late-registration-ancient-mosaic-found-in-greek-school-where-aristotle-taught-alexander-th",
-    "source": "Euronews",
-    "pub": "2026-12-22 11:28"
-  },
-  {
-    "headline": "Rare, massive mosaic unearthed at Alexander the Great's school",
-    "headline_fi": "Rare, massive mosaic unearthed at Alexander the Great's school",
-    "link": "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 11:21"
-  },
-  {
-    "headline": "Haitians flee by boat as fighting with gangs grips Port-au-Prince area",
-    "headline_fi": "Haitians flee by boat as fighting with gangs grips Port-au-Prince area",
-    "link": "https://www.euronews.com/video/2026/12/22/haitians-flee-by-boat-as-fighting-with-gangs-grips-port-au-prince-area",
-    "source": "Euronews",
-    "pub": "2026-12-22 11:04"
-  },
-  {
     "headline": "How AI is raising cybersecurity risks for digital banking",
     "headline_fi": "How AI is raising cybersecurity risks for digital banking",
     "link": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-22 11:04"
-  },
-  {
-    "headline": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
-    "headline_fi": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
-    "link": "https://www.euronews.com/video/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication",
-    "source": "Euronews",
-    "pub": "2026-12-22 11:01"
-  },
-  {
-    "headline": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
-    "headline_fi": "Pohjois-Korean johtaja Kim lupasi vahvistaa ydinjoukkoja vuoden lopun puoluekokouksessa",
-    "link": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
-    "source": "Euronews",
-    "pub": "2026-12-22 10:28"
   },
   {
     "headline": "Germany news: Merz rejects joint working group on AfD ban",
@@ -1132,13 +1125,6 @@
     "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-27 16:20"
-  },
-  {
-    "headline": "Russia sports ban: Ukraine's Heraskevych hails EU pushback",
-    "headline_fi": "Russia sports ban: Ukraine's Heraskevych hails EU pushback",
-    "link": "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-27 14:37"
   },
   {
     "headline": "EU-Indonesia trade deal opens new markets, but challenges remain",
