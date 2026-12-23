@@ -1,5 +1,68 @@
 [
   {
+    "headline": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+    "headline_fi": "Ukraina: Palomiehet taistelevat tulipaloa ICRC:n toimistoissa Kiovassa Venäjän hyökkäyksen jälkeen",
+    "link": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+    "source": "Euronews",
+    "pub": "2026-12-24 00:23"
+  },
+  {
+    "headline": "Ukraine: Christmas holiday ceasefire goes into effect",
+    "headline_fi": "Ukraina: Joululoman tulitauko astuu voimaan",
+    "link": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 23:24"
+  },
+  {
+    "headline": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+    "headline_fi": "AfD:n maahanmuuttosuunnitelmat Saksi-Anhaltissa: Kuinka pitkälle ne voivat mennä?",
+    "link": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 21:18"
+  },
+  {
+    "headline": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
+    "headline_fi": "Hauras joulutauko alkaa Venäjän tappavien iskujen jälkeen Ukrainaan",
+    "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+    "source": "Euronews",
+    "pub": "2026-12-23 21:15"
+  },
+  {
+    "headline": "Spain's conservatives take control of new parliament with support from far right",
+    "headline_fi": "Espanjan konservatiivit valtaavat uuden parlamentin äärioikeiston tuella",
+    "link": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+    "source": "France 24",
+    "pub": "2026-12-23 21:00"
+  },
+  {
+    "headline": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+    "headline_fi": "Hizbollah suunnittelee lisää eskalaatiota Israelin varoitusten keskellä, lähteet kertovat Euronewsille",
+    "link": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
+    "source": "Euronews",
+    "pub": "2026-12-23 20:15"
+  },
+  {
+    "headline": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+    "headline_fi": "\"Hän piirsi viidakkoveitsen\": lisääntyvät jännitteet Bangladeshissa yli 2 vuotta vallankumouksen jälkeen",
+    "link": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+    "source": "France 24",
+    "pub": "2026-12-23 19:55"
+  },
+  {
+    "headline": "At least two killed in explosion at chemical plant in northern China according to state media",
+    "headline_fi": "Ainakin kaksi kuoli räjähdyksessä kemiantehtaalla Pohjois-Kiinassa valtion tiedotusvälineiden mukaan",
+    "link": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
+    "source": "Euronews",
+    "pub": "2026-12-23 19:45"
+  },
+  {
+    "headline": "Spain to boycott Eurovision for second year in a row",
+    "headline_fi": "Espanja boikotoi Euroviisuja toista vuotta peräkkäin",
+    "link": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 19:27"
+  },
+  {
     "headline": "Latest news bulletin | December 23rd, 2026 – Evening",
     "headline_fi": "Uusin uutistiedote |23. joulukuuta 2026 – ilta",
     "link": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening",
@@ -105,6 +168,13 @@
     "pub": "2026-12-23 15:31"
   },
   {
+    "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+    "headline_fi": "Voisiko Venäjän ja Ukrainan joulutauko johtaa pidempään tulitaukoon?",
+    "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-23 15:17"
+  },
+  {
     "headline": "Nvidia scandal: Is the US national security at risk?",
     "headline_fi": "Nvidia-skandaali: Onko Yhdysvaltain kansallinen turvallisuus vaarassa?",
     "link": "https://www.france24.com/en/video/20261223-nvidia-scandal-is-the-us-national-security-at-risk",
@@ -141,77 +211,77 @@
   },
   {
     "headline": "US forces stage exercises near Cuba",
-    "headline_fi": "US forces stage exercises near Cuba",
+    "headline_fi": "Yhdysvaltain joukot järjestävät harjoituksia Kuuban lähellä",
     "link": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
     "source": "France 24",
     "pub": "2026-12-23 14:12"
   },
   {
     "headline": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
-    "headline_fi": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+    "headline_fi": "Afganistanin mukaan 12 siviiliä kuoli Pakistanin ilmaiskuissa, kun Islamabad raportoi 19 militantin kuolleen",
     "link": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
     "source": "Euronews",
     "pub": "2026-12-23 14:11"
   },
   {
     "headline": "US President: \"No immediate plan\" for more stikres on Iran",
-    "headline_fi": "US President: \"No immediate plan\" for more stikres on Iran",
+    "headline_fi": "Yhdysvaltain presidentti: \"Ei välitöntä suunnitelmaa\" lisää iskuja Irania vastaan",
     "link": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
     "source": "France 24",
     "pub": "2026-12-23 14:11"
   },
   {
     "headline": "Can the US and China preserve their brittle truce in 2027?",
-    "headline_fi": "Can the US and China preserve their brittle truce in 2027?",
+    "headline_fi": "Pystyvätkö Yhdysvallat ja Kiina säilyttämään hauraan aseleponsa vuonna 2027?",
     "link": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-23 14:09"
   },
   {
     "headline": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
-    "headline_fi": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+    "headline_fi": "Ukraina: Vapaaehtoiset evakuoivat asukkaita \"linnoitusvyöhykkeen\" kaupungeista",
     "link": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
     "source": "France 24",
     "pub": "2026-12-23 14:03"
   },
   {
     "headline": "Clint Eastwood: Oscar-winning director and actor dies at 96",
-    "headline_fi": "Clint Eastwood: Oscar-winning director and actor dies at 96",
+    "headline_fi": "Clint Eastwood: Oscar-palkittu ohjaaja ja näyttelijä kuolee 96-vuotiaana",
     "link": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
     "source": "France 24",
     "pub": "2026-12-23 14:01"
   },
   {
     "headline": "Spain confirms Eurovision 2027 boycott over Israel's participation",
-    "headline_fi": "Spain confirms Eurovision 2027 boycott over Israel's participation",
+    "headline_fi": "Espanja vahvistaa vuoden 2027 Euroviisujen boikotin Israelin osallistumisesta",
     "link": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
     "source": "Euronews",
     "pub": "2026-12-23 13:46"
   },
   {
     "headline": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
-    "headline_fi": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
+    "headline_fi": "Mitä tapahtuu Zaporizhzhiassa, Etelä-Ukrainan kaupungissa, jonka Venäjä haluaa leikata kahtia?",
     "link": "https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two",
     "source": "Euronews",
     "pub": "2026-12-23 13:40"
   },
   {
     "headline": "Debate: Catherine Pollard nominated as interim UN chief",
-    "headline_fi": "Debate: Catherine Pollard nominated as interim UN chief",
+    "headline_fi": "Keskustelu: Catherine Pollard nimitettiin väliaikaiseksi YK:n päälliköksi",
     "link": "https://www.eurotopics.net/en/369185/catherine-pollard-nominated-as-interim-un-chief?pk_campaign=rss-en&pk_kwd=2026-12-23",
     "source": "Eurotopics",
     "pub": "2026-12-23 13:36"
   },
   {
     "headline": "Debate: US tightens chip export controls",
-    "headline_fi": "Debate: US tightens chip export controls",
+    "headline_fi": "Keskustelu: Yhdysvallat tiukentaa sirujen vientivalvontaa",
     "link": "https://www.eurotopics.net/en/369191/us-tightens-chip-export-controls?pk_campaign=rss-en&pk_kwd=2026-12-23",
     "source": "Eurotopics",
     "pub": "2026-12-23 13:36"
   },
   {
     "headline": "Fend off this attack | Frankfurter Allgemeine Zeitung - Germany",
-    "headline_fi": "Fend off this attack | Frankfurter Allgemeine Zeitung - Germany",
+    "headline_fi": "Torju tämä hyökkäys |Frankfurter Allgemeine Zeitung - Saksa",
     "link": "https://www.eurotopics.net/en/369191/us-tightens-chip-export-controls?zitat=369143&pk_campaign=rss-en&pk_kwd=2026-12-23#zitat369143",
     "source": "Eurotopics",
     "pub": "2026-12-23 13:36"
@@ -406,13 +476,6 @@
     "pub": "2026-12-23 10:00"
   },
   {
-    "headline": "Working across borders: What is labour mobility worth to Europe’s economy?",
-    "headline_fi": "Työskentely yli rajojen: mitä hyötyä työvoiman liikkuvuudesta on Euroopan taloudelle?",
-    "link": "https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy",
-    "source": "Euronews",
-    "pub": "2026-12-23 10:00"
-  },
-  {
     "headline": "Clint Eastwood, Hollywood star and director, dies at 96",
     "headline_fi": "Clint Eastwood, Hollywood star and director, dies at 96",
     "link": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf",
@@ -420,46 +483,11 @@
     "pub": "2026-12-23 09:57"
   },
   {
-    "headline": "Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson",
-    "headline_fi": "Kuvamateriaalilla näkyy ukrainalaisen droonin isku sillalle Venäjän miehittämässä Khersonissa",
-    "link": "https://www.euronews.com/video/2026/12/23/footage-shows-ukrainian-drone-strike-on-bridge-in-russian-occupied-kherson",
-    "source": "Euronews",
-    "pub": "2026-12-23 09:50"
-  },
-  {
-    "headline": "Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger lead tributes for Clint Eastwood",
-    "headline_fi": "Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger lead tributes for Clint Eastwood",
-    "link": "https://www.euronews.com/2026/12/23/steven-spielberg-morgan-freeman-and-arnold-schwarzenegger-lead-tributes-for-clint-eastwood",
-    "source": "Euronews",
-    "pub": "2026-12-23 08:56"
-  },
-  {
-    "headline": "A magical 'Super-Supermoon' rises tonight: Where and when to see the biggest full moon in 9 years in Europe",
-    "headline_fi": "A magical 'Super-Supermoon' rises tonight: Where and when to see the biggest full moon in 9 years in Europe",
-    "link": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
-    "source": "Euronews",
-    "pub": "2026-12-23 08:40"
-  },
-  {
-    "headline": "Russia pummels Ukraine on eve of Christmas truce, killing at least 17 and wounding dozens",
-    "headline_fi": "Russia pummels Ukraine on eve of Christmas truce, killing at least 17 and wounding dozens",
-    "link": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-    "source": "Euronews",
-    "pub": "2026-12-23 08:38"
-  },
-  {
     "headline": "Kenya: Ebola outbreak over, says Health Ministry",
     "headline_fi": "Kenya: Ebola outbreak over, says Health Ministry",
     "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-23 08:32"
-  },
-  {
-    "headline": "Drones launched on Russia's orders caused Serbia explosives factory blast, report says",
-    "headline_fi": "Drones launched on Russia's orders caused Serbia explosives factory blast, report says",
-    "link": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
-    "source": "Euronews",
-    "pub": "2026-12-23 08:22"
   },
   {
     "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
@@ -476,81 +504,11 @@
     "pub": "2026-12-23 08:21"
   },
   {
-    "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-    "headline_fi": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-    "link": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
-    "source": "France 24",
-    "pub": "2026-12-23 08:18"
-  },
-  {
-    "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-    "headline_fi": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-    "link": "https://www.france24.com/en/video/20261223-sports",
-    "source": "France 24",
-    "pub": "2026-12-23 08:17"
-  },
-  {
-    "headline": "Where in the world are people ageing the healthiest?",
-    "headline_fi": "Where in the world are people ageing the healthiest?",
-    "link": "https://www.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest",
-    "source": "Euronews",
-    "pub": "2026-12-23 08:15"
-  },
-  {
-    "headline": "You don’t need a rooftop to go solar: Four ways to generate your own electricity in 2027",
-    "headline_fi": "You don’t need a rooftop to go solar: Four ways to generate your own electricity in 2027",
-    "link": "https://www.euronews.com/2026/12/23/you-dont-need-a-rooftop-to-go-solar-four-ways-to-generate-your-own-electricity-in-2027",
-    "source": "Euronews",
-    "pub": "2026-12-23 08:02"
-  },
-  {
-    "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-    "headline_fi": "Voisiko Venäjän ja Ukrainan joulutauko johtaa pidempään tulitaukoon?",
-    "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-23 08:02"
-  },
-  {
     "headline": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
     "headline_fi": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
     "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-23 06:04"
-  },
-  {
-    "headline": "Clint Eastwood, a compassionate conservative who ditched Trump",
-    "headline_fi": "Clint Eastwood, a compassionate conservative who ditched Trump",
-    "link": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
-    "source": "France 24",
-    "pub": "2026-12-23 04:41"
-  },
-  {
-    "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-    "headline_fi": "Yhdysvaltain joukot järjestävät sotaharjoituksia Kuuban lähellä, kun paine Havannassa kasvaa",
-    "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-    "source": "France 24",
-    "pub": "2026-12-23 04:22"
-  },
-  {
-    "headline": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
-    "headline_fi": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
-    "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-23 00:22"
-  },
-  {
-    "headline": "SpaceX achieves historic milestone in bid for fully reusable rockets",
-    "headline_fi": "SpaceX saavuttaa historiallisen virstanpylvään täysin uudelleenkäytettävien rakettien tarjonnassa",
-    "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 23:25"
-  },
-  {
-    "headline": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-    "headline_fi": "Gazan rauhanneuvoston tulitaukoprosessi pysähtyy poliittisen umpikujan keskellä",
-    "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-22 22:41"
   },
   {
     "headline": "Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream",
