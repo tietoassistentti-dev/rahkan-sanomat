@@ -1,5 +1,26 @@
 [
   {
+    "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+    "headline_fi": "US and China extend trade truce by six months, freezing tariffs until July",
+    "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+    "source": "France 24",
+    "pub": "2026-12-24 02:54"
+  },
+  {
+    "headline": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+    "headline_fi": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+    "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+    "source": "France 24",
+    "pub": "2026-12-24 01:38"
+  },
+  {
+    "headline": "Steinmeier: German democracy 'stronger than some believe'",
+    "headline_fi": "Steinmeier: German democracy 'stronger than some believe'",
+    "link": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-24 01:04"
+  },
+  {
     "headline": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
     "headline_fi": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
     "link": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
@@ -455,13 +476,6 @@
     "pub": "2026-12-23 10:12"
   },
   {
-    "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-    "headline_fi": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-    "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-    "source": "France 24",
-    "pub": "2026-12-23 10:10"
-  },
-  {
     "headline": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
     "headline_fi": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
     "link": "https://www.euronews.com/2026/12/23/policing-the-past-x-rays-reveal-altered-witness-statement-from-ancient-egyptian-papyrus-te",
@@ -490,25 +504,11 @@
     "pub": "2026-12-23 08:32"
   },
   {
-    "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-    "headline_fi": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-    "link": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
-    "source": "France 24",
-    "pub": "2026-12-23 08:21"
-  },
-  {
     "headline": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
     "headline_fi": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
     "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-23 08:21"
-  },
-  {
-    "headline": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-    "headline_fi": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-    "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-23 06:04"
   },
   {
     "headline": "Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream",
@@ -1083,19 +1083,5 @@
     "link": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-25 11:49"
-  },
-  {
-    "headline": "German directors' doc on stolen film wins International Emmy Award",
-    "headline_fi": "German directors' doc on stolen film wins International Emmy Award",
-    "link": "https://www.dw.com/en/german-directors-doc-on-stolen-film-wins-international-emmy-award/a-76103455?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-24 11:41"
-  },
-  {
-    "headline": "What happens if a nuclear weapon explodes in space?",
-    "headline_fi": "What happens if a nuclear weapon explodes in space?",
-    "link": "https://www.dw.com/en/what-happens-if-a-nuclear-weapon-explodes-in-space/a-80025827?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-24 10:34"
   }
 ]
