@@ -281,7 +281,7 @@
   },
   {
     "headline": "In what parts of Europe are people unable to afford a meal out with family and friends?",
-    "headline_fi": "In what parts of Europe are people unable to afford a meal out with family and friends?",
+    "headline_fi": "Missä osissa Eurooppaa ihmisillä ei ole varaa syödä ulkona perheen ja ystävien kanssa?",
     "link": "https://www.euronews.com/2026/12/24/in-what-parts-of-europe-are-people-unable-to-afford-a-meal-out-with-family-and-friends",
     "source": "Euronews",
     "pub": "2026-12-24 12:54"
@@ -309,28 +309,28 @@
   },
   {
     "headline": "At least 27 killed in suicide bombing in northwest Pakistan",
-    "headline_fi": "At least 27 killed in suicide bombing in northwest Pakistan",
+    "headline_fi": "Ainakin 27 ihmistä kuoli itsemurhaiskussa Luoteis-Pakistanissa",
     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
     "source": "France 24",
     "pub": "2026-12-24 12:07"
   },
   {
     "headline": "Ukraine: Foster families offer children a new home amid war",
-    "headline_fi": "Ukraine: Foster families offer children a new home amid war",
+    "headline_fi": "Ukraina: Sijaisperheet tarjoavat lapsille uuden kodin sodan keskellä",
     "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
     "source": "France 24",
     "pub": "2026-12-24 12:01"
   },
   {
     "headline": "France: 2027 presidential election dates changed",
-    "headline_fi": "France: 2027 presidential election dates changed",
+    "headline_fi": "Ranska: Vuoden 2027 presidentinvaalien päivämäärät muutettu",
     "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
     "source": "France 24",
     "pub": "2026-12-24 11:59"
   },
   {
     "headline": "Bethlehem: Christians fear for their future amid regional tensions",
-    "headline_fi": "Bethlehem: Christians fear for their future amid regional tensions",
+    "headline_fi": "Betlehem: Kristityt pelkäävät tulevaisuutensa puolesta alueellisten jännitteiden keskellä",
     "link": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
     "source": "France 24",
     "pub": "2026-12-24 11:55"
@@ -393,7 +393,7 @@
   },
   {
     "headline": "US, China extend trade truce by six months amid AI chip tensions",
-    "headline_fi": "US, China extend trade truce by six months amid AI chip tensions",
+    "headline_fi": "Yhdysvallat ja Kiina pidentävät kauppataukoa kuudella kuukaudella tekoälysirujen jännityksen vuoksi",
     "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-24 05:37"
@@ -432,13 +432,6 @@
     "link": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-23 17:46"
-  },
-  {
-    "headline": "Pakistan's mineral ambitions hampered by division, violence",
-    "headline_fi": "Pakistanin mineraalitavoitteita vaikeuttavat jakautuminen ja väkivalta",
-    "link": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-23 16:15"
   },
   {
     "headline": "German cities turn to controversial tax to bolster budgets",
@@ -974,42 +967,42 @@
   },
   {
     "headline": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
-    "headline_fi": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
+    "headline_fi": "\"Slopaganda\" on valittu Oxfordin vuoden sanaksi, mikä kuvastaa tekoälyn disinformaation pelkoja ja tietoisuutta",
     "link": "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-01 19:04"
   },
   {
     "headline": "US green energy booms, defying Trump rollbacks",
-    "headline_fi": "US green energy booms, defying Trump rollbacks",
+    "headline_fi": "USA:n vihreä energia kukoistaa Trumpin peruutuksia vastaan",
     "link": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-01 12:41"
   },
   {
     "headline": "Ulay: From art heist to performance art",
-    "headline_fi": "Ulay: From art heist to performance art",
+    "headline_fi": "Ulay: Taideryöstöstä performanssitaiteeseen",
     "link": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-30 17:57"
   },
   {
     "headline": "Germany's new heavyweight boxing champion wants recognition at home",
-    "headline_fi": "Germany's new heavyweight boxing champion wants recognition at home",
+    "headline_fi": "Saksan uusi raskaansarjan nyrkkeilymestari haluaa tunnustusta kotonaan",
     "link": "https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-30 17:12"
   },
   {
     "headline": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-    "headline_fi": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
+    "headline_fi": "Puolan meripihkateollisuus joutuu kamppailemaan selviytymisestä sen jälkeen, kun EU:n pakotteet katkaisivat Venäjän toimitukset",
     "link": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-30 14:35"
   },
   {
     "headline": "How East Germany turbocharged Vietnam's coffee industry",
-    "headline_fi": "How East Germany turbocharged Vietnam's coffee industry",
+    "headline_fi": "Kuinka Itä-Saksa turboaa Vietnamin kahviteollisuutta",
     "link": "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-29 07:16"
@@ -1023,30 +1016,16 @@
   },
   {
     "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-    "headline_fi": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+    "headline_fi": "Lentoyhtiö Norse Atlantic hakeutuu konkurssiin ja periksi lentopolttoainekustannuksista",
     "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-27 16:20"
   },
   {
     "headline": "EU-Indonesia trade deal opens new markets, but challenges remain",
-    "headline_fi": "EU-Indonesia trade deal opens new markets, but challenges remain",
+    "headline_fi": "EU:n ja Indonesian välinen kauppasopimus avaa uusia markkinoita, mutta haasteita on edelleen",
     "link": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-26 15:41"
-  },
-  {
-    "headline": "German firms eye Africa as global trade shocks hit traditional markets",
-    "headline_fi": "German firms eye Africa as global trade shocks hit traditional markets",
-    "link": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-25 16:38"
-  },
-  {
-    "headline": "Climate loss and damage fund exists, but the money doesn't",
-    "headline_fi": "Climate loss and damage fund exists, but the money doesn't",
-    "link": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-25 11:49"
   }
 ]
