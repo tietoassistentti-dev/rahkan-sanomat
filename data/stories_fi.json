@@ -1,5 +1,145 @@
 [
   {
+    "headline": "Phlegraean Fields swarm: 127 earthquakes in under 17 hours near Naples",
+    "headline_fi": "Phlegraean Fields -parvi: 127 maanjäristystä alle 17 tunnissa Napolin lähellä",
+    "link": "https://www.euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples",
+    "source": "Euronews",
+    "pub": "2026-12-26 11:46"
+  },
+  {
+    "headline": "Boko Haram attack kills 56 Chadian soldiers, army says",
+    "headline_fi": "Boko Haramin iskussa kuoli 56 tšadilaista sotilasta, armeija kertoo",
+    "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 11:45"
+  },
+  {
+    "headline": "Peru mudslide death toll rises to 73",
+    "headline_fi": "Perun mutavyöryn kuolonuhrien määrä nousi 73:een",
+    "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+    "source": "France 24",
+    "pub": "2026-12-26 11:37"
+  },
+  {
+    "headline": "Ex PM Hasina to return to Bangladesh on Monday",
+    "headline_fi": "Entinen pääministeri Hasina palaa Bangladeshiin maanantaina",
+    "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+    "source": "France 24",
+    "pub": "2026-12-26 11:36"
+  },
+  {
+    "headline": "Vucic's SNS boycotting presidential vote",
+    "headline_fi": "Vučicin SNS boikotoi presidentinvaaleja",
+    "link": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+    "source": "France 24",
+    "pub": "2026-12-26 11:34"
+  },
+  {
+    "headline": "Suspected Russian plane near Porvoo",
+    "headline_fi": "Epäilty venäläinen lentokone Porvoon lähellä",
+    "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+    "source": "France 24",
+    "pub": "2026-12-26 11:31"
+  },
+  {
+    "headline": "Pro-reunification parties agree to form new 'government' in northern Cyprus",
+    "headline_fi": "Yhdistymistä kannattavat puolueet sopivat uuden \"hallituksen\" muodostamisesta Pohjois-Kyprokselle",
+    "link": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
+    "source": "Euronews",
+    "pub": "2026-12-26 11:11"
+  },
+  {
+    "headline": "Avalanche warning triggers road closures, cuts off Alpine towns",
+    "headline_fi": "Lumivyöryvaroitus sulkee tiet ja katkaisee alppikaupungit",
+    "link": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns",
+    "source": "Euronews",
+    "pub": "2026-12-26 11:03"
+  },
+  {
+    "headline": "El Nino-linked landslides kill at least 17 in Ecuador",
+    "headline_fi": "El Ninoon liittyvät maanvyörymät tappavat ainakin 17 ihmistä Ecuadorissa",
+    "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+    "source": "France 24",
+    "pub": "2026-12-26 10:25"
+  },
+  {
+    "headline": "Finland reports new suspected Russian plane violation after protest over downed missile",
+    "headline_fi": "Suomi ilmoitti uudesta epäillystä venäläisen lentokonerikkomuksesta pudotetun ohjuksen aiheuttaman mielenosoituksen jälkeen",
+    "link": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+    "source": "Euronews",
+    "pub": "2026-12-26 09:46"
+  },
+  {
+    "headline": "Iran: Victims without justice one year after protests",
+    "headline_fi": "Iran: Uhrit vailla oikeutta vuosi mielenosoitusten jälkeen",
+    "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 09:40"
+  },
+  {
+    "headline": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+    "headline_fi": "Ukraina: Venäjän ohjukset osuivat Kiovaan joulutauon päätyttyä",
+    "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 09:40"
+  },
+  {
+    "headline": "Boko Haram attack kills more than 50 Chadian soldiers",
+    "headline_fi": "Boko Haramin hyökkäyksessä kuoli yli 50 tšadilaista sotilasta",
+    "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+    "source": "France 24",
+    "pub": "2026-12-26 09:15"
+  },
+  {
+    "headline": "Sheikh Hasina plans to return to Bangladesh on December 28",
+    "headline_fi": "Sheikh Hasina aikoo palata Bangladeshiin 28. joulukuuta",
+    "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 09:09"
+  },
+  {
+    "headline": "Passengers drop 'emotional baggage' at Philadelphia airport before embarking on holiday travels",
+    "headline_fi": "Matkustajat jättävät \"emotionaaliset matkatavarat\" Philadelphian lentokentälle ennen lomamatkalle lähtöä",
+    "link": "https://www.euronews.com/2026/12/26/passengers-drop-emotional-baggage-at-philadelphia-airport-before-embarking-on-holiday-trav",
+    "source": "Euronews",
+    "pub": "2026-12-26 09:00"
+  },
+  {
+    "headline": "Russian missiles target Kyiv after Christmas truce ends",
+    "headline_fi": "Venäläiset ohjukset kohdistuvat Kiovaan joulutauon päätyttyä",
+    "link": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+    "source": "Euronews",
+    "pub": "2026-12-26 08:58"
+  },
+  {
+    "headline": "Europe lost the AI race - can quantum be its second chance?",
+    "headline_fi": "Eurooppa hävisi tekoälykilpailun – voiko kvantti olla sen toinen mahdollisuus?",
+    "link": "https://www.euronews.com/2026/12/26/europe-lost-the-ai-race-can-quantum-be-its-second-chance",
+    "source": "Euronews",
+    "pub": "2026-12-26 08:45"
+  },
+  {
+    "headline": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+    "headline_fi": "Ukrainan sota suorana: Ainakin yksi kuoli venäläisten ohjusten iskuissa Kiovaan joulutauon päättyessä",
+    "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+    "source": "France 24",
+    "pub": "2026-12-26 08:05"
+  },
+  {
+    "headline": "Latest news bulletin | December 26th, 2026 – Morning",
+    "headline_fi": "Uusin uutistiedote |26. joulukuuta 2026 – Aamu",
+    "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-26 08:00"
+  },
+  {
+    "headline": "India: Coal mine blast in Meghalaya kills 8",
+    "headline_fi": "Intia: Hiilikaivoksessa Meghalayassa kuoli kahdeksan",
+    "link": "https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 06:56"
+  },
+  {
     "headline": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
     "headline_fi": "Al Jazeera arvostelee Pakistanin \"vakavaa eskaloitumista\" lehdistönvapautta vastaan ​​toimintakiellon jälkeen",
     "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
@@ -91,9 +231,9 @@
     "pub": "2026-12-25 17:56"
   },
   {
-    "headline": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
-    "headline_fi": "Espanjan ruuantoimituslakko iski Glovoon, Uber Eatsiin ja Just Eatsiin jouluna, uhkaa uutta vuotta",
-    "link": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+    "headline": "Spain delivery riders' Christmas strike hits Glovo, Uber Eats, Just Eat and returns on New Year",
+    "headline_fi": "Espanjan kuljettajien joululakko osuu Glovoon, Uber Eatsiin, Just Eatsiin ja palaa uuteen vuoteen",
+    "link": "https://www.euronews.com/2026/12/25/spain-delivery-riders-christmas-strike-hits-glovo-uber-eats-just-eat-and-returns-on-new-ye",
     "source": "Euronews",
     "pub": "2026-12-25 17:46"
   },
@@ -152,13 +292,6 @@
     "link": "https://www.euronews.com/2026/12/25/merlin-theatre-hosts-hungarys-largest-christmas-food-distribution",
     "source": "Euronews",
     "pub": "2026-12-25 15:32"
-  },
-  {
-    "headline": "Iran: Victims without justice one year after protests",
-    "headline_fi": "Iran: Uhrit vailla oikeutta vuosi mielenosoitusten jälkeen",
-    "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-25 15:20"
   },
   {
     "headline": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
@@ -287,13 +420,6 @@
     "pub": "2026-12-25 10:50"
   },
   {
-    "headline": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-    "headline_fi": "Kiina kehottaa Yhdysvaltoja lopettamaan Kuubaa vastaan ​​kohdistuvan voimauhan Trumpin punnitseessa sotilaallisia toimia",
-    "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
-    "source": "France 24",
-    "pub": "2026-12-25 10:22"
-  },
-  {
     "headline": "Year in review: What were the biggest tech and health tech stories of 2026? | Password",
     "headline_fi": "Katsausvuosi: Mitkä olivat vuoden 2026 suurimmat teknologia- ja terveysteknologiatarinat?|Salasana",
     "link": "https://www.euronews.com/2026/12/25/year-in-review-what-were-the-biggest-tech-and-health-tech-stories-of-2026-password",
@@ -322,13 +448,6 @@
     "pub": "2026-12-25 08:51"
   },
   {
-    "headline": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-    "headline_fi": "Venäjän ja Ukrainan välinen joulutauko päättyy, kun Suomi ilmoittaa uudesta ilmatilan tunkeutumisesta",
-    "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-    "source": "France 24",
-    "pub": "2026-12-25 08:18"
-  },
-  {
     "headline": "Christmas food prices: What costs more in Europe and what's cheaper?",
     "headline_fi": "Jouluruokien hinnat: mikä maksaa Euroopassa enemmän ja mikä on halvempaa?",
     "link": "https://www.euronews.com/2026/12/25/christmas-food-prices-what-costs-more-in-europe-and-whats-cheaper",
@@ -350,46 +469,11 @@
     "pub": "2026-12-25 08:00"
   },
   {
-    "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-    "headline_fi": "Kuvissa: Joulupukki ponnahtaa odottamattomiin paikkoihin ympäri maailmaa tänä jouluna",
-    "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-    "source": "France 24",
-    "pub": "2026-12-25 07:42"
-  },
-  {
     "headline": "Trump doesn't rule out US military action against Cuba",
     "headline_fi": "Trump ei sulje pois Yhdysvaltain sotatoimia Kuubaa vastaan",
     "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-25 06:29"
-  },
-  {
-    "headline": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
-    "headline_fi": "Paavi rukoilee \"ihmiskunnan pimeyden\" lopettamista perinteisessä Urbi et Orbi -siunauksessa",
-    "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-    "source": "France 24",
-    "pub": "2026-12-25 05:25"
-  },
-  {
-    "headline": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
-    "headline_fi": "Trump päättää Kuuban interventiosta \"parin seuraavan viikon aikana\"",
-    "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-    "source": "France 24",
-    "pub": "2026-12-24 23:29"
-  },
-  {
-    "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-    "headline_fi": "Ukraina ja Venäjä sanovat, että joulutauko on pitkälti voimassa molempien osapuolten ilmoittamista rikkomuksista huolimatta",
-    "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-    "source": "France 24",
-    "pub": "2026-12-24 21:54"
-  },
-  {
-    "headline": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-    "headline_fi": "Ranska saa nopeutetun pääsyn haimasyövän hoitoon Rasonque",
-    "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-    "source": "France 24",
-    "pub": "2026-12-24 20:59"
   },
   {
     "headline": "Russia slams cancellation of its choir concert at Catholic church in Rome over lobbying by Ukrainian groups",
@@ -399,81 +483,11 @@
     "pub": "2026-12-24 20:27"
   },
   {
-    "headline": "Black Forest town of Lahr renames Waldmattensee to 'Lake Ontario' in satirical gift to Canada, jab at Trump",
-    "headline_fi": "Schwarzwald-kaupunki Lahr nimesi Waldmattenseen uudelleen \"Ontariojärveksi\" satiirisena lahjana Kanadalle, lyö Trumpia",
-    "link": "https://www.euronews.com/2026/12/24/black-forest-town-of-lahr-renames-waldmattensee-to-lake-ontario-in-satirical-gift-to-canad",
-    "source": "Euronews",
-    "pub": "2026-12-24 20:03"
-  },
-  {
-    "headline": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
-    "headline_fi": "Emmanuel Macron varmistaa uuden haimasyöpälääkkeen Rasonquen nopeutetun pääsyn Ranskaan",
-    "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
-    "source": "Euronews",
-    "pub": "2026-12-24 19:33"
-  },
-  {
-    "headline": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
-    "headline_fi": "Azerbaidžan tavoittelee 40 prosentin vihreän sähkön lisäystä vuoteen 2030 mennessä ja jatkaa \"jättiprojektia\"",
-    "link": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project",
-    "source": "Euronews",
-    "pub": "2026-12-24 19:12"
-  },
-  {
-    "headline": "Latest news bulletin | December 24th, 2026 – Evening",
-    "headline_fi": "Uusin uutistiedote |24. joulukuuta 2026 – ilta",
-    "link": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening",
-    "source": "Euronews",
-    "pub": "2026-12-24 19:00"
-  },
-  {
-    "headline": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-    "headline_fi": "Syyrialaiset kristityt viettävät kolmatta joulua al-Assadin kukistumisen jälkeen",
-    "link": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
-    "source": "Euronews",
-    "pub": "2026-12-24 18:11"
-  },
-  {
     "headline": "Why the AfD wants to unravel the COVID debate again",
     "headline_fi": "Miksi AfD haluaa purkaa COVID-keskustelun uudelleen",
     "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-24 18:05"
-  },
-  {
-    "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-    "headline_fi": "Meta määräsi lopettamaan älylasien myynnin Hollannissa",
-    "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-24 17:06"
-  },
-  {
-    "headline": "Rio de Janeiro activates first level-5 heat alert, over 41,000 homes without power",
-    "headline_fi": "Rio de Janeiro aktivoi ensimmäisen tason 5 lämpövaroituksen, yli 41 000 kotia ilman sähköä",
-    "link": "https://www.euronews.com/2026/12/24/rio-de-janeiro-activates-first-level-5-heat-alert-over-41000-homes-without-power",
-    "source": "Euronews",
-    "pub": "2026-12-24 16:52"
-  },
-  {
-    "headline": "Time in hand: GPHG 2026 luxury watch winners pick their all-time favourites",
-    "headline_fi": "Aika kädessä: GPHG 2026 luksuskellon voittajat valitsevat kaikkien aikojen suosikkinsa",
-    "link": "https://www.euronews.com/video/2026/12/24/time-in-hand-gphg-2026-luxury-watch-winners-pick-their-all-time-favourites",
-    "source": "Euronews",
-    "pub": "2026-12-24 16:41"
-  },
-  {
-    "headline": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-    "headline_fi": "Yhdysvallat ja Kiina jatkavat kauppataukoa heinäkuuhun 2027 huolimatta sirurajoituksista aiheutuvista jännitteistä",
-    "link": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-    "source": "Euronews",
-    "pub": "2026-12-24 16:39"
-  },
-  {
-    "headline": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-    "headline_fi": "Pakistan: Itsemurhapommi-iskussa hautajaisissa kuoli ainakin 27 ihmistä",
-    "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-24 14:52"
   },
   {
     "headline": "Steinmeier: German democracy 'stronger than some believe'",
@@ -824,13 +838,6 @@
     "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 21:29"
-  },
-  {
-    "headline": "Germany news: Anti-AfD protests take place nationwide",
-    "headline_fi": "Saksan uutiset: AfD:n vastaisia ​​mielenosoituksia järjestetään valtakunnallisesti",
-    "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-13 10:27"
   },
   {
     "headline": "Eastern Europe can teach Germany to adapt in times of crisis",
