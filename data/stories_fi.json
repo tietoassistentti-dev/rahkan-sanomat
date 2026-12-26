@@ -1,5 +1,82 @@
 [
   {
+    "headline": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+    "headline_fi": "Ranskalainen ehdokas Teddy Riner pitää ensimmäisen suuren mielenosoituksen Guadeloupessa äänestyskamppailujen keskellä",
+    "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+    "source": "Euronews",
+    "pub": "2026-12-26 21:36"
+  },
+  {
+    "headline": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+    "headline_fi": "Hizbollahin kannattajat jatkavat Beirutin lentokentän tiesulkua uusissa mielenosoituksissa",
+    "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+    "source": "France 24",
+    "pub": "2026-12-26 21:35"
+  },
+  {
+    "headline": "Nigeria: At least 20 women killed in second Christmas stampede",
+    "headline_fi": "Nigeria: Ainakin 20 naista kuoli toisessa joulumyrskyssä",
+    "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 21:00"
+  },
+  {
+    "headline": "Mada Masr case puts press freedom on trial in Egypt",
+    "headline_fi": "Mada Masrin tapaus asettaa lehdistönvapauden oikeuden eteen Egyptissä",
+    "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 20:59"
+  },
+  {
+    "headline": "Israeli strikes on Gaza kill at least 11, including child",
+    "headline_fi": "Israelin iskuissa Gazaan kuoli ainakin 11, mukaan lukien lapsi",
+    "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+    "source": "France 24",
+    "pub": "2026-12-26 20:17"
+  },
+  {
+    "headline": "Two women killed in Riyadh as Yemen fighting escalates",
+    "headline_fi": "Kaksi naista kuoli Riadissa taistelujen kärjistyessä Jemenissä",
+    "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 19:20"
+  },
+  {
+    "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+    "headline_fi": "Ukraina: Zelenskyy varoittaa suurista Venäjän iskuista ennen uutta vuotta",
+    "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-26 19:10"
+  },
+  {
+    "headline": "Serbia to hold presidential election",
+    "headline_fi": "Serbiassa järjestetään presidentinvaalit",
+    "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+    "source": "France 24",
+    "pub": "2026-12-26 19:00"
+  },
+  {
+    "headline": "Latest news bulletin | December 26th, 2026 – Evening",
+    "headline_fi": "Uusin uutistiedote |26. joulukuuta 2026 – ilta",
+    "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
+    "source": "Euronews",
+    "pub": "2026-12-26 19:00"
+  },
+  {
+    "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+    "headline_fi": "Ukraina: Yksi kuoli ja 13 haavoittui Kiovassa joulutauon päättyessä",
+    "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+    "source": "France 24",
+    "pub": "2026-12-26 18:58"
+  },
+  {
+    "headline": "Boko Haram attacks kill 56 in Chad",
+    "headline_fi": "Boko Haramin hyökkäykset tappavat 56 ihmistä Tšadissa",
+    "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+    "source": "France 24",
+    "pub": "2026-12-26 18:56"
+  },
+  {
     "headline": "Russians snap up new homes built on Ukraine 'graveyard'",
     "headline_fi": "Venäläiset hankkivat uusia koteja Ukrainan \"hautausmaalle\"",
     "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
@@ -141,21 +218,21 @@
   },
   {
     "headline": "Germany news: Avalanche warnings in place in Bavarian Alps",
-    "headline_fi": "Germany news: Avalanche warnings in place in Bavarian Alps",
+    "headline_fi": "Saksan uutiset: Baijerin Alpeilla on voimassa lumivyöryvaroitukset",
     "link": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-26 12:47"
   },
   {
     "headline": "Shots fired at German luxury spa: Man seriously injured – suspects at large",
-    "headline_fi": "Shots fired at German luxury spa: Man seriously injured – suspects at large",
+    "headline_fi": "Laukaukset saksalaisessa luksuskylpylässä: Mies loukkaantui vakavasti – epäiltyjä vapaana",
     "link": "https://www.euronews.com/2026/12/26/shots-fired-at-german-luxury-spa-man-seriously-injured-suspects-on-the-run",
     "source": "Euronews",
     "pub": "2026-12-26 12:22"
   },
   {
     "headline": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-    "headline_fi": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+    "headline_fi": "Hallituksen tietojen mukaan ebolaan kuolleiden määrä ylittää 7 000 ennätysepidemian puhkeamisen",
     "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
     "source": "France 24",
     "pub": "2026-12-26 12:12"
@@ -211,7 +288,7 @@
   },
   {
     "headline": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-    "headline_fi": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+    "headline_fi": "Tuhannet mielenosoittivat Bangladeshissa, kun syrjäytetty pääministeri Hasina aikoo palata maanpaosta",
     "link": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
     "source": "France 24",
     "pub": "2026-12-26 11:27"
@@ -252,13 +329,6 @@
     "pub": "2026-12-26 09:40"
   },
   {
-    "headline": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-    "headline_fi": "Ukraina: Venäjän ohjukset osuivat Kiovaan joulutauon päätyttyä",
-    "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-26 09:40"
-  },
-  {
     "headline": "Boko Haram attack kills more than 50 Chadian soldiers",
     "headline_fi": "Boko Haramin hyökkäyksessä kuoli yli 50 tšadilaista sotilasta",
     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
@@ -295,7 +365,7 @@
   },
   {
     "headline": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
-    "headline_fi": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
+    "headline_fi": "Ukrainan sota suorana: Venäjän iskut Kiovaan jättävät yli 3 000 asuinrakennusta ilman lämpöä",
     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
     "source": "France 24",
     "pub": "2026-12-26 08:05"
@@ -309,7 +379,7 @@
   },
   {
     "headline": "India news: Coal mine blast in Meghalaya kills 8",
-    "headline_fi": "India news: Coal mine blast in Meghalaya kills 8",
+    "headline_fi": "Intian uutiset: Hiilikaivoksessa Meghalayassa kuoli kahdeksan",
     "link": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-26 06:56"
@@ -341,13 +411,6 @@
     "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-25 20:50"
-  },
-  {
-    "headline": "Saudi pop music is thriving — but for the right reasons?",
-    "headline_fi": "Saudi-popmusiikki kukoistaa - mutta oikeista syistä?",
-    "link": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-25 20:30"
   },
   {
     "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
@@ -413,46 +476,11 @@
     "pub": "2026-12-25 17:12"
   },
   {
-    "headline": "Myanmar: Tense Christmas in Karen region",
-    "headline_fi": "Myanmar: Kireä joulu Karenin alueella",
-    "link": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-    "source": "France 24",
-    "pub": "2026-12-25 16:50"
-  },
-  {
-    "headline": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-    "headline_fi": "Suomi kutsuu Venäjän suurlähettilään \"vakavan ja poikkeuksellisen\" ilmatilan loukkauksen jälkeen",
-    "link": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-    "source": "France 24",
-    "pub": "2026-12-25 16:42"
-  },
-  {
     "headline": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
     "headline_fi": "Uzbekistanin presidentti kunnioittaa shakin maailmanmestaria Sindarovia ja asettaa vuosipuheessaan 430 miljardin euron BKT-tavoitteen",
     "link": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
     "source": "Euronews",
     "pub": "2026-12-25 16:42"
-  },
-  {
-    "headline": "Ndjili River overflows banks, causing landslides",
-    "headline_fi": "Ndjili-joki valuu yli rantojen aiheuttaen maanvyörymiä",
-    "link": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-    "source": "France 24",
-    "pub": "2026-12-25 15:54"
-  },
-  {
-    "headline": "Finland downed suspected Russian cruise missile, Stubb says",
-    "headline_fi": "Suomi ampui alas epäillyn venäläisen risteilyohjuksen, Stubb sanoo",
-    "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-25 15:45"
-  },
-  {
-    "headline": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-    "headline_fi": "Bangladesh valmistautuu mahdolliseen entisen pääministerin Sheikh Hasinan paluuseen",
-    "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-25 15:34"
   },
   {
     "headline": "Merlin Theatre hosts Hungary's largest Christmas food distribution",
@@ -462,25 +490,11 @@
     "pub": "2026-12-25 15:32"
   },
   {
-    "headline": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-    "headline_fi": "ISS:ltä Pariisin konserttisaleihin: Jotkut naiset, jotka tekivät historiaa vuonna 2026",
-    "link": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-    "source": "France 24",
-    "pub": "2026-12-25 14:50"
-  },
-  {
     "headline": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing",
     "headline_fi": "Paavi Leo XIV rukoilee Gazan, Sudanin ja Ukrainan puolesta perinteisessä joulusiunauksessa",
     "link": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
     "source": "Euronews",
     "pub": "2026-12-25 14:35"
-  },
-  {
-    "headline": "Pope seeks end to humanity's darkness",
-    "headline_fi": "Paavi etsii loppua ihmiskunnan pimeydelle",
-    "link": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-    "source": "France 24",
-    "pub": "2026-12-25 14:18"
   },
   {
     "headline": "EU and NATO condemn incursion by likely Russian missile into Finnish airspace",
@@ -509,34 +523,6 @@
     "link": "https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve",
     "source": "Euronews",
     "pub": "2026-12-25 11:59"
-  },
-  {
-    "headline": "Italy and UN partner on experimental vocational training programme for refugees",
-    "headline_fi": "Italia ja YK:n kumppani pakolaisten kokeellisessa ammatillisessa koulutusohjelmassa",
-    "link": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
-    "source": "Euronews",
-    "pub": "2026-12-25 11:21"
-  },
-  {
-    "headline": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
-    "headline_fi": "Tuhkarokkoepidemia Sveitsissä: 73 ihmistä karanteeniin, mukaan lukien yhdeksän vauvaa",
-    "link": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
-    "source": "Euronews",
-    "pub": "2026-12-25 11:13"
-  },
-  {
-    "headline": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
-    "headline_fi": "Kynttilöitä ja valkoisia ilmapalloja raunioissa: Venezuelalaiset surevat maanjäristyksen uhreja jouluna",
-    "link": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
-    "source": "Euronews",
-    "pub": "2026-12-25 11:03"
-  },
-  {
-    "headline": "Rosalía releases LUX world tour concert film just in time for Christmas",
-    "headline_fi": "Rosalía julkaisee LUX-maailmankiertueen konserttielokuvan juuri ennen joulua",
-    "link": "https://www.euronews.com/2026/12/25/rosalia-releases-lux-world-tour-concert-film-just-in-time-for-christmas",
-    "source": "Euronews",
-    "pub": "2026-12-25 10:50"
   },
   {
     "headline": "Why the AfD wants to unravel the COVID debate again",
@@ -894,13 +880,6 @@
     "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-13 21:29"
-  },
-  {
-    "headline": "Eastern Europe can teach Germany to adapt in times of crisis",
-    "headline_fi": "Itä-Eurooppa voi opettaa Saksan sopeutumaan kriisiaikoina",
-    "link": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-13 09:24"
   },
   {
     "headline": "FIFA Women's World Cup draw: USA face Sweden rematch",
