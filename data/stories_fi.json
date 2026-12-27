@@ -1,17 +1,66 @@
 [
   {
-    "headline": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
-    "headline_fi": "Äänestykset päättyivät Serbian presidentinvaaleissa, ja opiskelijoiden tukemaa ehdokasta pidetään suosikkina",
+    "headline": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+    "headline_fi": "Syrjäytynyt Bangladeshin pääministeri Sheikh Hasina aikoo palata maanpaosta kuolemantuomiosta huolimatta",
+    "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+    "source": "France 24",
+    "pub": "2026-12-28 01:43"
+  },
+  {
+    "headline": "Trump says he will not sign bill tightening AI chip export restrictions",
+    "headline_fi": "Trump sanoo, ettei hän allekirjoita lakia tekoälysirun vientirajoitusten tiukentamisesta",
+    "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+    "source": "France 24",
+    "pub": "2026-12-28 00:38"
+  },
+  {
+    "headline": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+    "headline_fi": "Trump aikoo kieltää rahansiirrot Yhdysvalloista Somaliaan väitetyillä yhteyksillä terrorismiin",
+    "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+    "source": "Euronews",
+    "pub": "2026-12-27 23:17"
+  },
+  {
+    "headline": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+    "headline_fi": "Venäjän iskuissa ainakin 12 kuoli Ukrainassa, kun naapurimaat raportoivat ilmatilan tunkeutumisesta",
+    "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+    "source": "France 24",
+    "pub": "2026-12-27 23:11"
+  },
+  {
+    "headline": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+    "headline_fi": "Serbian opiskelijoiden tukema Radomir Saičić saavutti ratkaisevan vaalivoiton",
+    "link": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
+    "source": "Euronews",
+    "pub": "2026-12-27 23:02"
+  },
+  {
+    "headline": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+    "headline_fi": "🔴Serbian opiskelijaliike julistaa ehdokas Radomir Saicicin voiton presidentinvaaleissa",
+    "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+    "source": "France 24",
+    "pub": "2026-12-27 22:41"
+  },
+  {
+    "headline": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+    "headline_fi": "Sudan julistaa Etiopian \"hyökkääjävaltioksi\" väitettyjen rajat ylittävien hyökkäysten vuoksi",
+    "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+    "source": "Euronews",
+    "pub": "2026-12-27 22:38"
+  },
+  {
+    "headline": "Serbia's student movement declares victory in presidential election",
+    "headline_fi": "Serbian opiskelijaliike julistaa voiton presidentinvaaleissa",
+    "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-27 22:31"
+  },
+  {
+    "headline": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+    "headline_fi": "Serbian opiskelijaliike julistaa ehdokas Radomir Saicic voiton presidentinvaaleissa",
     "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
     "source": "France 24",
     "pub": "2026-12-27 21:33"
-  },
-  {
-    "headline": "Serbia: Voting wraps up as country awaits new president",
-    "headline_fi": "Serbia: Äänestys päättyy, kun maa odottaa uutta presidenttiä",
-    "link": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-27 21:13"
   },
   {
     "headline": "Inside the student movement reshaping Serbia",
@@ -175,6 +224,13 @@
     "pub": "2026-12-27 13:00"
   },
   {
+    "headline": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
+    "headline_fi": "Hizbollah sanoo, että Israelin suorittamalla komentajan murhalla on \"vaaralliset seuraukset\" alueelle",
+    "link": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
+    "source": "France 24",
+    "pub": "2026-12-27 12:57"
+  },
+  {
     "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
     "headline_fi": "Bazar ei enää: Historiallinen Pariisin tavaratalo BHV sulkeutuu lopullisesti",
     "link": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
@@ -246,38 +302,31 @@
   },
   {
     "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-    "headline_fi": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+    "headline_fi": "Israel: Netanjahua kannattavat mielenosoittajat ottivat yhteen poliisin kanssa Tel Avivissa",
     "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-27 10:44"
   },
   {
     "headline": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-    "headline_fi": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+    "headline_fi": "Zelenskyy varoittaa mahdollisesta \"massiivisesta\" Venäjän hyökkäyksestä ennen uutta vuotta",
     "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
     "source": "Euronews",
     "pub": "2026-12-27 10:14"
   },
   {
     "headline": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
-    "headline_fi": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
+    "headline_fi": "Nostradamusin profetiat vuodelle 2027: tulipalo, taloudellinen romahdus ja poliittinen kuohunta",
     "link": "https://www.euronews.com/2026/12/27/nostradamus-prophecies-for-2027-fire-financial-crash-and-political-turmoil",
     "source": "Euronews",
     "pub": "2026-12-27 10:10"
   },
   {
     "headline": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
-    "headline_fi": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
+    "headline_fi": "Rasvan jäädytys \"CoolSculpting\" voi aiheuttaa harvinaisia ​​komplikaatioita, jotka saattavat vaatia leikkausta",
     "link": "https://www.euronews.com/2026/12/27/fat-freezing-coolsculpting-can-cause-rare-complications-that-may-require-surgery",
     "source": "Euronews",
     "pub": "2026-12-27 09:57"
-  },
-  {
-    "headline": "Serbia votes for new president in wake of deadly arms factory blast",
-    "headline_fi": "Serbia votes for new president in wake of deadly arms factory blast",
-    "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-    "source": "France 24",
-    "pub": "2026-12-27 09:54"
   },
   {
     "headline": "Lasting memories: Meet the French film fans giving old home movies a new lease of life",
@@ -288,17 +337,10 @@
   },
   {
     "headline": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-    "headline_fi": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+    "headline_fi": "Israel iskee siviileihin Libanonissa sen jälkeen, kun Hizbollahin vanhempi komentaja kuoli Israelin hyökkäyksessä",
     "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
     "source": "Euronews",
     "pub": "2026-12-27 09:00"
-  },
-  {
-    "headline": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-    "headline_fi": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-    "link": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
-    "source": "France 24",
-    "pub": "2026-12-27 08:49"
   },
   {
     "headline": "Israel kills Hezbollah chief of staff in strike south of Beirut",
@@ -313,13 +355,6 @@
     "link": "https://www.euronews.com/2026/12/27/russian-il-20-intercepted-over-baltic-by-polish-jets-from-malbork",
     "source": "Euronews",
     "pub": "2026-12-27 08:07"
-  },
-  {
-    "headline": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
-    "headline_fi": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
-    "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-    "source": "France 24",
-    "pub": "2026-12-27 08:03"
   },
   {
     "headline": "Taking down your Christmas tree? Here are five environmentally friendly ways to dispose of it",
@@ -376,20 +411,6 @@
     "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-27 01:28"
-  },
-  {
-    "headline": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-    "headline_fi": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-    "link": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-    "source": "France 24",
-    "pub": "2026-12-27 00:57"
-  },
-  {
-    "headline": "Thousands rally against Israel's new government, sparking clashes with police",
-    "headline_fi": "Thousands rally against Israel's new government, sparking clashes with police",
-    "link": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-    "source": "France 24",
-    "pub": "2026-12-26 23:11"
   },
   {
     "headline": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
@@ -544,20 +565,6 @@
     "link": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
     "source": "Euronews",
     "pub": "2026-12-26 11:11"
-  },
-  {
-    "headline": "Avalanche warning triggers road closures, cuts off Alpine towns",
-    "headline_fi": "Lumivyöryvaroitus sulkee tiet ja katkaisee alppikaupungit",
-    "link": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns",
-    "source": "Euronews",
-    "pub": "2026-12-26 11:03"
-  },
-  {
-    "headline": "Finland reports new suspected Russian plane violation after protest over downed missile",
-    "headline_fi": "Suomi ilmoitti uudesta epäillystä venäläisen lentokonerikkomuksesta pudotetun ohjuksen aiheuttaman mielenosoituksen jälkeen",
-    "link": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
-    "source": "Euronews",
-    "pub": "2026-12-26 09:46"
   },
   {
     "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
