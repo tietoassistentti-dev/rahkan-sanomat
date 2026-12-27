@@ -1,5 +1,19 @@
 [
   {
+    "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
+    "headline_fi": "Hezbollah blocks roads to Beirut airport, flights canceled",
+    "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-27 01:28"
+  },
+  {
+    "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+    "headline_fi": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+    "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+    "source": "France 24",
+    "pub": "2026-12-26 23:11"
+  },
+  {
     "headline": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
     "headline_fi": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
     "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
@@ -35,9 +49,9 @@
     "pub": "2026-12-26 20:17"
   },
   {
-    "headline": "Two women killed in Riyadh as Yemen fighting escalates",
-    "headline_fi": "Two women killed in Riyadh as Yemen fighting escalates",
-    "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+    "headline": "2 women killed in Riyadh as Yemen fighting escalates",
+    "headline_fi": "2 women killed in Riyadh as Yemen fighting escalates",
+    "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-26 19:20"
   },
@@ -364,8 +378,8 @@
     "pub": "2026-12-26 08:45"
   },
   {
-    "headline": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
-    "headline_fi": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
+    "headline": "Polish army says airspace breached by Russian drone",
+    "headline_fi": "Polish army says airspace breached by Russian drone",
     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
     "source": "France 24",
     "pub": "2026-12-26 08:05"
@@ -406,13 +420,6 @@
     "pub": "2026-12-25 21:36"
   },
   {
-    "headline": "Nigeria: Christmas Day stampede leaves many dead",
-    "headline_fi": "Nigeria: Christmas Day stampede leaves many dead",
-    "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-25 20:50"
-  },
-  {
     "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
     "headline_fi": "Falling birth rates: Russia's controversial anti-abortion drive",
     "link": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
@@ -439,13 +446,6 @@
     "link": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
     "source": "Euronews",
     "pub": "2026-12-25 19:00"
-  },
-  {
-    "headline": "Ex-PM Hasina plans to enter Bangladesh",
-    "headline_fi": "Ex-PM Hasina plans to enter Bangladesh",
-    "link": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-    "source": "France 24",
-    "pub": "2026-12-25 18:42"
   },
   {
     "headline": "Iberia cyberattack exposes passenger data in lost luggage system breach",
@@ -1083,19 +1083,5 @@
     "link": "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-29 07:16"
-  },
-  {
-    "headline": "Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors",
-    "headline_fi": "Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors",
-    "link": "https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-27 18:15"
-  },
-  {
-    "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-    "headline_fi": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-    "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-27 16:20"
   }
 ]
