@@ -1,5 +1,82 @@
 [
   {
+    "headline": "From longevity mirrors to robotic surgeons: The new tech changing healthcare in 2026",
+    "headline_fi": "Pitkäikäisistä peileistä robottikirurgeihin: uusi tekniikka muuttaa terveydenhuoltoa vuonna 2026",
+    "link": "https://www.euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026",
+    "source": "Euronews",
+    "pub": "2026-12-28 08:30"
+  },
+  {
+    "headline": "From record renewables to wildlife recoveries: The environmental wins of 2026",
+    "headline_fi": "Ennätyksellisistä uusiutuvista energialähteistä luonnonvaraisten eläinten hyödyntämiseen: Vuoden 2026 ympäristövoitot",
+    "link": "https://www.euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
+    "source": "Euronews",
+    "pub": "2026-12-28 08:02"
+  },
+  {
+    "headline": "Latest news bulletin | December 28th, 2026 – Morning",
+    "headline_fi": "Uusin uutistiedote |28. joulukuuta 2026 – Aamu",
+    "link": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-28 08:00"
+  },
+  {
+    "headline": "Two-litre-a-day water rule not for everyone as science reveals real body needs",
+    "headline_fi": "Kaksi litraa päivässä vettä ei sääntö kaikille, sillä tiede paljastaa kehon todelliset tarpeet",
+    "link": "https://www.euronews.com/2026/12/28/two-litre-a-day-water-rule-not-for-everyone-as-science-reveals-real-body-needs",
+    "source": "Euronews",
+    "pub": "2026-12-28 08:00"
+  },
+  {
+    "headline": "Trump refuses to sign chip export controls but lets them become law",
+    "headline_fi": "Trump kieltäytyy allekirjoittamasta siruvientivalvontaa, mutta antaa niiden tulla laiksi",
+    "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+    "source": "Euronews",
+    "pub": "2026-12-28 07:39"
+  },
+  {
+    "headline": "The elections and political battles that could shake markets in 2027",
+    "headline_fi": "Vaalit ja poliittiset taistelut, jotka voivat ravistaa markkinoita vuonna 2027",
+    "link": "https://www.euronews.com/2026/12/28/the-elections-and-political-battles-that-could-shake-markets-in-2027",
+    "source": "Euronews",
+    "pub": "2026-12-28 07:15"
+  },
+  {
+    "headline": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+    "headline_fi": "Intia-uutiset: Pankit kohtaavat kyberhyökkäyksiä, Saraswat Bankin uusin hitti",
+    "link": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-28 07:02"
+  },
+  {
+    "headline": "US: Trump rejects export controls bill on AI chips, but allows passage",
+    "headline_fi": "USA: Trump hylkää tekoälysirujen vientivalvontalaskun, mutta sallii niiden läpikulun",
+    "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-28 06:52"
+  },
+  {
+    "headline": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
+    "headline_fi": "Haiti estää kahta entistä presidenttiä ja surmatun johtajan leskeä osallistumasta vuoden 2027 vaaleihin",
+    "link": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
+    "source": "France 24",
+    "pub": "2026-12-28 05:49"
+  },
+  {
+    "headline": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+    "headline_fi": "Live: Etelä-Beirutissa räjähdykset, jotka johtuvat tehtaan kemiallisesta reaktiosta, Hizbollah kertoo",
+    "link": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+    "source": "France 24",
+    "pub": "2026-12-28 05:33"
+  },
+  {
+    "headline": "US lawmakers warn against military action in Cuba as fears of attack grow",
+    "headline_fi": "Yhdysvaltain lainsäätäjät varoittavat sotilaallisista toimista Kuubassa, koska hyökkäyspelot kasvavat",
+    "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+    "source": "France 24",
+    "pub": "2026-12-28 02:31"
+  },
+  {
     "headline": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
     "headline_fi": "Syrjäytynyt Bangladeshin pääministeri Sheikh Hasina aikoo palata maanpaosta kuolemantuomiosta huolimatta",
     "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
@@ -252,34 +329,6 @@
     "pub": "2026-12-27 12:36"
   },
   {
-    "headline": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
-    "headline_fi": "Ainakin 21 kuoli stadionin ihastuksesta ennen ranskalaisen räppärin Kamerunin konserttia",
-    "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-    "source": "France 24",
-    "pub": "2026-12-27 12:08"
-  },
-  {
-    "headline": "Prague: Swimmers brave chilly Czech river for a traditional race",
-    "headline_fi": "Praha: Uimarit rohkeasti viileässä Tšekin joessa perinteiseen kilpailuun",
-    "link": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
-    "source": "France 24",
-    "pub": "2026-12-27 11:55"
-  },
-  {
-    "headline": "Israel: Gadi Eisenkot holds emergency meeting",
-    "headline_fi": "Israel: Gadi Eisenkot pitää hätäkokouksen",
-    "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
-    "source": "France 24",
-    "pub": "2026-12-27 11:52"
-  },
-  {
-    "headline": "Pro-Netanyahu supporters clash with police, set fires",
-    "headline_fi": "Netanjahun kannattajat ottivat yhteen poliisin kanssa ja sytyttivät tulipaloja",
-    "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-    "source": "France 24",
-    "pub": "2026-12-27 11:51"
-  },
-  {
     "headline": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
     "headline_fi": "Etyj pääsi sopimukseen tulevasta puheenjohtajuudesta diplomaattisen umpikujan jälkeen",
     "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
@@ -292,13 +341,6 @@
     "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
     "source": "Euronews",
     "pub": "2026-12-27 11:39"
-  },
-  {
-    "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
-    "headline_fi": "Hizbollah vahvistaa esikuntapäällikön kuolleen Israelin iskussa",
-    "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
-    "source": "France 24",
-    "pub": "2026-12-27 11:31"
   },
   {
     "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
@@ -462,13 +504,6 @@
     "pub": "2026-12-26 18:03"
   },
   {
-    "headline": "Fact check: Did you fall for these viral fakes in 2026?",
-    "headline_fi": "Faktan tarkistus: Ihastutko näihin virusväärennöksiin vuonna 2026?",
-    "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-26 17:50"
-  },
-  {
     "headline": "Estonian fashion designer collaborates with painter to make Venice Biennale collection",
     "headline_fi": "Virolainen muotisuunnittelija tekee yhteistyössä taidemaalarin kanssa Venetsian biennaalikokoelman",
     "link": "https://www.euronews.com/2026/12/26/estonian-fashion-designer-collaborates-with-painter-to-make-venice-biennale-collection",
@@ -511,60 +546,11 @@
     "pub": "2026-12-26 15:34"
   },
   {
-    "headline": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-    "headline_fi": "Boko Haramin hyökkäys tappoi 56 tšadilaista sotilasta ja haavoittui 145",
-    "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-    "source": "Euronews",
-    "pub": "2026-12-26 15:09"
-  },
-  {
-    "headline": "Serbia holds presidential elections after factory blast and political shift",
-    "headline_fi": "Serbiassa järjestetään presidentinvaalit tehdasräjähdyksen ja poliittisen muutoksen jälkeen",
-    "link": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
-    "source": "Euronews",
-    "pub": "2026-12-26 13:37"
-  },
-  {
-    "headline": "Kazakhstan builds a new road link to strengthen China-Europe trade",
-    "headline_fi": "Kazakstan rakentaa uutta tieyhteyttä vahvistaakseen Kiinan ja Euroopan välistä kauppaa",
-    "link": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-    "source": "Euronews",
-    "pub": "2026-12-26 13:03"
-  },
-  {
-    "headline": "Latest news bulletin | December 26th, 2026 – Midday",
-    "headline_fi": "Uusin uutistiedote |26. joulukuuta 2026 – keskipäivä",
-    "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
-    "source": "Euronews",
-    "pub": "2026-12-26 13:00"
-  },
-  {
     "headline": "Far right in power: How Europe's parties compare to AfD",
     "headline_fi": "Vallan äärioikeisto: Euroopan puolueet verrattuna AfD:hen",
     "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-26 12:58"
-  },
-  {
-    "headline": "Shots fired at German luxury spa: Man seriously injured – suspects at large",
-    "headline_fi": "Laukaukset saksalaisessa luksuskylpylässä: Mies loukkaantui vakavasti – epäiltyjä vapaana",
-    "link": "https://www.euronews.com/2026/12/26/shots-fired-at-german-luxury-spa-man-seriously-injured-suspects-on-the-run",
-    "source": "Euronews",
-    "pub": "2026-12-26 12:22"
-  },
-  {
-    "headline": "Phlegraean Fields swarm: 127 earthquakes in under 17 hours near Naples",
-    "headline_fi": "Phlegraean Fields -parvi: 127 maanjäristystä alle 17 tunnissa Napolin lähellä",
-    "link": "https://www.euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples",
-    "source": "Euronews",
-    "pub": "2026-12-26 11:46"
-  },
-  {
-    "headline": "Pro-reunification parties agree to form new 'government' in northern Cyprus",
-    "headline_fi": "Yhdistymistä kannattavat puolueet sopivat uuden \"hallituksen\" muodostamisesta Pohjois-Kyprokselle",
-    "link": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
-    "source": "Euronews",
-    "pub": "2026-12-26 11:11"
   },
   {
     "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
@@ -922,13 +908,6 @@
     "link": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-14 07:38"
-  },
-  {
-    "headline": "Serbian prosecutors probe deadly blast at explosives factory",
-    "headline_fi": "Serbian syyttäjät tutkivat tappavaa räjähdystä räjähdetehtaalla",
-    "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-13 21:29"
   },
   {
     "headline": "FIFA Women's World Cup draw: USA face Sweden rematch",
