@@ -1,10 +1,108 @@
 [
   {
+    "headline": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+    "headline_fi": "Terveysministeriön mukaan Gazan kaistalla kuolleita on 75 000",
+    "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+    "source": "France 24",
+    "pub": "2026-12-29 02:47"
+  },
+  {
+    "headline": "Sudan clashes with Ethiopia over RSF cross border attacks",
+    "headline_fi": "Sudan otti yhteen Etiopian kanssa RSF:n rajat ylittävistä hyökkäyksistä",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+    "source": "France 24",
+    "pub": "2026-12-29 02:38"
+  },
+  {
+    "headline": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+    "headline_fi": "Slovakia torjui EU27:n julkilausuman, jossa vaaditaan pidättymistä Kuubassa",
+    "link": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
+    "source": "Euronews",
+    "pub": "2026-12-29 01:00"
+  },
+  {
+    "headline": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
+    "headline_fi": "\"Kädet pois Kuubasta\": Mielenosoittajat kokoontuvat ympäri Eurooppaa protestoimaan Yhdysvaltojen iskuja vastaan ​​Havannassa",
+    "link": "https://www.euronews.com/2026/12/28/hands-off-cuba-demonstrators-gather-across-europe-to-protest-us-strikes-on-havana",
+    "source": "Euronews",
+    "pub": "2026-12-28 23:27"
+  },
+  {
+    "headline": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+    "headline_fi": "\"Mikä on suunnitelma?\": Jopa Trumpin liittolaiset ovat väsyneitä uuteen ulkomaiseen interventioon Kuubassa",
+    "link": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+    "source": "France 24",
+    "pub": "2026-12-28 22:29"
+  },
+  {
+    "headline": "Outcry as 90-year-old faces eviction from Lisbon home where she has lived for over 60 years",
+    "headline_fi": "Huippu, kun 90-vuotiasta uhkaa häätö Lissabonin kodista, jossa hän on asunut yli 60 vuotta",
+    "link": "https://www.euronews.com/2026/12/28/outcry-as-90-year-old-faces-eviction-from-lisbon-home-where-she-has-lived-for-over-60-year",
+    "source": "Euronews",
+    "pub": "2026-12-28 22:16"
+  },
+  {
+    "headline": "11-storey building collapses onto busy Istanbul highway",
+    "headline_fi": "11-kerroksinen rakennus romahti vilkkaalle Istanbulin moottoritielle",
+    "link": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+    "source": "Euronews",
+    "pub": "2026-12-28 21:44"
+  },
+  {
+    "headline": "Putin 'apologizes' to Finland for Russian missile incursion",
+    "headline_fi": "Putin pyytää Suomelta anteeksi Venäjän ohjushyökkäystä",
+    "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-28 21:26"
+  },
+  {
+    "headline": "Thousands rally in Europe against US strikes on Cuba",
+    "headline_fi": "Tuhannet osoittivat mieltään Euroopassa Yhdysvaltain Kuubaan kohdistamia iskuja vastaan",
+    "link": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+    "source": "France 24",
+    "pub": "2026-12-28 21:19"
+  },
+  {
+    "headline": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+    "headline_fi": "Roomassa ja Berliinissä on mielenosoituksia Yhdysvaltain Kuubaan kohdistamien iskujen johdosta",
+    "link": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+    "source": "Euronews",
+    "pub": "2026-12-28 21:10"
+  },
+  {
+    "headline": "Leverkusen apartment building collapse leaves at least two dead",
+    "headline_fi": "Leverkusenin kerrostalon romahdus kuoli ainakin kaksi",
+    "link": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead",
+    "source": "Euronews",
+    "pub": "2026-12-28 20:59"
+  },
+  {
+    "headline": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+    "headline_fi": "Kamerun: Kuolonuhrien määrä nousi 21:een ranskalaisen rap-tähden konserttia edeltävänä väkijoukkoon",
+    "link": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+    "source": "Euronews",
+    "pub": "2026-12-28 20:58"
+  },
+  {
+    "headline": "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says",
+    "headline_fi": "Putin syyttää Suomen ohjushyökkäyksestä \"teknistä vikaa\", Suomen presidentti sanoo",
+    "link": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says",
+    "source": "Euronews",
+    "pub": "2026-12-28 19:54"
+  },
+  {
     "headline": "Why South Korea's students have lost faith in another leader",
     "headline_fi": "Miksi Etelä-Korean opiskelijat ovat menettäneet uskonsa toiseen johtajaan",
     "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-28 19:38"
+  },
+  {
+    "headline": "Trump gives shifting justifications for Cuba strikes",
+    "headline_fi": "Trump antaa vaihtelevia perusteluja Kuuban iskuille",
+    "link": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+    "source": "France 24",
+    "pub": "2026-12-28 19:15"
   },
   {
     "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
@@ -141,42 +239,42 @@
   },
   {
     "headline": "Serbia election: Who is Radomir Saicic, the declared winner?",
-    "headline_fi": "Serbia election: Who is Radomir Saicic, the declared winner?",
+    "headline_fi": "Serbian vaalit: Kuka on voittaja Radomir Saicic?",
     "link": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
     "source": "France 24",
     "pub": "2026-12-28 17:06"
   },
   {
     "headline": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
-    "headline_fi": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
+    "headline_fi": "Miamin kuubalainen diaspora kokoontuu tukemaan Trumpia Yhdysvaltojen iskujen jälkeen Kuubaan",
     "link": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba",
     "source": "France 24",
     "pub": "2026-12-28 17:04"
   },
   {
     "headline": "US launches long-threatened attack on Cuban military targets",
-    "headline_fi": "US launches long-threatened attack on Cuban military targets",
+    "headline_fi": "Yhdysvallat on aloittanut pitkään uhatun hyökkäyksen Kuuban sotilaskohteisiin",
     "link": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
     "source": "France 24",
     "pub": "2026-12-28 17:02"
   },
   {
     "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-    "headline_fi": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+    "headline_fi": "Venäläiset yön ylittävät lakot ovat tappaneet ainakin neljä Ukrainassa ja aiheuttaneet sähkökatkon Kiovassa",
     "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
     "source": "Euronews",
     "pub": "2026-12-28 16:56"
   },
   {
     "headline": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
-    "headline_fi": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
+    "headline_fi": "Väkijoukot Miamin Little Havannassa juhlivat Yhdysvaltain sotilasiskuja Kuubaan",
     "link": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
     "source": "Euronews",
     "pub": "2026-12-28 16:54"
   },
   {
     "headline": "🔴 Follow live: Trump holds press conference after US military strikes on Havana",
-    "headline_fi": "🔴 Follow live: Trump holds press conference after US military strikes on Havana",
+    "headline_fi": "🔴 Seuraa suoraa lähetystä: Trump pitää lehdistötilaisuuden Yhdysvaltain sotilasiskujen jälkeen Havannassa",
     "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
     "source": "France 24",
     "pub": "2026-12-28 16:49"
@@ -231,13 +329,6 @@
     "pub": "2026-12-28 15:47"
   },
   {
-    "headline": "US strikes Cuba, warns against retaliation",
-    "headline_fi": "US strikes Cuba, warns against retaliation",
-    "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
-    "source": "France 24",
-    "pub": "2026-12-28 15:33"
-  },
-  {
     "headline": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
     "headline_fi": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
     "link": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
@@ -257,13 +348,6 @@
     "link": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent",
     "source": "Euronews",
     "pub": "2026-12-28 14:07"
-  },
-  {
-    "headline": "US strikes on Cuba: The situation on the ground",
-    "headline_fi": "US strikes on Cuba: The situation on the ground",
-    "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-    "source": "France 24",
-    "pub": "2026-12-28 14:05"
   },
   {
     "headline": "Debate: How strong is Europe heading into 2027?",
@@ -341,20 +425,6 @@
     "link": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-midday",
     "source": "Euronews",
     "pub": "2026-12-28 13:00"
-  },
-  {
-    "headline": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-    "headline_fi": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-    "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-    "source": "France 24",
-    "pub": "2026-12-28 12:35"
-  },
-  {
-    "headline": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-    "headline_fi": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-    "link": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-    "source": "France 24",
-    "pub": "2026-12-28 12:17"
   },
   {
     "headline": "Italy's Iride constellation adds six radar satellites launched from Kourou",
@@ -511,13 +581,6 @@
     "pub": "2026-12-28 07:39"
   },
   {
-    "headline": "The elections and political battles that could shake markets in 2027",
-    "headline_fi": "Vaalit ja poliittiset taistelut, jotka voivat ravistaa markkinoita vuonna 2027",
-    "link": "https://www.euronews.com/2026/12/28/the-elections-and-political-battles-that-could-shake-markets-in-2027",
-    "source": "Euronews",
-    "pub": "2026-12-28 07:15"
-  },
-  {
     "headline": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
     "headline_fi": "Intia-uutiset: Pankit kohtaavat kyberhyökkäyksiä, Saraswat Bankin uusin hitti",
     "link": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
@@ -532,46 +595,11 @@
     "pub": "2026-12-28 06:52"
   },
   {
-    "headline": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
-    "headline_fi": "Trump aikoo kieltää rahansiirrot Yhdysvalloista Somaliaan väitetyillä yhteyksillä terrorismiin",
-    "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-    "source": "Euronews",
-    "pub": "2026-12-27 23:17"
-  },
-  {
-    "headline": "Serbia's student-backed Radomir Saičić claims decisive election victory",
-    "headline_fi": "Serbian opiskelijoiden tukema Radomir Saičić saavutti ratkaisevan vaalivoiton",
-    "link": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
-    "source": "Euronews",
-    "pub": "2026-12-27 23:02"
-  },
-  {
-    "headline": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
-    "headline_fi": "Sudan julistaa Etiopian \"hyökkääjävaltioksi\" väitettyjen rajat ylittävien hyökkäysten vuoksi",
-    "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-    "source": "Euronews",
-    "pub": "2026-12-27 22:38"
-  },
-  {
     "headline": "Serbia's student movement declares victory in presidential election",
     "headline_fi": "Serbian opiskelijaliike julistaa voiton presidentinvaaleissa",
     "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-27 22:31"
-  },
-  {
-    "headline": "WWII explosives found in Toruń, Poland; nearly one tonne discovered, residents evacuated",
-    "headline_fi": "Toisen maailmansodan räjähteitä löydettiin Puolan Toruńista;Lähes yksi tonni löydetty, asukkaat evakuoitiin",
-    "link": "https://www.euronews.com/2026/12/27/wwii-explosives-found-in-torun-poland-nearly-one-tonne-discovered-residents-evacuated",
-    "source": "Euronews",
-    "pub": "2026-12-27 21:02"
-  },
-  {
-    "headline": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-    "headline_fi": "VodafoneThree joutui kyberhyökkäyksen kohteeksi, koska Yhdistyneessä kuningaskunnassa on edessään tietoturvaloukkausten ennätysvuosi",
-    "link": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-    "source": "Euronews",
-    "pub": "2026-12-27 20:01"
   },
   {
     "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
@@ -581,32 +609,11 @@
     "pub": "2026-12-27 19:38"
   },
   {
-    "headline": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-    "headline_fi": "Ebola-epidemia vaati yli 7 000 ihmishenkeä lähes 14 000 tapauksesta Kongon demokraattisessa tasavallassa",
-    "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-    "source": "Euronews",
-    "pub": "2026-12-27 19:22"
-  },
-  {
     "headline": "Cameroon: Many killed in Tiakola concert crush",
     "headline_fi": "Kamerun: Monia kuoli Tiakolan konserttiihastuksessa",
     "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-27 19:10"
-  },
-  {
-    "headline": "Latest news bulletin | December 27th, 2026 – Evening",
-    "headline_fi": "Uusin uutistiedote |27. joulukuuta 2026 – ilta",
-    "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
-    "source": "Euronews",
-    "pub": "2026-12-27 19:00"
-  },
-  {
-    "headline": "Germany news: Police probe homophobic attack at Berlin bar",
-    "headline_fi": "Saksan uutiset: Poliisi tutki homofobista hyökkäystä Berliinin baarissa",
-    "link": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-27 15:53"
   },
   {
     "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
@@ -1139,12 +1146,5 @@
     "link": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-11-30 14:35"
-  },
-  {
-    "headline": "How East Germany turbocharged Vietnam's coffee industry",
-    "headline_fi": "Kuinka Itä-Saksa turboaa Vietnamin kahviteollisuutta",
-    "link": "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-29 07:16"
   }
 ]
