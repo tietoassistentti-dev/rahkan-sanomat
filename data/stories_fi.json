@@ -1,5 +1,75 @@
 [
   {
+    "headline": "Trump plans to ban money transfers from the US to Somalia",
+    "headline_fi": "Trump aikoo kieltää rahansiirrot Yhdysvalloista Somaliaan",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+    "source": "France 24",
+    "pub": "2026-12-29 23:44"
+  },
+  {
+    "headline": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+    "headline_fi": "Espanjan verovirasto joutuu uuteen tietomurtoon, joka paljastaa veronmaksajien tiedot",
+    "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+    "source": "Euronews",
+    "pub": "2026-12-29 23:25"
+  },
+  {
+    "headline": "Nigeria: ADC appeals ruling against presidential candidate",
+    "headline_fi": "Nigeria: ADC valittaa presidenttiehdokkaasta annetusta päätöksestä",
+    "link": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-29 23:22"
+  },
+  {
+    "headline": "Ukraine's reliance on Starlink a 'significant warning', drone chief says",
+    "headline_fi": "Ukrainan luottaminen Starlinkiin on \"merkittävä varoitus\", dronepäällikkö sanoo",
+    "link": "https://www.euronews.com/2026/12/29/ukraines-reliance-on-starlink-a-significant-warning-drone-commander-says",
+    "source": "Euronews",
+    "pub": "2026-12-29 23:17"
+  },
+  {
+    "headline": "By attacking Cuba, what is Trump trying to achieve?",
+    "headline_fi": "Mitä Trump yrittää saavuttaa hyökkäämällä Kuubaan?",
+    "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-29 23:04"
+  },
+  {
+    "headline": "Drug trafficker disappears after court error forces release from French prison: reports",
+    "headline_fi": "Huumeiden salakuljettaja katoaa, kun oikeuden virhe pakotti vapautumaan Ranskan vankilasta: raportit",
+    "link": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
+    "source": "Euronews",
+    "pub": "2026-12-29 22:25"
+  },
+  {
+    "headline": "After sweeping victories, Serbia's Student List must now get to work",
+    "headline_fi": "Lakaisevien voittojen jälkeen Serbian opiskelijaluettelon on nyt alettava toimia",
+    "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-29 22:04"
+  },
+  {
+    "headline": "Dutch shoppers cross German border to buy fireworks despite nationwide ban",
+    "headline_fi": "Hollantilaiset ostajat ylittävät Saksan rajan ostaakseen ilotulitteita valtakunnallisesta kiellosta huolimatta",
+    "link": "https://www.euronews.com/2026/12/29/dutch-shoppers-cross-german-border-to-buy-fireworks-despite-nationwide-ban",
+    "source": "Euronews",
+    "pub": "2026-12-29 22:02"
+  },
+  {
+    "headline": "Historic French paper mill keeps centuries-old craft alive",
+    "headline_fi": "Historiallinen ranskalainen paperitehdas pitää vuosisatoja vanhat käsityöt elossa",
+    "link": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
+    "source": "Euronews",
+    "pub": "2026-12-29 21:48"
+  },
+  {
+    "headline": "Cuba warns UN Security Council that US strikes threaten regional security",
+    "headline_fi": "Kuuba varoittaa YK:n turvallisuusneuvostoa, että Yhdysvaltain iskut uhkaavat alueellista turvallisuutta",
+    "link": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+    "source": "France 24",
+    "pub": "2026-12-29 20:50"
+  },
+  {
     "headline": "In pictures: How France's youth movement sparked protests across Europe",
     "headline_fi": "Kuvissa: Kuinka Ranskan nuorisoliike herätti protesteja kaikkialla Euroopassa",
     "link": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
@@ -119,7 +189,7 @@
     "pub": "2026-12-29 17:51"
   },
   {
-    "headline": "Cuba : Protests against US strikes held around the world",
+    "headline": "Cuba: Protests against US strikes held around the world",
     "headline_fi": "Kuuba: Mielenosoituksia Yhdysvaltojen iskuja vastaan ​​ympäri maailmaa",
     "link": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
     "source": "France 24",
@@ -141,63 +211,63 @@
   },
   {
     "headline": "Spain's King Felipe asks conservative leader Feijoo to form government",
-    "headline_fi": "Spain's King Felipe asks conservative leader Feijoo to form government",
+    "headline_fi": "Espanjan kuningas Felipe pyytää konservatiivien johtajaa Feijoota hallituksen muodostamiseen",
     "link": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 17:07"
   },
   {
     "headline": "From wildfires to floods: The growing cost of the climate crisis",
-    "headline_fi": "From wildfires to floods: The growing cost of the climate crisis",
+    "headline_fi": "Maastopaloista tulviin: Ilmastokriisin kasvavat kustannukset",
     "link": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
     "source": "France 24",
     "pub": "2026-12-29 16:49"
   },
   {
     "headline": "Russian strikes kill three in battered southern Ukrainian city",
-    "headline_fi": "Russian strikes kill three in battered southern Ukrainian city",
+    "headline_fi": "Venäjän iskuissa kuoli kolme kolhiintunutta kaupunkia Etelä-Ukrainassa",
     "link": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
     "source": "France 24",
     "pub": "2026-12-29 16:47"
   },
   {
-    "headline": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-    "headline_fi": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+    "headline": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+    "headline_fi": "Venäjän iskut Ukrainan Zaporizhzhiaan tappoivat useita ennen toisen loman tulitaukoa",
     "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
     "source": "France 24",
     "pub": "2026-12-29 16:43"
   },
   {
     "headline": "Spain's King Felipe VI asks conservative leader Feijóo to form government",
-    "headline_fi": "Spain's King Felipe VI asks conservative leader Feijóo to form government",
+    "headline_fi": "Espanjan kuningas Felipe VI pyytää konservatiivien johtajaa Feijóota muodostamaan hallitus",
     "link": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government",
     "source": "Euronews",
     "pub": "2026-12-29 16:42"
   },
   {
     "headline": "Greece investigates four basketball referees as part of undeclared assets probe",
-    "headline_fi": "Greece investigates four basketball referees as part of undeclared assets probe",
+    "headline_fi": "Kreikka tutkii neljää koripallotuomaria osana pimeän omaisuuden tutkintaa",
     "link": "https://www.euronews.com/2026/12/29/greece-investigates-four-basketball-referees-as-part-of-undeclared-assets-probe",
     "source": "Euronews",
     "pub": "2026-12-29 16:04"
   },
   {
     "headline": "Greece to enforce social media ban for under-15s from January 2027",
-    "headline_fi": "Greece to enforce social media ban for under-15s from January 2027",
+    "headline_fi": "Kreikka ottaa käyttöön alle 15-vuotiaiden sosiaalisen median kiellon tammikuusta 2027 alkaen",
     "link": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
     "source": "Euronews",
     "pub": "2026-12-29 15:43"
   },
   {
     "headline": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
-    "headline_fi": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
+    "headline_fi": "Yli 5 700 siirtolaista kuoli yrittäessään päästä Espanjaan vuonna 2026, Caminando Fronteras sanoo",
     "link": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says",
     "source": "Euronews",
     "pub": "2026-12-29 15:18"
   },
   {
     "headline": "5 Santander X  businesses developing solutions across industries",
-    "headline_fi": "5 Santander X  businesses developing solutions across industries",
+    "headline_fi": "5 Santander X -yritystä kehittävät ratkaisuja eri toimialoilla",
     "link": "https://www.euronews.com/2026/12/29/5-santander-x-businesses-developing-solutions-across-industries",
     "source": "Euronews",
     "pub": "2026-12-29 14:53"
@@ -292,20 +362,6 @@
     "link": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
     "source": "France 24",
     "pub": "2026-12-29 13:39"
-  },
-  {
-    "headline": "Is the US attack on Cuba legal? Trump faces mounting questions",
-    "headline_fi": "Is the US attack on Cuba legal? Trump faces mounting questions",
-    "link": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
-    "source": "France 24",
-    "pub": "2026-12-29 13:37"
-  },
-  {
-    "headline": "Cuban diaspora in Miami celebrates US strikes on Havana",
-    "headline_fi": "Cuban diaspora in Miami celebrates US strikes on Havana",
-    "link": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
-    "source": "France 24",
-    "pub": "2026-12-29 13:37"
   },
   {
     "headline": "Latest news bulletin | December 29th, 2026 – Midday",
@@ -469,39 +525,11 @@
     "pub": "2026-12-29 08:00"
   },
   {
-    "headline": "What’s new in Europe in 2027: Reasons to visit basically every country on the continent",
-    "headline_fi": "Mitä uutta Euroopassa vuonna 2027: Syitä vierailla periaatteessa jokaisessa mantereen maassa",
-    "link": "https://www.euronews.com/2026/12/29/whats-new-in-europe-in-2027-reasons-to-visit-basically-every-country-on-the-continent",
-    "source": "Euronews",
-    "pub": "2026-12-29 08:00"
-  },
-  {
-    "headline": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-    "headline_fi": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-    "link": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
-    "source": "Euronews",
-    "pub": "2026-12-29 06:52"
-  },
-  {
     "headline": "US: Powerful storm kills several people on East Coast",
     "headline_fi": "US: Powerful storm kills several people on East Coast",
     "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 05:53"
-  },
-  {
-    "headline": "Slovakia blocks EU27 statement calling for restraint in Cuba",
-    "headline_fi": "Slovakia torjui EU27:n julkilausuman, jossa vaaditaan pidättymistä Kuubassa",
-    "link": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
-    "source": "Euronews",
-    "pub": "2026-12-29 01:00"
-  },
-  {
-    "headline": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
-    "headline_fi": "\"Kädet pois Kuubasta\": Mielenosoittajat kokoontuvat ympäri Eurooppaa protestoimaan Yhdysvaltojen iskuja vastaan ​​Havannassa",
-    "link": "https://www.euronews.com/2026/12/28/hands-off-cuba-demonstrators-gather-across-europe-to-protest-us-strikes-on-havana",
-    "source": "Euronews",
-    "pub": "2026-12-28 23:27"
   },
   {
     "headline": "Putin 'apologizes' to Finland for Russian missile incursion",
@@ -523,13 +551,6 @@
     "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-28 18:33"
-  },
-  {
-    "headline": "Can Africa build its own humanoid robots?",
-    "headline_fi": "Can Africa build its own humanoid robots?",
-    "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-28 16:09"
   },
   {
     "headline": "Debate: How strong is Europe heading into 2027?",
