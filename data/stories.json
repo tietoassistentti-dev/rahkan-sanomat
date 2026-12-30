@@ -1,5 +1,404 @@
 [
   {
+    "headline": "Kazakhstan in 2026: New Constitution, billions in investment and a growing economy",
+    "headline_fi": "Kazakhstan in 2026: New Constitution, billions in investment and a growing economy",
+    "link": "https://www.euronews.com/2026/12/30/kazakhstan-in-2026-new-constitution-billions-in-investment-and-a-growing-economy",
+    "source": "Euronews",
+    "pub": "2026-12-30 17:04"
+  },
+  {
+    "headline": "Polymarket bets on US attack on Cuba raise suspicions of military leaks",
+    "headline_fi": "Polymarket bets on US attack on Cuba raise suspicions of military leaks",
+    "link": "https://www.euronews.com/2026/12/30/prediction-market-bets-on-us-attack-on-cuba-draw-scrutiny-over-possible-leaks",
+    "source": "Euronews",
+    "pub": "2026-12-30 16:50"
+  },
+  {
+    "headline": "Russia and Ukraine exchange 700 prisoners of war ahead of New Year truce",
+    "headline_fi": "Russia and Ukraine exchange 700 prisoners of war ahead of New Year truce",
+    "link": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+    "source": "Euronews",
+    "pub": "2026-12-30 16:36"
+  },
+  {
+    "headline": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+    "headline_fi": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+    "link": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 16:33"
+  },
+  {
+    "headline": "Russia and Ukraine POW exchange underway in Belarus",
+    "headline_fi": "Russia and Ukraine POW exchange underway in Belarus",
+    "link": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 16:22"
+  },
+  {
+    "headline": "EU boosts funding to €1.85 billion in global race to attract scientific talent",
+    "headline_fi": "EU boosts funding to €1.85 billion in global race to attract scientific talent",
+    "link": "https://www.euronews.com/2026/12/30/eu-boosts-funding-185-billion-global-race-scientific-talent",
+    "source": "Euronews",
+    "pub": "2026-12-30 16:16"
+  },
+  {
+    "headline": "Legal experts say US strikes on Cuba may be unconstitutional",
+    "headline_fi": "Legal experts say US strikes on Cuba may be unconstitutional",
+    "link": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional",
+    "source": "France 24",
+    "pub": "2026-12-30 16:14"
+  },
+  {
+    "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+    "headline_fi": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+    "link": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+    "source": "France 24",
+    "pub": "2026-12-30 16:12"
+  },
+  {
+    "headline": "Real threat or bluff?: What images of alleged Cuban drones shared by Trump reveal",
+    "headline_fi": "Real threat or bluff?: What images of alleged Cuban drones shared by Trump reveal",
+    "link": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
+    "source": "France 24",
+    "pub": "2026-12-30 15:43"
+  },
+  {
+    "headline": "China embraces the skiing boom",
+    "headline_fi": "China embraces the skiing boom",
+    "link": "https://www.france24.com/en/china-embraces-the-skiing-boom",
+    "source": "France 24",
+    "pub": "2026-12-30 15:37"
+  },
+  {
+    "headline": "Social media bans for children: Which European countries are introducing restrictions in 2027?",
+    "headline_fi": "Social media bans for children: Which European countries are introducing restrictions in 2027?",
+    "link": "https://www.euronews.com/2026/12/30/social-media-bans-children-european-countries-restrictions-2027",
+    "source": "Euronews",
+    "pub": "2026-12-30 15:36"
+  },
+  {
+    "headline": "US strikes on Cuba draw African criticism",
+    "headline_fi": "US strikes on Cuba draw African criticism",
+    "link": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 15:29"
+  },
+  {
+    "headline": "Pope Leo urges US and Cuba to end conflict through dialogue",
+    "headline_fi": "Pope Leo urges US and Cuba to end conflict through dialogue",
+    "link": "https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 14:58"
+  },
+  {
+    "headline": "Pakistan's music finds listeners beyond political borders",
+    "headline_fi": "Pakistan's music finds listeners beyond political borders",
+    "link": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 14:51"
+  },
+  {
+    "headline": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+    "headline_fi": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+    "link": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty",
+    "source": "Euronews",
+    "pub": "2026-12-30 14:49"
+  },
+  {
+    "headline": "Picture perfect: Getty Images picks the celebrity photos that defined 2026",
+    "headline_fi": "Picture perfect: Getty Images picks the celebrity photos that defined 2026",
+    "link": "https://www.euronews.com/2026/12/30/picture-perfect-getty-images-picks-the-celebrity-photos-that-defined-2026",
+    "source": "Euronews",
+    "pub": "2026-12-30 14:15"
+  },
+  {
+    "headline": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
+    "headline_fi": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
+    "link": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+    "source": "France 24",
+    "pub": "2026-12-30 14:08"
+  },
+  {
+    "headline": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+    "headline_fi": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+    "link": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
+    "source": "Euronews",
+    "pub": "2026-12-30 14:04"
+  },
+  {
+    "headline": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+    "headline_fi": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+    "link": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+    "source": "France 24",
+    "pub": "2026-12-30 13:46"
+  },
+  {
+    "headline": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+    "headline_fi": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+    "link": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+    "source": "Euronews",
+    "pub": "2026-12-30 13:46"
+  },
+  {
+    "headline": "Trump’s Cuba strike: Growing doubts over weapons claims",
+    "headline_fi": "Trump’s Cuba strike: Growing doubts over weapons claims",
+    "link": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+    "source": "France 24",
+    "pub": "2026-12-30 13:38"
+  },
+  {
+    "headline": "Russian barrage hits Ukraine hours before New Year truce",
+    "headline_fi": "Russian barrage hits Ukraine hours before New Year truce",
+    "link": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+    "source": "France 24",
+    "pub": "2026-12-30 13:37"
+  },
+  {
+    "headline": "20 years after Saddam Hussein: Iraq still struggling to find political and economic stability",
+    "headline_fi": "20 years after Saddam Hussein: Iraq still struggling to find political and economic stability",
+    "link": "https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability",
+    "source": "France 24",
+    "pub": "2026-12-30 13:36"
+  },
+  {
+    "headline": "Air Europa halts Madrid-Havana flights until 4 January after US airstrikes on Cuba",
+    "headline_fi": "Air Europa halts Madrid-Havana flights until 4 January after US airstrikes on Cuba",
+    "link": "https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba",
+    "source": "Euronews",
+    "pub": "2026-12-30 13:36"
+  },
+  {
+    "headline": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+    "headline_fi": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+    "link": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+    "source": "France 24",
+    "pub": "2026-12-30 13:35"
+  },
+  {
+    "headline": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
+    "headline_fi": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
+    "link": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
+    "source": "France 24",
+    "pub": "2026-12-30 13:34"
+  },
+  {
+    "headline": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+    "headline_fi": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+    "link": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 13:30"
+  },
+  {
+    "headline": "US case for Cuba strike echoes the war on Iraq, Cuba's ambassador tells Euronews",
+    "headline_fi": "US case for Cuba strike echoes the war on Iraq, Cuba's ambassador tells Euronews",
+    "link": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews",
+    "source": "Euronews",
+    "pub": "2026-12-30 13:08"
+  },
+  {
+    "headline": "Latest news bulletin | December 30th, 2026 – Midday",
+    "headline_fi": "Latest news bulletin | December 30th, 2026 – Midday",
+    "link": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday",
+    "source": "Euronews",
+    "pub": "2026-12-30 13:00"
+  },
+  {
+    "headline": "Turkey removes Russian S-400s in major step towards ending US dispute",
+    "headline_fi": "Turkey removes Russian S-400s in major step towards ending US dispute",
+    "link": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+    "source": "France 24",
+    "pub": "2026-12-30 12:57"
+  },
+  {
+    "headline": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+    "headline_fi": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+    "link": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 12:24"
+  },
+  {
+    "headline": "'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai",
+    "headline_fi": "'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai",
+    "link": "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s",
+    "source": "Euronews",
+    "pub": "2026-12-30 12:08"
+  },
+  {
+    "headline": "Google's Gemini AI code stolen by unknown hacker",
+    "headline_fi": "Google's Gemini AI code stolen by unknown hacker",
+    "link": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 12:06"
+  },
+  {
+    "headline": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
+    "headline_fi": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
+    "link": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+    "source": "Euronews",
+    "pub": "2026-12-30 11:57"
+  },
+  {
+    "headline": "‘Our alliance goes beyond Trump,’ Canadian ambassador to the EU tells On the Record",
+    "headline_fi": "‘Our alliance goes beyond Trump,’ Canadian ambassador to the EU tells On the Record",
+    "link": "https://www.euronews.com/2026/12/30/our-alliance-goes-beyond-trump-canadian-ambassador-to-the-eu-tells-on-the-record",
+    "source": "Euronews",
+    "pub": "2026-12-30 11:55"
+  },
+  {
+    "headline": "Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia",
+    "headline_fi": "Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia",
+    "link": "https://www.euronews.com/video/2026/12/30/rubble-flames-and-smoke-the-aftermath-of-deadly-russian-strikes-on-zaporizhzhia",
+    "source": "Euronews",
+    "pub": "2026-12-30 11:45"
+  },
+  {
+    "headline": "Tanker hit at Saudi Arabian port",
+    "headline_fi": "Tanker hit at Saudi Arabian port",
+    "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+    "source": "France 24",
+    "pub": "2026-12-30 11:34"
+  },
+  {
+    "headline": "Widespread power cuts as Russia strikes ahead of truce",
+    "headline_fi": "Widespread power cuts as Russia strikes ahead of truce",
+    "link": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+    "source": "France 24",
+    "pub": "2026-12-30 11:31"
+  },
+  {
+    "headline": "Ukraine: Blasts ring out across Kyiv",
+    "headline_fi": "Ukraine: Blasts ring out across Kyiv",
+    "link": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
+    "source": "France 24",
+    "pub": "2026-12-30 11:30"
+  },
+  {
+    "headline": "Donald Trump defends Cuba strikes at Summit",
+    "headline_fi": "Donald Trump defends Cuba strikes at Summit",
+    "link": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+    "source": "France 24",
+    "pub": "2026-12-30 11:29"
+  },
+  {
+    "headline": "Cuban diaspora reacts to strikes",
+    "headline_fi": "Cuban diaspora reacts to strikes",
+    "link": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
+    "source": "France 24",
+    "pub": "2026-12-30 11:28"
+  },
+  {
+    "headline": "AI industry leaders to testify before US Congress amid mounting security concerns",
+    "headline_fi": "AI industry leaders to testify before US Congress amid mounting security concerns",
+    "link": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns",
+    "source": "Euronews",
+    "pub": "2026-12-30 11:23"
+  },
+  {
+    "headline": "South Korea says cyberattacks may have exposed foreign travellers' immigration records",
+    "headline_fi": "South Korea says cyberattacks may have exposed foreign travellers' immigration records",
+    "link": "https://www.euronews.com/2026/12/30/south-korea-says-cyberattacks-may-have-exposed-foreign-travellers-immigration-records",
+    "source": "Euronews",
+    "pub": "2026-12-30 11:11"
+  },
+  {
+    "headline": "France's National Assembly website down after cyberattack",
+    "headline_fi": "France's National Assembly website down after cyberattack",
+    "link": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+    "source": "France 24",
+    "pub": "2026-12-30 11:08"
+  },
+  {
+    "headline": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+    "headline_fi": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+    "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 11:01"
+  },
+  {
+    "headline": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
+    "headline_fi": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
+    "link": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
+    "source": "Euronews",
+    "pub": "2026-12-30 10:50"
+  },
+  {
+    "headline": "EasyJet Portugal cabin crew strike until 3 January cancels 280 flights",
+    "headline_fi": "EasyJet Portugal cabin crew strike until 3 January cancels 280 flights",
+    "link": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-cancels-280-flights",
+    "source": "Euronews",
+    "pub": "2026-12-30 10:25"
+  },
+  {
+    "headline": "Gdańsk Christmas tram plays Nazi marching song instead of carols, prompting city apology",
+    "headline_fi": "Gdańsk Christmas tram plays Nazi marching song instead of carols, prompting city apology",
+    "link": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology",
+    "source": "Euronews",
+    "pub": "2026-12-30 10:24"
+  },
+  {
+    "headline": "Hacker copied code for two Gemini AI models, Google says",
+    "headline_fi": "Hacker copied code for two Gemini AI models, Google says",
+    "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+    "source": "France 24",
+    "pub": "2026-12-30 10:16"
+  },
+  {
+    "headline": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+    "headline_fi": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+    "link": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+    "source": "Euronews",
+    "pub": "2026-12-30 09:55"
+  },
+  {
+    "headline": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
+    "headline_fi": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
+    "link": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
+    "source": "Euronews",
+    "pub": "2026-12-30 09:45"
+  },
+  {
+    "headline": "Landmark EU anti-deforestation law takes effect",
+    "headline_fi": "Landmark EU anti-deforestation law takes effect",
+    "link": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+    "source": "France 24",
+    "pub": "2026-12-30 09:43"
+  },
+  {
+    "headline": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
+    "headline_fi": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
+    "link": "https://www.euronews.com/video/2026/12/30/afro-brazilian-worshippers-honour-sea-goddess-yemanja-on-copacabana-beach",
+    "source": "Euronews",
+    "pub": "2026-12-30 09:42"
+  },
+  {
+    "headline": "How a new generation of birdwatchers is helping science",
+    "headline_fi": "How a new generation of birdwatchers is helping science",
+    "link": "https://www.dw.com/en/how-a-new-generation-of-birdwatchers-is-helping-science/a-79808781?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 09:38"
+  },
+  {
+    "headline": "Leverkusen collapse kills eight as police investigate blast",
+    "headline_fi": "Leverkusen collapse kills eight as police investigate blast",
+    "link": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 09:18"
+  },
+  {
+    "headline": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+    "headline_fi": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+    "link": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:59"
+  },
+  {
+    "headline": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
+    "headline_fi": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
+    "link": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
+    "source": "France 24",
+    "pub": "2026-12-30 08:59"
+  },
+  {
     "headline": "Nutritionist Uwe Knop backs spicy noodles and chilli chips as hangover breakfast",
     "headline_fi": "Nutritionist Uwe Knop backs spicy noodles and chilli chips as hangover breakfast",
     "link": "https://www.euronews.com/2026/12/30/nutritionist-uwe-knop-backs-spicy-noodles-and-chilli-chips-as-hangover-breakfast",
@@ -14,8 +413,8 @@
     "pub": "2026-12-30 08:30"
   },
   {
-    "headline": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
-    "headline_fi": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
+    "headline": "Russia fired over 50 missiles at Ukraine, Zelenskyy says and warns of more attacks",
+    "headline_fi": "Russia fired over 50 missiles at Ukraine, Zelenskyy says and warns of more attacks",
     "link": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
     "source": "Euronews",
     "pub": "2026-12-30 08:22"
@@ -35,27 +434,6 @@
     "pub": "2026-12-30 08:00"
   },
   {
-    "headline": "Latest news bulletin | December 30th, 2026 – Morning",
-    "headline_fi": "Latest news bulletin | December 30th, 2026 – Morning",
-    "link": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning",
-    "source": "Euronews",
-    "pub": "2026-12-30 08:00"
-  },
-  {
-    "headline": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
-    "headline_fi": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
-    "link": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
-    "source": "Euronews",
-    "pub": "2026-12-30 07:24"
-  },
-  {
-    "headline": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
-    "headline_fi": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
-    "link": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
-    "source": "Euronews",
-    "pub": "2026-12-30 06:58"
-  },
-  {
     "headline": "Russia attacks Kyiv ahead of New Year ceasefire",
     "headline_fi": "Russia attacks Kyiv ahead of New Year ceasefire",
     "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
@@ -70,46 +448,11 @@
     "pub": "2026-12-30 05:20"
   },
   {
-    "headline": "Opponents of Congo president released from 20-year prison sentence",
-    "headline_fi": "Opponents of Congo president released from 20-year prison sentence",
-    "link": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
-    "source": "France 24",
-    "pub": "2026-12-30 04:12"
-  },
-  {
-    "headline": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-    "headline_fi": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-    "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-    "source": "France 24",
-    "pub": "2026-12-30 02:59"
-  },
-  {
-    "headline": "Trump plans to ban money transfers from the US to Somalia",
-    "headline_fi": "Trump plans to ban money transfers from the US to Somalia",
-    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
-    "source": "France 24",
-    "pub": "2026-12-29 23:44"
-  },
-  {
-    "headline": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
-    "headline_fi": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
-    "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
-    "source": "Euronews",
-    "pub": "2026-12-29 23:25"
-  },
-  {
     "headline": "Nigeria: ADC appeals ruling against presidential candidate",
     "headline_fi": "Nigeria: ADC appeals ruling against presidential candidate",
     "link": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 23:22"
-  },
-  {
-    "headline": "Ukraine's reliance on Starlink a 'significant warning', drone chief says",
-    "headline_fi": "Ukraine's reliance on Starlink a 'significant warning', drone chief says",
-    "link": "https://www.euronews.com/2026/12/29/ukraines-reliance-on-starlink-a-significant-warning-drone-commander-says",
-    "source": "Euronews",
-    "pub": "2026-12-29 23:17"
   },
   {
     "headline": "By attacking Cuba, what is Trump trying to achieve?",
@@ -119,67 +462,11 @@
     "pub": "2026-12-29 23:04"
   },
   {
-    "headline": "Drug trafficker disappears after court error forces release from French prison: reports",
-    "headline_fi": "Drug trafficker disappears after court error forces release from French prison: reports",
-    "link": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
-    "source": "Euronews",
-    "pub": "2026-12-29 22:25"
-  },
-  {
     "headline": "After sweeping victories, Serbia's Student List must now get to work",
     "headline_fi": "After sweeping victories, Serbia's Student List must now get to work",
     "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 22:04"
-  },
-  {
-    "headline": "Dutch shoppers cross German border to buy fireworks despite nationwide ban",
-    "headline_fi": "Dutch shoppers cross German border to buy fireworks despite nationwide ban",
-    "link": "https://www.euronews.com/2026/12/29/dutch-shoppers-cross-german-border-to-buy-fireworks-despite-nationwide-ban",
-    "source": "Euronews",
-    "pub": "2026-12-29 22:02"
-  },
-  {
-    "headline": "Historic French paper mill keeps centuries-old craft alive",
-    "headline_fi": "Historic French paper mill keeps centuries-old craft alive",
-    "link": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
-    "source": "Euronews",
-    "pub": "2026-12-29 21:48"
-  },
-  {
-    "headline": "Cuba warns UN Security Council that US strikes threaten regional security",
-    "headline_fi": "Cuba warns UN Security Council that US strikes threaten regional security",
-    "link": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-    "source": "France 24",
-    "pub": "2026-12-29 20:50"
-  },
-  {
-    "headline": "In pictures: How France's youth movement sparked protests across Europe",
-    "headline_fi": "In pictures: How France's youth movement sparked protests across Europe",
-    "link": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
-    "source": "France 24",
-    "pub": "2026-12-29 20:00"
-  },
-  {
-    "headline": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
-    "headline_fi": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
-    "link": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
-    "source": "France 24",
-    "pub": "2026-12-29 19:56"
-  },
-  {
-    "headline": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-    "headline_fi": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-    "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 19:33"
-  },
-  {
-    "headline": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-    "headline_fi": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-    "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-    "source": "Euronews",
-    "pub": "2026-12-29 19:31"
   },
   {
     "headline": "More than just doner: 65 years of Turkish cuisine in Germany",
@@ -189,244 +476,6 @@
     "pub": "2026-12-29 19:19"
   },
   {
-    "headline": "US strikes on Havana: What prompted the attack and why now?",
-    "headline_fi": "US strikes on Havana: What prompted the attack and why now?",
-    "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-    "source": "France 24",
-    "pub": "2026-12-29 19:10"
-  },
-  {
-    "headline": "Gaza: Holding on to joy in an act of defiance",
-    "headline_fi": "Gaza: Holding on to joy in an act of defiance",
-    "link": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-    "source": "France 24",
-    "pub": "2026-12-29 19:04"
-  },
-  {
-    "headline": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
-    "headline_fi": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
-    "link": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
-    "source": "France 24",
-    "pub": "2026-12-29 19:04"
-  },
-  {
-    "headline": "Latest news bulletin | December 29th, 2026 – Evening",
-    "headline_fi": "Latest news bulletin | December 29th, 2026 – Evening",
-    "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
-    "source": "Euronews",
-    "pub": "2026-12-29 19:00"
-  },
-  {
-    "headline": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "headline_fi": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "link": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-    "source": "France 24",
-    "pub": "2026-12-29 18:48"
-  },
-  {
-    "headline": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-    "headline_fi": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-    "link": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
-    "source": "France 24",
-    "pub": "2026-12-29 18:46"
-  },
-  {
-    "headline": "French drug trafficker on the run after court blunder",
-    "headline_fi": "French drug trafficker on the run after court blunder",
-    "link": "https://www.france24.com/en/france/20261229-french-drug-trafficker-on-the-run-after-court-blunder",
-    "source": "France 24",
-    "pub": "2026-12-29 18:46"
-  },
-  {
-    "headline": "US-Cuba: UN chief warns against further escalation",
-    "headline_fi": "US-Cuba: UN chief warns against further escalation",
-    "link": "https://www.france24.com/en/us-cuba-un-chief-warns-against-further-escalation",
-    "source": "France 24",
-    "pub": "2026-12-29 18:34"
-  },
-  {
-    "headline": "UN chief Guterres says US strikes on Cuba violated international law",
-    "headline_fi": "UN chief Guterres says US strikes on Cuba violated international law",
-    "link": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
-    "source": "Euronews",
-    "pub": "2026-12-29 18:07"
-  },
-  {
-    "headline": "French government thanks 'Emily in Paris' for €36 million in production spending",
-    "headline_fi": "French government thanks 'Emily in Paris' for €36 million in production spending",
-    "link": "https://www.euronews.com/2026/12/29/french-government-thanks-emily-in-paris-for-36-million-in-production-spending",
-    "source": "Euronews",
-    "pub": "2026-12-29 18:06"
-  },
-  {
-    "headline": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-    "headline_fi": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-    "link": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
-    "source": "France 24",
-    "pub": "2026-12-29 17:54"
-  },
-  {
-    "headline": "What did Hasina achieve by trying to enter Bangladesh?",
-    "headline_fi": "What did Hasina achieve by trying to enter Bangladesh?",
-    "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 17:51"
-  },
-  {
-    "headline": "Cuba: Protests against US strikes held around the world",
-    "headline_fi": "Cuba: Protests against US strikes held around the world",
-    "link": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-    "source": "France 24",
-    "pub": "2026-12-29 17:45"
-  },
-  {
-    "headline": "Russia planning massive attack before New Year truce, Zelenskyy warns",
-    "headline_fi": "Russia planning massive attack before New Year truce, Zelenskyy warns",
-    "link": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
-    "source": "Euronews",
-    "pub": "2026-12-29 17:41"
-  },
-  {
-    "headline": "Who decides which African stories gain global visibility?",
-    "headline_fi": "Who decides which African stories gain global visibility?",
-    "link": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 17:25"
-  },
-  {
-    "headline": "Spain's King Felipe asks conservative leader Feijoo to form government",
-    "headline_fi": "Spain's King Felipe asks conservative leader Feijoo to form government",
-    "link": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 17:07"
-  },
-  {
-    "headline": "From wildfires to floods: The growing cost of the climate crisis",
-    "headline_fi": "From wildfires to floods: The growing cost of the climate crisis",
-    "link": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
-    "source": "France 24",
-    "pub": "2026-12-29 16:49"
-  },
-  {
-    "headline": "Russian strikes kill three in battered southern Ukrainian city",
-    "headline_fi": "Russian strikes kill three in battered southern Ukrainian city",
-    "link": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-    "source": "France 24",
-    "pub": "2026-12-29 16:47"
-  },
-  {
-    "headline": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-    "headline_fi": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-    "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-    "source": "France 24",
-    "pub": "2026-12-29 16:43"
-  },
-  {
-    "headline": "Spain's King Felipe VI asks conservative leader Feijóo to form government",
-    "headline_fi": "Spain's King Felipe VI asks conservative leader Feijóo to form government",
-    "link": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government",
-    "source": "Euronews",
-    "pub": "2026-12-29 16:42"
-  },
-  {
-    "headline": "Greece investigates four basketball referees as part of undeclared assets probe",
-    "headline_fi": "Greece investigates four basketball referees as part of undeclared assets probe",
-    "link": "https://www.euronews.com/2026/12/29/greece-investigates-four-basketball-referees-as-part-of-undeclared-assets-probe",
-    "source": "Euronews",
-    "pub": "2026-12-29 16:04"
-  },
-  {
-    "headline": "Greece to enforce social media ban for under-15s from January 2027",
-    "headline_fi": "Greece to enforce social media ban for under-15s from January 2027",
-    "link": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
-    "source": "Euronews",
-    "pub": "2026-12-29 15:43"
-  },
-  {
-    "headline": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
-    "headline_fi": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
-    "link": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says",
-    "source": "Euronews",
-    "pub": "2026-12-29 15:18"
-  },
-  {
-    "headline": "5 Santander X  businesses developing solutions across industries",
-    "headline_fi": "5 Santander X  businesses developing solutions across industries",
-    "link": "https://www.euronews.com/2026/12/29/5-santander-x-businesses-developing-solutions-across-industries",
-    "source": "Euronews",
-    "pub": "2026-12-29 14:53"
-  },
-  {
-    "headline": "How backpack-sized batteries are helping businesses save on electricity bills",
-    "headline_fi": "How backpack-sized batteries are helping businesses save on electricity bills",
-    "link": "https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills",
-    "source": "Euronews",
-    "pub": "2026-12-29 14:50"
-  },
-  {
-    "headline": "A decade at the helm of the UN: Assessing Guterres's legacy",
-    "headline_fi": "A decade at the helm of the UN: Assessing Guterres's legacy",
-    "link": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
-    "source": "France 24",
-    "pub": "2026-12-29 14:43"
-  },
-  {
-    "headline": "From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027",
-    "headline_fi": "From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027",
-    "link": "https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202",
-    "source": "Euronews",
-    "pub": "2026-12-29 14:40"
-  },
-  {
-    "headline": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-    "headline_fi": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-    "link": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
-    "source": "France 24",
-    "pub": "2026-12-29 14:28"
-  },
-  {
-    "headline": "Hasina's failed return poses a dilemma for India",
-    "headline_fi": "Hasina's failed return poses a dilemma for India",
-    "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 14:24"
-  },
-  {
-    "headline": "US strikes Cuba: The most significant military escalation since the 1960s?",
-    "headline_fi": "US strikes Cuba: The most significant military escalation since the 1960s?",
-    "link": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-    "source": "France 24",
-    "pub": "2026-12-29 14:18"
-  },
-  {
-    "headline": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-    "headline_fi": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-    "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-    "source": "Euronews",
-    "pub": "2026-12-29 14:14"
-  },
-  {
-    "headline": "Paraguay River hits record levels, forcing evacuations",
-    "headline_fi": "Paraguay River hits record levels, forcing evacuations",
-    "link": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
-    "source": "Euronews",
-    "pub": "2026-12-29 14:12"
-  },
-  {
-    "headline": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
-    "headline_fi": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
-    "link": "https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican",
-    "source": "Euronews",
-    "pub": "2026-12-29 14:05"
-  },
-  {
-    "headline": "Fact check: Old videos falsely linked to US attack on Cuba",
-    "headline_fi": "Fact check: Old videos falsely linked to US attack on Cuba",
-    "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 13:51"
-  },
-  {
     "headline": "5 global economic risks in 2027",
     "headline_fi": "5 global economic risks in 2027",
     "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf",
@@ -434,116 +483,11 @@
     "pub": "2026-12-29 13:42"
   },
   {
-    "headline": "Latest news bulletin | December 29th, 2026 – Midday",
-    "headline_fi": "Latest news bulletin | December 29th, 2026 – Midday",
-    "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday",
-    "source": "Euronews",
-    "pub": "2026-12-29 13:00"
-  },
-  {
-    "headline": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
-    "headline_fi": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
-    "link": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-    "source": "Euronews",
-    "pub": "2026-12-29 12:50"
-  },
-  {
-    "headline": "Lisbon proposes 3-year tenancy to avoid eviction of 90-year-old cancer patient",
-    "headline_fi": "Lisbon proposes 3-year tenancy to avoid eviction of 90-year-old cancer patient",
-    "link": "https://www.euronews.com/2026/12/29/lisbon-proposes-3-year-tenancy-to-avoid-eviction-of-90-year-old-cancer-patient",
-    "source": "Euronews",
-    "pub": "2026-12-29 12:35"
-  },
-  {
-    "headline": "Chilean protesters clash with police over river pollution",
-    "headline_fi": "Chilean protesters clash with police over river pollution",
-    "link": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
-    "source": "Euronews",
-    "pub": "2026-12-29 12:20"
-  },
-  {
-    "headline": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-    "headline_fi": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-    "link": "https://www.euronews.com/video/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party",
-    "source": "Euronews",
-    "pub": "2026-12-29 12:17"
-  },
-  {
-    "headline": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-    "headline_fi": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-    "link": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-    "source": "Euronews",
-    "pub": "2026-12-29 12:00"
-  },
-  {
-    "headline": "An 11-year-old boy is Mongolia's new spiritual leader",
-    "headline_fi": "An 11-year-old boy is Mongolia's new spiritual leader",
-    "link": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-    "source": "Euronews",
-    "pub": "2026-12-29 11:38"
-  },
-  {
-    "headline": "Berlin: Police locate illegal pyrotechnics warehouse",
-    "headline_fi": "Berlin: Police locate illegal pyrotechnics warehouse",
-    "link": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 11:30"
-  },
-  {
-    "headline": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-    "headline_fi": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-    "link": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-    "source": "Euronews",
-    "pub": "2026-12-29 11:19"
-  },
-  {
-    "headline": "Au revoir ‘Emily in Paris’: The best European filming locations to visit from the hit show",
-    "headline_fi": "Au revoir ‘Emily in Paris’: The best European filming locations to visit from the hit show",
-    "link": "https://www.euronews.com/2026/12/29/au-revoir-emily-in-paris-the-best-european-filming-locations-to-visit-from-the-hit-show",
-    "source": "Euronews",
-    "pub": "2026-12-29 11:04"
-  },
-  {
-    "headline": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
-    "headline_fi": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
-    "link": "https://www.euronews.com/2026/12/29/three-ecb-hikes-later-where-in-europe-do-mortgages-cost-the-most-now",
-    "source": "Euronews",
-    "pub": "2026-12-29 10:39"
-  },
-  {
-    "headline": "More than words: How Ukraine's 'Carol of the Bells' became a song of protest and pride",
-    "headline_fi": "More than words: How Ukraine's 'Carol of the Bells' became a song of protest and pride",
-    "link": "https://www.euronews.com/2026/12/29/shchedryk-carol-of-the-bells-ukraine-christmas",
-    "source": "Euronews",
-    "pub": "2026-12-29 10:31"
-  },
-  {
-    "headline": "India news: Seven Naga men shot dead in Manipur",
-    "headline_fi": "India news: Seven Naga men shot dead in Manipur",
-    "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 08:44"
-  },
-  {
     "headline": "Germany news: Several still missing after Leverkusen building collapse",
     "headline_fi": "Germany news: Several still missing after Leverkusen building collapse",
     "link": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 08:24"
-  },
-  {
-    "headline": "US: Powerful storm kills several people on East Coast",
-    "headline_fi": "US: Powerful storm kills several people on East Coast",
-    "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-29 05:53"
-  },
-  {
-    "headline": "Putin 'apologizes' to Finland for Russian missile incursion",
-    "headline_fi": "Putin 'apologizes' to Finland for Russian missile incursion",
-    "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-28 21:26"
   },
   {
     "headline": "Why Cuba's economy is collapsing",
@@ -616,9 +560,9 @@
     "pub": "2026-12-28 13:55"
   },
   {
-    "headline": "Beau Greaves: History-making darts player aiming for world title",
-    "headline_fi": "Beau Greaves: History-making darts player aiming for world title",
-    "link": "https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf",
+    "headline": "Beau Greaves: History-making darts player breaks through on big stage",
+    "headline_fi": "Beau Greaves: History-making darts player breaks through on big stage",
+    "link": "https://www.dw.com/en/beau-greaves-history-making-darts-player-breaks-through-on-big-stage/a-80304458?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-28 13:04"
   },
@@ -628,13 +572,6 @@
     "link": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-28 11:24"
-  },
-  {
-    "headline": "Germany: 2 dead, several missing after apartment building collapses",
-    "headline_fi": "Germany: 2 dead, several missing after apartment building collapses",
-    "link": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-28 10:53"
   },
   {
     "headline": "Serbia's student movement declares victory in presidential election",
@@ -924,13 +861,6 @@
     "pub": "2026-12-15 15:59"
   },
   {
-    "headline": "India-EU trade deal: The real test begins for Indian firms",
-    "headline_fi": "India-EU trade deal: The real test begins for Indian firms",
-    "link": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-15 15:22"
-  },
-  {
     "headline": "EU sanctions bar Russia's flag and anthem at sports events",
     "headline_fi": "EU sanctions bar Russia's flag and anthem at sports events",
     "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
@@ -943,13 +873,6 @@
     "link": "https://www.dw.com/en/is-green-flying-a-myth-or-a-real-possibility/a-79876959?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-15 12:51"
-  },
-  {
-    "headline": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
-    "headline_fi": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
-    "link": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-15 11:34"
   },
   {
     "headline": "Frozen dreams: Walt Disney myths and the science of cryonics",
