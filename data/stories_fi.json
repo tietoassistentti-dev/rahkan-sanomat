@@ -1,5 +1,89 @@
 [
   {
+    "headline": "Nutritionist Uwe Knop backs spicy noodles and chilli chips as hangover breakfast",
+    "headline_fi": "Ravitsemusasiantuntija Uwe Knop tukee mausteisia nuudeleita ja chililastuja krapula-aamiaisena",
+    "link": "https://www.euronews.com/2026/12/30/nutritionist-uwe-knop-backs-spicy-noodles-and-chilli-chips-as-hangover-breakfast",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:40"
+  },
+  {
+    "headline": "EU anti-deforestation rules kick in after years of resistance",
+    "headline_fi": "EU:n metsäkadon vastaiset säännöt astuvat voimaan vuosien kestäneen vastustuksen jälkeen",
+    "link": "https://www.euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:30"
+  },
+  {
+    "headline": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
+    "headline_fi": "Räjähdykset ravistelevat Ukrainan pääkaupunkia Venäjän ampuessa ohjuksia ennen uudenvuoden aselepoa",
+    "link": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:22"
+  },
+  {
+    "headline": "New Year, no fireworks: How European cities are reinventing midnight celebrations to protect animals",
+    "headline_fi": "Uusi vuosi, ei ilotulitteita: Kuinka Euroopan kaupungit keksivät uudelleen keskiyön juhlia eläinten suojelemiseksi",
+    "link": "https://www.euronews.com/2026/12/30/animal-panic-and-air-pollution-why-switzerland-is-set-to-vote-on-a-nationwide-firework-ban",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:02"
+  },
+  {
+    "headline": "Astrotourism, undertourism and long train rides: The top 10 most-read stories of 2026 on Euronews Travel",
+    "headline_fi": "Astrotourismi, alimatkailu ja pitkät junamatkat: Vuoden 2026 10 luetuinta tarinaa Euronews Travelissa",
+    "link": "https://www.euronews.com/2026/12/30/astrotourism-undertourism-and-long-train-rides-the-top-10-most-read-stories-of-2026-on-eur",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:00"
+  },
+  {
+    "headline": "Latest news bulletin | December 30th, 2026 – Morning",
+    "headline_fi": "Uusin uutistiedote |30. joulukuuta 2026 – Aamu",
+    "link": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning",
+    "source": "Euronews",
+    "pub": "2026-12-30 08:00"
+  },
+  {
+    "headline": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+    "headline_fi": "Taiwan sanoo, että Trumpin toistuvat ehdotukset, että saari on osa Kiinaa, haittasivat sirujen toimitusketjun pyrkimyksiä",
+    "link": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+    "source": "Euronews",
+    "pub": "2026-12-30 07:24"
+  },
+  {
+    "headline": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
+    "headline_fi": "Pohjois-Korean Kim Jong-un tuomitsee Yhdysvaltain iskut Kuubaan ja lupasi laajentaa ydinarsenaalia",
+    "link": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+    "source": "Euronews",
+    "pub": "2026-12-30 06:58"
+  },
+  {
+    "headline": "Russia attacks Kyiv ahead of New Year ceasefire",
+    "headline_fi": "Venäjä hyökkää Kiovaan ennen uudenvuoden tulitaukoa",
+    "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-30 05:36"
+  },
+  {
+    "headline": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+    "headline_fi": "Live: Trump sanoo, että Washington käy \"erittäin hyviä keskusteluja\" Kuuban kanssa",
+    "link": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+    "source": "France 24",
+    "pub": "2026-12-30 05:20"
+  },
+  {
+    "headline": "Opponents of Congo president released from 20-year prison sentence",
+    "headline_fi": "Kongon presidentin vastustajat vapautettiin 20 vuoden vankeusrangaistuksesta",
+    "link": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+    "source": "France 24",
+    "pub": "2026-12-30 04:12"
+  },
+  {
+    "headline": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+    "headline_fi": "Venäjän ohjushyökkäys osui Kiovaan tuntia ennen uudenvuoden tulitaukoa",
+    "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+    "source": "France 24",
+    "pub": "2026-12-30 02:59"
+  },
+  {
     "headline": "Trump plans to ban money transfers from the US to Somalia",
     "headline_fi": "Trump aikoo kieltää rahansiirrot Yhdysvalloista Somaliaan",
     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
@@ -274,66 +358,59 @@
   },
   {
     "headline": "How backpack-sized batteries are helping businesses save on electricity bills",
-    "headline_fi": "How backpack-sized batteries are helping businesses save on electricity bills",
+    "headline_fi": "Kuinka reppukokoiset akut auttavat yrityksiä säästämään sähkölaskuissa",
     "link": "https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills",
     "source": "Euronews",
     "pub": "2026-12-29 14:50"
   },
   {
     "headline": "A decade at the helm of the UN: Assessing Guterres's legacy",
-    "headline_fi": "A decade at the helm of the UN: Assessing Guterres's legacy",
+    "headline_fi": "Vuosikymmen YK:n johdossa: Guterresin perinnön arviointi",
     "link": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
     "source": "France 24",
     "pub": "2026-12-29 14:43"
   },
   {
     "headline": "From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027",
-    "headline_fi": "From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027",
+    "headline_fi": "Tekoälyn luomista näyttelijöistä elokuvanteon tulevaisuuteen: Kuinka tekoäly voisi muuttaa Hollywoodin vuonna 2027",
     "link": "https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202",
     "source": "Euronews",
     "pub": "2026-12-29 14:40"
   },
   {
     "headline": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-    "headline_fi": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+    "headline_fi": "\"Ei varsinaisesti yllätys\": Se, mitä Havannan asukas näki Yhdysvaltain iskujen osuvan Kuubaan",
     "link": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
     "source": "France 24",
     "pub": "2026-12-29 14:28"
   },
   {
     "headline": "Hasina's failed return poses a dilemma for India",
-    "headline_fi": "Hasina's failed return poses a dilemma for India",
+    "headline_fi": "Hasinan epäonnistunut paluu asettaa Intialle dilemman",
     "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 14:24"
   },
   {
     "headline": "US strikes Cuba: The most significant military escalation since the 1960s?",
-    "headline_fi": "US strikes Cuba: The most significant military escalation since the 1960s?",
+    "headline_fi": "Yhdysvaltain iskut Kuubaan: merkittävin sotilaallinen eskalaatio sitten 1960-luvun?",
     "link": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
     "source": "France 24",
     "pub": "2026-12-29 14:18"
   },
   {
     "headline": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-    "headline_fi": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+    "headline_fi": "Hamasin johtaman terveysviranomaisen mukaan Gazassa kuolleiden määrä on 75 000",
     "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
     "source": "Euronews",
     "pub": "2026-12-29 14:14"
   },
   {
     "headline": "Paraguay River hits record levels, forcing evacuations",
-    "headline_fi": "Paraguay River hits record levels, forcing evacuations",
+    "headline_fi": "Paraguay-joki saavuttaa ennätystason, mikä pakottaa evakuoinnit",
     "link": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
     "source": "Euronews",
     "pub": "2026-12-29 14:12"
-  },
-  {
-    "headline": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-    "headline_fi": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-    "link": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
-    "source": "France 24",
-    "pub": "2026-12-29 14:08"
   },
   {
     "headline": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
@@ -355,13 +432,6 @@
     "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 13:42"
-  },
-  {
-    "headline": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-    "headline_fi": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-    "link": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-    "source": "France 24",
-    "pub": "2026-12-29 13:39"
   },
   {
     "headline": "Latest news bulletin | December 29th, 2026 – Midday",
@@ -448,34 +518,6 @@
     "pub": "2026-12-29 10:31"
   },
   {
-    "headline": "Greek capital glows as thousands release lanterns into the sky",
-    "headline_fi": "Greek capital glows as thousands release lanterns into the sky",
-    "link": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
-    "source": "Euronews",
-    "pub": "2026-12-29 10:02"
-  },
-  {
-    "headline": "Masks mandatory in areas of some Greek hospitals due to flu and coronavirus spike",
-    "headline_fi": "Naamarit pakolliset joillakin kreikkalaisilla sairaaloilla flunssa- ja koronaviruspiikin vuoksi",
-    "link": "https://www.euronews.com/2026/12/29/masks-mandatory-in-areas-of-some-greek-hospitals-due-to-flu-and-coronavirus-spike",
-    "source": "Euronews",
-    "pub": "2026-12-29 09:41"
-  },
-  {
-    "headline": "Northern exposure: Finland’s Oulu has big ambitions beyond its year as European Capital of Culture",
-    "headline_fi": "Pohjoinen näkyvyys: Suomen Oululla on suuria tavoitteita Euroopan kulttuuripääkaupunkivuoden jälkeen",
-    "link": "https://www.euronews.com/2026/12/29/northern-exposure-finlands-oulu-has-big-ambitions-beyond-its-year-as-european-capital-of-c",
-    "source": "Euronews",
-    "pub": "2026-12-29 09:29"
-  },
-  {
-    "headline": "Protesters in US cities rally against Trump’s military strikes on Cuba",
-    "headline_fi": "Mielenosoittajat Yhdysvaltojen kaupungeissa osoittivat mieltään Trumpin sotilasiskuja vastaan ​​Kuubaan",
-    "link": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
-    "source": "Euronews",
-    "pub": "2026-12-29 09:17"
-  },
-  {
     "headline": "India news: Seven Naga men shot dead in Manipur",
     "headline_fi": "Intia-uutiset: Seitsemän Naga-miestä ammuttiin Manipurissa",
     "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
@@ -483,46 +525,11 @@
     "pub": "2026-12-29 08:44"
   },
   {
-    "headline": "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
-    "headline_fi": "Venäjän iskuissa kuoli kolme Ukrainan koillisosassa, kun molemmat osapuolet valmistelevat vankien vaihtoa",
-    "link": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap",
-    "source": "Euronews",
-    "pub": "2026-12-29 08:35"
-  },
-  {
     "headline": "Germany news: Several still missing after Leverkusen building collapse",
     "headline_fi": "Saksan uutiset: Useita edelleen kateissa Leverkusenin rakennuksen romahtamisen jälkeen",
     "link": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-29 08:24"
-  },
-  {
-    "headline": "An environmental ‘triple threat’: Will Europe’s cities soon become unliveable?",
-    "headline_fi": "Ympäristön \"kolminkertainen uhka\": muuttuvatko Euroopan kaupungit pian elämättömiksi?",
-    "link": "https://www.euronews.com/2026/12/29/an-environmental-triple-threat-will-europes-cities-soon-become-unliveable",
-    "source": "Euronews",
-    "pub": "2026-12-29 08:02"
-  },
-  {
-    "headline": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
-    "headline_fi": "Raportti varoittaa piilevä sisäilman saastuminen ja ruoanlaittosavu lisäävät keuhkosyövän riskiä",
-    "link": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
-    "source": "Euronews",
-    "pub": "2026-12-29 08:02"
-  },
-  {
-    "headline": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
-    "headline_fi": "Ei budjettia, ei sopimusta?Neljä skenaariota EU:n budjetille Euroopan lähestyessä vaalikausia",
-    "link": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season",
-    "source": "Euronews",
-    "pub": "2026-12-29 08:01"
-  },
-  {
-    "headline": "Latest news bulletin | December 29th, 2026 – Morning",
-    "headline_fi": "Uusin uutistiedote |29. joulukuuta 2026 – Aamu",
-    "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-morning",
-    "source": "Euronews",
-    "pub": "2026-12-29 08:00"
   },
   {
     "headline": "US: Powerful storm kills several people on East Coast",
@@ -537,13 +544,6 @@
     "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-28 21:26"
-  },
-  {
-    "headline": "Why South Korea's students have lost faith in another leader",
-    "headline_fi": "Miksi Etelä-Korean opiskelijat ovat menettäneet uskonsa toiseen johtajaan",
-    "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-28 19:38"
   },
   {
     "headline": "Why Cuba's economy is collapsing",
@@ -1139,26 +1139,5 @@
     "link": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-01 12:41"
-  },
-  {
-    "headline": "Ulay: From art heist to performance art",
-    "headline_fi": "Ulay: Taideryöstöstä performanssitaiteeseen",
-    "link": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 17:57"
-  },
-  {
-    "headline": "Germany's new heavyweight boxing champion wants recognition at home",
-    "headline_fi": "Saksan uusi raskaansarjan nyrkkeilymestari haluaa tunnustusta kotonaan",
-    "link": "https://www.dw.com/en/germany-s-new-heavyweight-boxing-champion-wants-recognition-at-home/a-80098784?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 17:12"
-  },
-  {
-    "headline": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-    "headline_fi": "Puolan meripihkateollisuus joutuu kamppailemaan selviytymisestä sen jälkeen, kun EU:n pakotteet katkaisivat Venäjän toimitukset",
-    "link": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-11-30 14:35"
   }
 ]
