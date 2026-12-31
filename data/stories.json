@@ -1,5 +1,47 @@
 [
   {
+    "headline": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+    "headline_fi": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+    "link": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-31 03:31"
+  },
+  {
+    "headline": "India sets up commission to redraw country's electoral map",
+    "headline_fi": "India sets up commission to redraw country's electoral map",
+    "link": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2026-12-31 01:19"
+  },
+  {
+    "headline": "Leverkusen building collapse: crews clear debris after eight killed",
+    "headline_fi": "Leverkusen building collapse: crews clear debris after eight killed",
+    "link": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+    "source": "Euronews",
+    "pub": "2026-12-31 01:14"
+  },
+  {
+    "headline": "Powerful winter storm unleashes floods across northern California",
+    "headline_fi": "Powerful winter storm unleashes floods across northern California",
+    "link": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+    "source": "Euronews",
+    "pub": "2026-12-31 00:12"
+  },
+  {
+    "headline": "South Africans voice solidarity after US strikes on Cuba",
+    "headline_fi": "South Africans voice solidarity after US strikes on Cuba",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+    "source": "France 24",
+    "pub": "2026-12-30 23:57"
+  },
+  {
+    "headline": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+    "headline_fi": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+    "link": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+    "source": "Euronews",
+    "pub": "2026-12-30 23:47"
+  },
+  {
     "headline": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
     "headline_fi": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
     "link": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
@@ -168,9 +210,9 @@
     "pub": "2026-12-30 16:36"
   },
   {
-    "headline": "Ukraine war: New Year ceasefire begins",
-    "headline_fi": "Ukraine war: New Year ceasefire begins",
-    "link": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins/live-80321708?maca=en-rss-en-all-1573-rdf",
+    "headline": "Ukraine war: New Year ceasefire begins after POW swap",
+    "headline_fi": "Ukraine war: New Year ceasefire begins after POW swap",
+    "link": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-30 16:33"
   },
@@ -322,13 +364,6 @@
     "pub": "2026-12-30 13:35"
   },
   {
-    "headline": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-    "headline_fi": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-    "link": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
-    "source": "France 24",
-    "pub": "2026-12-30 13:34"
-  },
-  {
     "headline": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
     "headline_fi": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
     "link": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
@@ -406,13 +441,6 @@
     "pub": "2026-12-30 11:11"
   },
   {
-    "headline": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-    "headline_fi": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-    "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-30 11:01"
-  },
-  {
     "headline": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
     "headline_fi": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
     "link": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
@@ -432,27 +460,6 @@
     "link": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology",
     "source": "Euronews",
     "pub": "2026-12-30 10:24"
-  },
-  {
-    "headline": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-    "headline_fi": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-    "link": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
-    "source": "Euronews",
-    "pub": "2026-12-30 09:55"
-  },
-  {
-    "headline": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
-    "headline_fi": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
-    "link": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
-    "source": "Euronews",
-    "pub": "2026-12-30 09:45"
-  },
-  {
-    "headline": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
-    "headline_fi": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
-    "link": "https://www.euronews.com/video/2026/12/30/afro-brazilian-worshippers-honour-sea-goddess-yemanja-on-copacabana-beach",
-    "source": "Euronews",
-    "pub": "2026-12-30 09:42"
   },
   {
     "headline": "After sweeping victories, Serbia's Student List must now get to work",
@@ -840,13 +847,6 @@
     "pub": "2026-12-15 19:59"
   },
   {
-    "headline": "Will tougher EU trade rules change Southeast Asia?",
-    "headline_fi": "Will tougher EU trade rules change Southeast Asia?",
-    "link": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-15 16:35"
-  },
-  {
     "headline": "EU sanctions bar Russia's flag and anthem at sports events",
     "headline_fi": "EU sanctions bar Russia's flag and anthem at sports events",
     "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
@@ -1034,19 +1034,5 @@
     "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-02 02:26"
-  },
-  {
-    "headline": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
-    "headline_fi": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
-    "link": "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-01 19:04"
-  },
-  {
-    "headline": "US green energy booms, defying Trump rollbacks",
-    "headline_fi": "US green energy booms, defying Trump rollbacks",
-    "link": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-01 12:41"
   }
 ]
