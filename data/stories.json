@@ -1,5 +1,75 @@
 [
   {
+    "headline": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
+    "headline_fi": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
+    "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+    "source": "Euronews",
+    "pub": "2027-01-02 01:43"
+  },
+  {
+    "headline": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+    "headline_fi": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+    "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-02 00:46"
+  },
+  {
+    "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "headline_fi": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+    "source": "France 24",
+    "pub": "2027-01-01 23:59"
+  },
+  {
+    "headline": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "headline_fi": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+    "source": "France 24",
+    "pub": "2027-01-01 23:31"
+  },
+  {
+    "headline": "Cuba marks revolution anniversary amid questions over US strikes",
+    "headline_fi": "Cuba marks revolution anniversary amid questions over US strikes",
+    "link": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:48"
+  },
+  {
+    "headline": "Storm Eric disrupts New Year travel, cuts power across France",
+    "headline_fi": "Storm Eric disrupts New Year travel, cuts power across France",
+    "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:04"
+  },
+  {
+    "headline": "Murder of 9-year-old Roma girl shocks Hungary",
+    "headline_fi": "Murder of 9-year-old Roma girl shocks Hungary",
+    "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:03"
+  },
+  {
+    "headline": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+    "headline_fi": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+    "link": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 20:44"
+  },
+  {
+    "headline": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+    "headline_fi": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+    "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+    "source": "Euronews",
+    "pub": "2027-01-01 20:28"
+  },
+  {
+    "headline": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+    "headline_fi": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+    "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+    "source": "France 24",
+    "pub": "2027-01-01 20:02"
+  },
+  {
     "headline": "Faster, greener AI? German scientists harness the power of light",
     "headline_fi": "Faster, greener AI? German scientists harness the power of light",
     "link": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
@@ -56,8 +126,8 @@
     "pub": "2027-01-01 17:07"
   },
   {
-    "headline": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
-    "headline_fi": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
+    "headline": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+    "headline_fi": "France hit with travel disruptions as Storm Eric leaves half a million without power",
     "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
     "source": "France 24",
     "pub": "2027-01-01 16:39"
@@ -84,8 +154,8 @@
     "pub": "2027-01-01 16:00"
   },
   {
-    "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-    "headline_fi": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+    "headline": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+    "headline_fi": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
     "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
     "source": "France 24",
     "pub": "2027-01-01 15:34"
@@ -245,8 +315,8 @@
     "pub": "2027-01-01 11:00"
   },
   {
-    "headline": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
-    "headline_fi": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
+    "headline": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
+    "headline_fi": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
     "link": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
     "source": "France 24",
     "pub": "2027-01-01 10:45"
@@ -299,13 +369,6 @@
     "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
     "source": "France 24",
     "pub": "2027-01-01 08:29"
-  },
-  {
-    "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-    "headline_fi": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-    "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-    "source": "France 24",
-    "pub": "2027-01-01 08:10"
   },
   {
     "headline": "Trump revives anti-communist Cold War law",
@@ -371,13 +434,6 @@
     "pub": "2027-01-01 07:45"
   },
   {
-    "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-    "headline_fi": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-    "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-    "source": "France 24",
-    "pub": "2027-01-01 07:44"
-  },
-  {
     "headline": "Germany's foreign policy bets on Ukraine and new alliances",
     "headline_fi": "Germany's foreign policy bets on Ukraine and new alliances",
     "link": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
@@ -390,13 +446,6 @@
     "link": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds",
     "source": "Euronews",
     "pub": "2027-01-01 07:20"
-  },
-  {
-    "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-    "headline_fi": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-    "link": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-    "source": "France 24",
-    "pub": "2027-01-01 05:16"
   },
   {
     "headline": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
@@ -448,13 +497,6 @@
     "pub": "2026-12-31 18:18"
   },
   {
-    "headline": "After US airstrikes, an uneasy calm in Havana",
-    "headline_fi": "After US airstrikes, an uneasy calm in Havana",
-    "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 17:46"
-  },
-  {
     "headline": "Build back better: The award-winning designs in Europe redefining architecture",
     "headline_fi": "Build back better: The award-winning designs in Europe redefining architecture",
     "link": "https://www.euronews.com/2026/12/31/build-back-better-the-award-winning-designs-in-europe-redefining-architecture",
@@ -474,41 +516,6 @@
     "link": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 16:45"
-  },
-  {
-    "headline": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-    "headline_fi": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-    "link": "https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show",
-    "source": "Euronews",
-    "pub": "2026-12-31 16:00"
-  },
-  {
-    "headline": "Hungary: Man shoots dead 9-year-old Roma girl",
-    "headline_fi": "Hungary: Man shoots dead 9-year-old Roma girl",
-    "link": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 15:45"
-  },
-  {
-    "headline": "Your money in 2027: What top banks expect for Europe's stock markets",
-    "headline_fi": "Your money in 2027: What top banks expect for Europe's stock markets",
-    "link": "https://www.euronews.com/2026/12/31/your-money-in-2027-what-top-banks-expect-for-europes-stock-markets",
-    "source": "Euronews",
-    "pub": "2026-12-31 15:18"
-  },
-  {
-    "headline": "Russia, Ukraine exchange 350 POWs each in latest swap",
-    "headline_fi": "Russia, Ukraine exchange 350 POWs each in latest swap",
-    "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 14:27"
-  },
-  {
-    "headline": "Germany news: Revelers welcome the new year",
-    "headline_fi": "Germany news: Revelers welcome the new year",
-    "link": "https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 12:48"
   },
   {
     "headline": "Ban on Czech beer? Government looks to restrict alcohol sales",

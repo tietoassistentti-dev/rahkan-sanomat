@@ -1,5 +1,75 @@
 [
   {
+    "headline": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
+    "headline_fi": "Yhdysvallat ja Israel iskevät massiivisesti Iraniin, Trump varoittaa Teherania kostotoimista",
+    "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+    "source": "Euronews",
+    "pub": "2027-01-02 01:43"
+  },
+  {
+    "headline": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+    "headline_fi": "USA, Israel iskevät Iraniin, Trump ja Israelin armeija sanovat",
+    "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-02 00:46"
+  },
+  {
+    "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "headline_fi": "Venäjä ja Ukraina syyttävät toisiaan rikkomuksista hauraan uudenvuoden tulitauon päättyessä",
+    "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+    "source": "France 24",
+    "pub": "2027-01-01 23:59"
+  },
+  {
+    "headline": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "headline_fi": "Kongon demokraattinen tasavalta ja kapinallisliitto sopivat kuukauden mittaisesta tulitauosta",
+    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+    "source": "France 24",
+    "pub": "2027-01-01 23:31"
+  },
+  {
+    "headline": "Cuba marks revolution anniversary amid questions over US strikes",
+    "headline_fi": "Kuuba juhlii vallankumouksen vuosipäivää Yhdysvaltojen iskuja koskevien kysymysten keskellä",
+    "link": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:48"
+  },
+  {
+    "headline": "Storm Eric disrupts New Year travel, cuts power across France",
+    "headline_fi": "Myrsky Eric häiritsee uudenvuoden matkustamista ja katkaisi sähköt kaikkialla Ranskassa",
+    "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:04"
+  },
+  {
+    "headline": "Murder of 9-year-old Roma girl shocks Hungary",
+    "headline_fi": "9-vuotiaan romanitytön murha järkyttää Unkaria",
+    "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 22:03"
+  },
+  {
+    "headline": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+    "headline_fi": "YK:n rauhanturvaajat alkavat vetäytyä Libanonista turvallisuusjännitteiden keskellä",
+    "link": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "pub": "2027-01-01 20:44"
+  },
+  {
+    "headline": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+    "headline_fi": "Israelin iskuissa Gazan yli tappoi 18 palestiinalaista, mukaan lukien lapsi, hyökkäykset jatkuvat uudenvuodenpäivänä",
+    "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+    "source": "Euronews",
+    "pub": "2027-01-01 20:28"
+  },
+  {
+    "headline": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+    "headline_fi": "Ainakin 72 kuollutta Intian Kashmirissa Himalajan lumivyöryn jälkeen, jota ei havaittu päiviin",
+    "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+    "source": "France 24",
+    "pub": "2027-01-01 20:02"
+  },
+  {
     "headline": "Faster, greener AI? German scientists harness the power of light",
     "headline_fi": "Nopeampi, vihreämpi tekoäly?Saksalaiset tiedemiehet hyödyntävät valon voimaa",
     "link": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
@@ -56,8 +126,8 @@
     "pub": "2027-01-01 17:07"
   },
   {
-    "headline": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
-    "headline_fi": "Ranska kärsi matkustushäiriöistä, kun myrsky Éric jätti 400 000 ilman sähköä",
+    "headline": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+    "headline_fi": "Ranska kärsi matkustushäiriöistä, kun myrsky Eric jätti puoli miljoonaa ihmistä ilman sähköä",
     "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
     "source": "France 24",
     "pub": "2027-01-01 16:39"
@@ -84,8 +154,8 @@
     "pub": "2027-01-01 16:00"
   },
   {
-    "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-    "headline_fi": "Israelin iskuissa Gazassa tappoi 15 ihmistä, joista kaksi lasta vuoden 2027 karmeassa alussa",
+    "headline": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+    "headline_fi": "Israelin iskuissa Gazassa tappoi ainakin 18 ihmistä, joista kaksi lasta vuoden 2027 karmeassa alussa",
     "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
     "source": "France 24",
     "pub": "2027-01-01 15:34"
@@ -141,56 +211,56 @@
   },
   {
     "headline": "Six civilians killed in Ukraine truce",
-    "headline_fi": "Six civilians killed in Ukraine truce",
+    "headline_fi": "Kuusi siviiliä kuoli aselepossa Ukrainassa",
     "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
     "source": "France 24",
     "pub": "2027-01-01 13:44"
   },
   {
     "headline": "14 killed in Israeli strikes on Gaza",
-    "headline_fi": "14 killed in Israeli strikes on Gaza",
+    "headline_fi": "14 ihmistä kuoli Israelin iskuissa Gazaan",
     "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
     "source": "France 24",
     "pub": "2027-01-01 13:43"
   },
   {
     "headline": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
-    "headline_fi": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+    "headline_fi": "Sveitsi muistaa Crans-Montanan baaripalon uhreja 1 vuoden kuluttua",
     "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2027-01-01 13:11"
   },
   {
     "headline": "Latest news bulletin | January 1st, 2027 – Midday",
-    "headline_fi": "Latest news bulletin | January 1st, 2027 – Midday",
+    "headline_fi": "Uusin uutistiedote |1. tammikuuta 2027 – keskipäivä",
     "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday",
     "source": "Euronews",
     "pub": "2027-01-01 13:00"
   },
   {
     "headline": "Global AI boom fuels South Korea's fastest export growth in 53 years",
-    "headline_fi": "Global AI boom fuels South Korea's fastest export growth in 53 years",
+    "headline_fi": "Maailmanlaajuinen AI-buumi ruokkii Etelä-Korean nopeinta viennin kasvua 53 vuoteen",
     "link": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years",
     "source": "Euronews",
     "pub": "2027-01-01 12:53"
   },
   {
     "headline": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
-    "headline_fi": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+    "headline_fi": "\"Teillä on oikeus oikeuteen\", Sveitsin presidentti sanoo uhreille vuosi sen jälkeen, kun baaripalossa kuoli 41 ihmistä.",
     "link": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
     "source": "Euronews",
     "pub": "2027-01-01 12:37"
   },
   {
     "headline": "Crans Montana: Swiss bar fire remembered one year on",
-    "headline_fi": "Crans Montana: Swiss bar fire remembered one year on",
+    "headline_fi": "Crans Montana: Sveitsin baaripalo muistettiin vuoden takaa",
     "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
     "source": "France 24",
     "pub": "2027-01-01 11:30"
   },
   {
     "headline": "A geopolitical outlook for 2027",
-    "headline_fi": "A geopolitical outlook for 2027",
+    "headline_fi": "Geopoliittiset näkymät vuodelle 2027",
     "link": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
     "source": "France 24",
     "pub": "2027-01-01 11:29"
@@ -245,8 +315,8 @@
     "pub": "2027-01-01 11:00"
   },
   {
-    "headline": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
-    "headline_fi": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
+    "headline": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
+    "headline_fi": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
     "link": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
     "source": "France 24",
     "pub": "2027-01-01 10:45"
@@ -299,13 +369,6 @@
     "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
     "source": "France 24",
     "pub": "2027-01-01 08:29"
-  },
-  {
-    "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-    "headline_fi": "Live: Venäjä ja Ukraina juhlivat uutta vuotta, koska aselepo näyttää jatkuvan",
-    "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-    "source": "France 24",
-    "pub": "2027-01-01 08:10"
   },
   {
     "headline": "Trump revives anti-communist Cold War law",
@@ -371,13 +434,6 @@
     "pub": "2027-01-01 07:45"
   },
   {
-    "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-    "headline_fi": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-    "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-    "source": "France 24",
-    "pub": "2027-01-01 07:44"
-  },
-  {
     "headline": "Germany's foreign policy bets on Ukraine and new alliances",
     "headline_fi": "Saksan ulkopolitiikka vetoaa Ukrainaan ja uusiin liittoutumiin",
     "link": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
@@ -390,13 +446,6 @@
     "link": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds",
     "source": "Euronews",
     "pub": "2027-01-01 07:20"
-  },
-  {
-    "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-    "headline_fi": "Selviytyjät viettävät kuolettavan Crans-Montanan baaripalon vuosipäivää",
-    "link": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-    "source": "France 24",
-    "pub": "2027-01-01 05:16"
   },
   {
     "headline": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
@@ -448,13 +497,6 @@
     "pub": "2026-12-31 18:18"
   },
   {
-    "headline": "After US airstrikes, an uneasy calm in Havana",
-    "headline_fi": "Yhdysvaltain ilmaiskujen jälkeen levoton rauha Havannassa",
-    "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 17:46"
-  },
-  {
     "headline": "Build back better: The award-winning designs in Europe redefining architecture",
     "headline_fi": "Rakenna takaisin paremmin: Euroopassa palkitut mallit määrittelevät arkkitehtuurin uudelleen",
     "link": "https://www.euronews.com/2026/12/31/build-back-better-the-award-winning-designs-in-europe-redefining-architecture",
@@ -474,41 +516,6 @@
     "link": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
     "source": "Deutsche Welle",
     "pub": "2026-12-31 16:45"
-  },
-  {
-    "headline": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-    "headline_fi": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-    "link": "https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show",
-    "source": "Euronews",
-    "pub": "2026-12-31 16:00"
-  },
-  {
-    "headline": "Hungary: Man shoots dead 9-year-old Roma girl",
-    "headline_fi": "Unkari: Mies ampui 9-vuotiaan romanitytön",
-    "link": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 15:45"
-  },
-  {
-    "headline": "Your money in 2027: What top banks expect for Europe's stock markets",
-    "headline_fi": "Rahasi vuonna 2027: mitä huippupankit odottavat Euroopan osakemarkkinoilta",
-    "link": "https://www.euronews.com/2026/12/31/your-money-in-2027-what-top-banks-expect-for-europes-stock-markets",
-    "source": "Euronews",
-    "pub": "2026-12-31 15:18"
-  },
-  {
-    "headline": "Russia, Ukraine exchange 350 POWs each in latest swap",
-    "headline_fi": "Venäjä ja Ukraina vaihtoivat kumpikin 350 sotavankia viimeisimmässä vaihdossa",
-    "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 14:27"
-  },
-  {
-    "headline": "Germany news: Revelers welcome the new year",
-    "headline_fi": "Germany news: Revelers welcome the new year",
-    "link": "https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "pub": "2026-12-31 12:48"
   },
   {
     "headline": "Ban on Czech beer? Government looks to restrict alcohol sales",
